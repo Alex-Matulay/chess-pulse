@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T17:19:08.547Z",
+  "updated": "2026-11-28T23:16:16.451Z",
   "sources": [
     "Chess.com",
     "Lichess",
@@ -9,6 +9,20 @@
   ],
   "items": [
     {
+      "title": "Sindarov holds Gukesh with the Petroff Defence in Game 4 - 4",
+      "link": "https://theweekinchess.com/twic-news-feed/sindarov-holds-gukesh-with-the-petroff-defence-in-game-4",
+      "source": "The Week in Chess",
+      "date": "2026-11-28T21:00:00.000Z",
+      "summary": "Gukesh again showed another striking idea when he uncorked 9.Qb1 in an already very rare sideline of the Petroff. The game eventually fizzled out into a draw by repetition on move 34. Both players are showing they are in good form with accurate well-prepare…"
+    },
+    {
+      "title": "Salesforce FIDE World Championship Match 2026, Game 4: A battle of nerves without a breakthrough",
+      "link": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-4-a-battle-of-nerves-without-a-breakthrough/",
+      "source": "FIDE",
+      "date": "2026-11-28T20:11:41.000Z",
+      "summary": "Game four of the Salesforce FIDE World Championship Match 2026 in Geneva unfolded as a tense yet balanced struggle. Both contenders once again displayed a high level of play, eventually steering the game towards a draw. The special guest of the day was Andr…"
+    },
+    {
       "title": "Ethan Vaz and Savitha Shri B crowned Under-20 World Champions in Caracas",
       "link": "https://www.fide.com/ethan-vaz-and-savitha-shri-b-crowned-under-20-world-champions-in-caracas/",
       "source": "FIDE",
@@ -16,7 +30,7 @@
       "summary": "The 2026 World Junior Chess Championship (Under-20) in Caracas came to a successful conclusion with a closing ceremony attended by representatives of the organisers, players and guests. The competition brought together 103 participants from 32 countries ove…"
     },
     {
-      "title": "World Championship: Gukesh v. Sindarov - Game 4 Live!",
+      "title": "World Championship: Game 4 ends in a draw",
       "link": "https://en.chessbase.com/post/world-championship-2026-live",
       "source": "ChessBase",
       "date": "2026-11-28T14:45:00.000Z",
@@ -37,11 +51,11 @@
       "summary": "Levon Aronian took the sole lead in the Masters section of the London Chess Classic after beating Michael Adams in round three. Gawain Maroroa Jones, Nodirbek Abdusattorov and Andy Woodward stand half a point behind the leader, while 17-year-old Ihor Samune…"
     },
     {
-      "title": "How To Watch FIDE World Championship 2026 Game 4",
+      "title": "Sindarov Holds Draw In Game 4 As Gukesh Again Springs Early Surprise",
       "link": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-4",
       "source": "Chess.com",
       "date": "2026-11-28T11:30:00.000Z",
-      "summary": "The Salesforce FIDE World Championship 2026 between defending World Champion Gukesh Dommaraju and Challenger GM Javokhir Sindarov resumes after the rest day with game four on Saturday, November 28, at 9 a.m. ET / 15:00 CET /&nbsp; 7:30 p.m. IST. ..."
+      "summary": "World Champion Gukesh Dommaraju again sprang a surprise on move five, this time with White against GM Javokhir Sindarov's Petroff Defense, but the challenger stayed calm, found all the necessary moves, and it was ultimately Gukesh who claimed a fo..."
     },
     {
       "title": "Nakamura Wins A Crucial Freestyle Friday",
@@ -252,13 +266,6 @@
       "source": "FIDE",
       "date": "2026-11-24T20:02:13.000Z",
       "summary": "Javokhir Sindarov and Gukesh Dommaraju drew their first encounter in the Salesforce FIDE World Championship Match 2026 in Geneva. Both players produced a highly accurate performance in a complex game, with neither managing to tilt the balance decisively in…"
-    },
-    {
-      "title": "World Junior Championship U20 Championship 2026 at midpoint: India tops the standings in both sections",
-      "link": "https://www.fide.com/world-junior-championship-u20-championship-2026-at-midpoint-india-tops-the-standings-in-both-sections/",
-      "source": "FIDE",
-      "date": "2026-11-24T17:49:10.000Z",
-      "summary": "Following the sixth round of the 2026 World Junior U20 Championship in Caracas, top-seeded Indian IM Ethan Vaz (pictured below) leads the Open tournament with a perfect score of six wins from six games. IMs Santiago López (COL) and Khagan Ahmad (AZE) are ti…"
     },
     {
       "title": "World Chess Championship: A look at the international press",
