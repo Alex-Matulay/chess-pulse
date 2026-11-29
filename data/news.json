@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T23:16:16.451Z",
+  "updated": "2026-11-29T05:17:16.829Z",
   "sources": [
     "Chess.com",
     "Lichess",
@@ -8,6 +8,20 @@
     "The Week in Chess"
   ],
   "items": [
+    {
+      "title": "Daniel King analyses game 4 of the World Championship match",
+      "link": "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-2",
+      "source": "ChessBase",
+      "date": "2026-11-29T02:27:52.000Z",
+      "summary": "The fourth game of the World Championship match between defending champion Gukesh and challenger Javokhir Sindarov started off with a Petroff. Daniel King shows the key moments of Game 4 in his video analysis."
+    },
+    {
+      "title": "WCC 2026 Round 4: Gukesh plays a rare concept in the Petroff, but Sindarov holds",
+      "link": "https://lichess.org/@/Lichess/blog/wcc-2026-round-4-gukesh-plays-a-rare-concept-in-the-petroff-but-sindarov-holds/QlOirfS0",
+      "source": "Lichess",
+      "date": "2026-11-29T00:24:51.118Z",
+      "summary": "GM Gukesh D’s ultra-rare 5. Be2!? in the Petroff Defense made GM Javokhir Sindarov spend 18 minutes on his reply, but the game proceeded without major risks for either player. Lichess will show all the games on our tournament broadcast page, provide daily w…"
+    },
     {
       "title": "Sindarov holds Gukesh with the Petroff Defence in Game 4 - 4",
       "link": "https://theweekinchess.com/twic-news-feed/sindarov-holds-gukesh-with-the-petroff-defence-in-game-4",
@@ -182,13 +196,6 @@
       "source": "ChessBase",
       "date": "2026-11-25T22:35:00.000Z",
       "summary": "Gukesh Dommaraju and Javokhir Sindarov drew the second game of their World Championship match in Geneva on Wednesday. Playing white for the first time, Gukesh opted for the London System, but found his opponent well-prepared to deal with the relatively caut…"
-    },
-    {
-      "title": "WCC 2026 Round 2: A Speedy London Draw",
-      "link": "https://lichess.org/@/Lichess/blog/wcc-2026-round-2-a-speedy-london-draw/tIcbLj1J",
-      "source": "Lichess",
-      "date": "2026-11-25T19:21:57.892Z",
-      "summary": "GM Gukesh D and GM Javokhir Sindarov played one of the shortest draws in recent world championship history, drawing their London System game in just 20 moves. Lichess will show all the games on our tournament broadcast page, provide daily world championship…"
     },
     {
       "title": "Gukesh's London System doesn't surprise Sindarov - 2",
