@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T14:56:37.011Z",
+  "updated": "2026-11-29T22:00:57.570Z",
   "sources": [
     "Chess.com",
     "Lichess",
@@ -9,18 +9,39 @@
   ],
   "items": [
     {
-      "title": "World Championship: Sindarov v. Gukesh - Game 5 Live!",
+      "title": "Gukesh's carelessness in time trouble costs him game 5 - 5",
+      "link": "https://theweekinchess.com/twic-news-feed/gukeshs-carelessness-in-time-trouble-costs-him-game-5",
+      "source": "The Week in Chess",
+      "date": "2026-11-29T21:53:00.000Z",
+      "summary": "Javokhir Sindarov won game five of his World Chess Championship match against Gukesh to take a 3-2 lead. Sindarov switched from the 1.e4 of the first two games to 1.Nf3 and he gained an advantage. 15.Rfd1 (15.h4) was inaccurate and led to equality but Sinda…"
+    },
+    {
+      "title": "Salesforce FIDE World Championship Match 2026, Game 5: Sindarov strikes first as Gukesh blunders",
+      "link": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-5-sindarov-strikes-first-as-gukesh-blunders/",
+      "source": "FIDE",
+      "date": "2026-11-29T20:51:29.000Z",
+      "summary": "Javokhir Sindarov took the first decisive game of the Salesforce FIDE World Championship Match 2026. Gukesh Dommaraju came under considerable pressure from the opening but managed to reach a good position, only to falter when he exchanged queens and entered…"
+    },
+    {
+      "title": "Winners crowned at FIDE World Cadet Chess Championship 2026",
+      "link": "https://www.fide.com/winners-crowned-at-fide-world-cadet-chess-championship-2026/",
+      "source": "FIDE",
+      "date": "2026-11-29T15:29:19.000Z",
+      "summary": "After a week of exciting battles and intense competition, the FIDE World Cadet Chess Championship 2026 (U8, U10, and U12) in Batumi has crowned its champions and medalists. For the first time, the championship was held in a new format, bringing together 48…"
+    },
+    {
+      "title": "World Championship: Sindarov wins game 5 to take the lead",
       "link": "https://en.chessbase.com/post/world-championship-2026-live",
       "source": "ChessBase",
       "date": "2026-11-29T14:45:00.000Z",
       "summary": "The 2026 World Chess Championship match in Switzerland is seeing India's Gukesh Dommaraju defending the title he won in Singapore two years ago against Uzbekistan's Javokhir Sindarov. Both players are 20 years old, making it the youngest World Championship…"
     },
     {
-      "title": "How To Watch FIDE World Championship 2026 Game 5",
+      "title": "Challenger Sindarov Scores 1st Win After Endgame Blunder By Gukesh",
       "link": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-5",
       "source": "Chess.com",
       "date": "2026-11-29T07:00:00.000Z",
-      "summary": "The Salesforce FIDE World Championship 2026 between defending World Champion Gukesh Dommaraju and Challenger GM Javokhir Sindarov continues with game five on Sunday, November 29, at 9 a.m. ET / 15:00 CET /&nbsp; 7:30 p.m. IST. Sindarov will have ..."
+      "summary": "Challenger GM Javokhir Sindarov has taken a 3-2 lead against World Champion Gukesh Dommaraju after scoring the first win in game five of the Salesforce FIDE World Championship 2026. Gukesh reached an equal heavy-piece endgame, but with under 10 mi..."
     },
     {
       "title": "Review: \"The Kan Sicilian - Wait, Watch, Strike\" by Mihail Marin",
@@ -247,13 +268,6 @@
       "summary": "The 16th XTX Markets London Chess Classic takes place Tue 24th Nov to Mon 7th Dec 2026. Masters: Vasyl Ivanchuk, Gawain Maroroa Jones, Nodirbek Abdusattorov, Levon Aronian, Ihor Samunenkov, Andy Woodward, Luke J McShane, Shreyas Royal, Michael Adams, Sarin…"
     },
     {
-      "title": "2026 FIDE General Assembly: Minutes",
-      "link": "https://www.fide.com/2025-fide-online-general-assembly-minutes-copy/",
-      "source": "FIDE",
-      "date": "2026-11-25T17:03:21.000Z",
-      "summary": "FIDE publishes the Minutes of FIDE General Assembly Meeting which was held on 26-27 September 2026 in Samarkand, Uzbekistan. FIDE General Assembly Minutes 2026 (pdf)"
-    },
-    {
       "title": "Gukesh-Sindarov Game 2 Ends Abruptly In 20-Move London System Draw",
       "link": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-2",
       "source": "Chess.com",
@@ -294,13 +308,6 @@
       "source": "Chess.com",
       "date": "2026-11-24T20:16:14.000Z",
       "summary": "The 2026 Salesforce FIDE World Championship also began on November 24, but Titled Tuesday continued apace, with its ongoing role in qualification for one of next year's biggest chess competitions, the 2027 Esports World Cup (EWC). GM Hikaru Nakamu..."
-    },
-    {
-      "title": "Salesforce FIDE World Championship Match: A draw in the opening game",
-      "link": "https://www.fide.com/salesforce-fide-world-championship-match-a-draw-in-the-opening-game/",
-      "source": "FIDE",
-      "date": "2026-11-24T20:02:13.000Z",
-      "summary": "Javokhir Sindarov and Gukesh Dommaraju drew their first encounter in the Salesforce FIDE World Championship Match 2026 in Geneva. Both players produced a highly accurate performance in a complex game, with neither managing to tilt the balance decisively in…"
     },
     {
       "title": "World Chess Championship: A look at the international press",
