@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T05:17:16.829Z",
+  "updated": "2026-11-29T14:56:37.011Z",
   "sources": [
     "Chess.com",
     "Lichess",
@@ -8,6 +8,41 @@
     "The Week in Chess"
   ],
   "items": [
+    {
+      "title": "World Championship: Sindarov v. Gukesh - Game 5 Live!",
+      "link": "https://en.chessbase.com/post/world-championship-2026-live",
+      "source": "ChessBase",
+      "date": "2026-11-29T14:45:00.000Z",
+      "summary": "The 2026 World Chess Championship match in Switzerland is seeing India's Gukesh Dommaraju defending the title he won in Singapore two years ago against Uzbekistan's Javokhir Sindarov. Both players are 20 years old, making it the youngest World Championship…"
+    },
+    {
+      "title": "How To Watch FIDE World Championship 2026 Game 5",
+      "link": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-5",
+      "source": "Chess.com",
+      "date": "2026-11-29T07:00:00.000Z",
+      "summary": "The Salesforce FIDE World Championship 2026 between defending World Champion Gukesh Dommaraju and Challenger GM Javokhir Sindarov continues with game five on Sunday, November 29, at 9 a.m. ET / 15:00 CET /&nbsp; 7:30 p.m. IST. Sindarov will have ..."
+    },
+    {
+      "title": "Review: \"The Kan Sicilian - Wait, Watch, Strike\" by Mihail Marin",
+      "link": "https://en.chessbase.com/post/review-the-kan-sicilian-wait-watch-and-strike-by-mihail-marin",
+      "source": "ChessBase",
+      "date": "2026-11-29T07:00:00.000Z",
+      "summary": "Fresh ideas in the Kan Sicilian: In his new video course, GM Mihail Marin presents a flexible and dynamic Sicilian repertoire with numerous new ideas and in-depth analysis. Christian Höthe reviews the course, which runs for 5 hours and 39 minutes, and takes…"
+    },
+    {
+      "title": "World Championship Game 4: A Petroff, cool opening ideas, a draw",
+      "link": "https://en.chessbase.com/post/world-championship-2026-4",
+      "source": "ChessBase",
+      "date": "2026-11-29T06:50:00.000Z",
+      "summary": "A fourth consecutive draw at the World Chess Championship in Geneva saw Gukesh Dommaraju surprise Javokhir Sindarov with some unusual ideas in the Petroff Defence, most notably the remarkable 9.Qb1. The Uzbek grandmaster responded accurately, though, as nei…"
+    },
+    {
+      "title": "Nakamura Skips More Than 30 Minutes Of Bullet Brawl, Still Wins",
+      "link": "https://www.chess.com/news/view/hikaru-nakamura-wins-bullet-brawl-nov-28-2026",
+      "source": "Chess.com",
+      "date": "2026-11-29T05:55:00.000Z",
+      "summary": "GM Hikaru Nakamura achieved one of the most astonishing feats in Bullet Brawl history on Saturday, winning the tournament despite missing more than 30 minutes of the event to record a YouTube recap of the Salesforce FIDE World Championship 2026. ..."
+    },
     {
       "title": "Daniel King analyses game 4 of the World Championship match",
       "link": "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-2",
@@ -42,13 +77,6 @@
       "source": "FIDE",
       "date": "2026-11-28T15:29:46.000Z",
       "summary": "The 2026 World Junior Chess Championship (Under-20) in Caracas came to a successful conclusion with a closing ceremony attended by representatives of the organisers, players and guests. The competition brought together 103 participants from 32 countries ove…"
-    },
-    {
-      "title": "World Championship: Game 4 ends in a draw",
-      "link": "https://en.chessbase.com/post/world-championship-2026-live",
-      "source": "ChessBase",
-      "date": "2026-11-28T14:45:00.000Z",
-      "summary": "The 2026 World Chess Championship match in Switzerland is seeing India's Gukesh Dommaraju defending the title he won in Singapore two years ago against Uzbekistan's Javokhir Sindarov. Both players are 20 years old, making it the youngest World Championship…"
     },
     {
       "title": "Powerhouse at the FIDE World Rapid & Blitz Championships 2026: Registration deadline approaching",
@@ -413,20 +441,6 @@
       "source": "Chess.com",
       "date": "2026-11-20T16:00:00.000Z",
       "summary": "\"I will give my all and try to bring the crown to Uzbekistan,\" says 20-year-old World Championship Challenger Javokhir Sindarov in Chess.com's documentary, which will be released on November 20, days before the 2026 Salesforce FIDE World Champions..."
-    },
-    {
-      "title": "Docuseries Featuring Gukesh, Other Top Indian GMs Begins November 22",
-      "link": "https://www.chess.com/news/view/candidates-indias-chess-story-documentary",
-      "source": "Chess.com",
-      "date": "2026-11-20T13:47:05.000Z",
-      "summary": "A six-part documentary series titled Candidates: India's Chess Story will be releasing on YouTube, with the first episode airing on November 22. Viewership is free. The series follows the five Indian players at the 2024 Candidates Tournaments&mdas..."
-    },
-    {
-      "title": "Giri Leads Firouzja In Final After Heroic Defense, Carlsen Stays Above 2800",
-      "link": "https://www.chess.com/news/view/2026-total-chess-world-championship-tour-pilot-day-9",
-      "source": "Chess.com",
-      "date": "2026-11-19T21:14:00.000Z",
-      "summary": "GM Anish Giri leads the Final against GM Alireza Firouzja after winning the first set 11-9 in the Total Chess World Championship on Thursday. The fast classic game was critical, and he managed to defend a lost (but tricky) position to maintain his..."
     },
     {
       "title": "89th Tata Steel 2027 - Games and Results",
