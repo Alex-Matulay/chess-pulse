@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T22:00:57.570Z",
+  "updated": "2026-11-30T03:54:16.484Z",
   "sources": [
     "Chess.com",
     "Lichess",
@@ -8,6 +8,27 @@
     "The Week in Chess"
   ],
   "items": [
+    {
+      "title": "Daniel King analyses game 5 of the World Championship match",
+      "link": "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-5",
+      "source": "ChessBase",
+      "date": "2026-11-30T02:35:56.000Z",
+      "summary": "The fifth game of the World Championship match between defending champion Gukesh and challenger Javokhir Sindarov started an unusual opening choice by Sindarov. Daniel King shows the key moments of Game 5 in his video analysis."
+    },
+    {
+      "title": "WCC 2026 Round 5: Sindarov pounces on Gukesh’s endgame mistake for the first win",
+      "link": "https://lichess.org/@/Lichess/blog/wcc-2026-round-5-sindarov-pounces-on-gukeshs-endgame-mistake-for-the-first-win/BScCKCpB",
+      "source": "Lichess",
+      "date": "2026-11-30T01:29:34.386Z",
+      "summary": "GM Javokhir Sindarov brought the King’s Indian Attack to the board and missed a golden chance of increasing his advantage in the middlegame, but GM Gukesh D’s 31... Qd2? gave the challenger another chance and it was enough for the full point in the endgame.…"
+    },
+    {
+      "title": "World Championship Game 5: Sindarov breaks the deadlock",
+      "link": "https://en.chessbase.com/post/world-championship-2026-5",
+      "source": "ChessBase",
+      "date": "2026-11-29T23:20:00.000Z",
+      "summary": "Javokhir Sindarov broke the deadlock at the World Chess Championship in Geneva, scoring a 47-move victory over Gukesh Dommaraju in Sunday's fifth game. The defending champion made the first major mistake of the match by offering a queen trade that led to a…"
+    },
     {
       "title": "Gukesh's carelessness in time trouble costs him game 5 - 5",
       "link": "https://theweekinchess.com/twic-news-feed/gukeshs-carelessness-in-time-trouble-costs-him-game-5",
@@ -28,13 +49,6 @@
       "source": "FIDE",
       "date": "2026-11-29T15:29:19.000Z",
       "summary": "After a week of exciting battles and intense competition, the FIDE World Cadet Chess Championship 2026 (U8, U10, and U12) in Batumi has crowned its champions and medalists. For the first time, the championship was held in a new format, bringing together 48…"
-    },
-    {
-      "title": "World Championship: Sindarov wins game 5 to take the lead",
-      "link": "https://en.chessbase.com/post/world-championship-2026-live",
-      "source": "ChessBase",
-      "date": "2026-11-29T14:45:00.000Z",
-      "summary": "The 2026 World Chess Championship match in Switzerland is seeing India's Gukesh Dommaraju defending the title he won in Singapore two years ago against Uzbekistan's Javokhir Sindarov. Both players are 20 years old, making it the youngest World Championship…"
     },
     {
       "title": "Challenger Sindarov Scores 1st Win After Endgame Blunder By Gukesh",
@@ -161,13 +175,6 @@
       "source": "FIDE",
       "date": "2026-11-27T17:07:48.000Z",
       "summary": "4th FIDE Council meeting 24 November 2026 List of decisions CM4-2026/01 To note President’s report. CM4-2026/02 To approve Treasurer’s report. CM4-2026/03 To preliminarily approve the FIDE budget for the year 2027 and the provisional FIDE budget for the yea…"
-    },
-    {
-      "title": "WCC 2026 Round 3: A Hard-Fought, Rare Berlin Defense",
-      "link": "https://lichess.org/@/Lichess/blog/wcc-2026-round-3-a-hard-fought-rare-berlin-defense/AilRgfs7",
-      "source": "Lichess",
-      "date": "2026-11-27T04:50:37.888Z",
-      "summary": "GM Gukesh D and GM Javokhir Sindarov drew once again in the Berlin Defense in a game with back-and-forth ideas and time trouble for Sindarov. Lichess will show all the games on our tournament broadcast page, provide daily world championship articles , featu…"
     },
     {
       "title": "World Championship Game 3: A lively draw ahead of the first rest day",
