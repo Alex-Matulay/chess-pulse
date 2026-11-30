@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T03:54:16.484Z",
+  "updated": "2026-11-30T14:50:43.077Z",
   "sources": [
     "Chess.com",
     "Lichess",
@@ -9,11 +9,46 @@
   ],
   "items": [
     {
-      "title": "Daniel King analyses game 5 of the World Championship match",
+      "title": "World Championship: Gukesh v. Sindarov - Game 6 Live!",
+      "link": "https://en.chessbase.com/post/world-championship-2026-live",
+      "source": "ChessBase",
+      "date": "2026-11-30T14:45:00.000Z",
+      "summary": "The 2026 World Chess Championship match in Switzerland is seeing India's Gukesh Dommaraju defending the title he won in Singapore two years ago against Uzbekistan's Javokhir Sindarov. Both players are 20 years old, making it the youngest World Championship…"
+    },
+    {
+      "title": "Vaz Becomes Youngest-Ever World Junior Champion At 15 As India Sweeps Titles",
+      "link": "https://www.chess.com/news/view/vaz-savitha-shri-win-world-junior-championship-2026",
+      "source": "Chess.com",
+      "date": "2026-11-30T13:49:12.000Z",
+      "summary": "Fifteen-year-old GM Ethan Vaz won the 2026 World Junior Championship in Caracas, Venezuela, and broke a 38-year-old record to become the youngest World Junior Champion in history. 19-year-old IM Savitha Shri took the Girls' title, giving India the..."
+    },
+    {
+      "title": "ChessBase 27: The Opening Catalog",
+      "link": "https://en.chessbase.com/post/chessbase-27-the-opening-catalog-2",
+      "source": "ChessBase",
+      "date": "2026-11-30T11:54:35.000Z",
+      "summary": "The best way to learn and understand openings in chess is with a teacher who has a deep understanding of the subject. But paying top trainers can be expensive – unless they come with your software. ChessBase 27 has very competent openings expert built in, o…"
+    },
+    {
+      "title": "FIDE Extraordinary General Assembly, 27 December 2026: Development funding and key priorities",
+      "link": "https://www.fide.com/fide-extraordinary-general-assembly-27-december-2026-development-funding-and-key-priorities/",
+      "source": "FIDE",
+      "date": "2026-11-30T09:48:46.000Z",
+      "summary": "On 27 December 2026, FIDE will hold an Extraordinary General Assembly in an online format. The convening of the Assembly is part of the implementation of the President’s pre-election commitments to greater transparency and openness in FIDE’s activities, as…"
+    },
+    {
+      "title": "How To Watch FIDE World Championship 2026 Game 6",
+      "link": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-6",
+      "source": "Chess.com",
+      "date": "2026-11-30T07:00:00.000Z",
+      "summary": "The Salesforce FIDE World Championship 2026 between defending World Champion Gukesh Dommaraju and Challenger GM Javokhir Sindarov continues with game six on Monday, November 30, at 9 a.m. ET / 15:00 CET /&nbsp; 7:30 p.m. IST. After suffering the ..."
+    },
+    {
+      "title": "Daniel King goes over the first decisive game of the match in Geneva",
       "link": "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-5",
       "source": "ChessBase",
       "date": "2026-11-30T02:35:56.000Z",
-      "summary": "The fifth game of the World Championship match between defending champion Gukesh and challenger Javokhir Sindarov started an unusual opening choice by Sindarov. Daniel King shows the key moments of Game 5 in his video analysis."
+      "summary": "The fifth game of the World Championship match between defending champion Gukesh and challenger Javokhir Sindarov saw the challenger taking the lead. Daniel King shows the key moments of Game 5 in his video analysis."
     },
     {
       "title": "WCC 2026 Round 5: Sindarov pounces on Gukesh’s endgame mistake for the first win",
@@ -156,7 +191,7 @@
       "summary": "GM Alireza Firouzja powered to a 6-1 lead in his Speed Chess Championship XI match against GM Vladislav Artemiev and then eased to an 11-7 victory to book a spot in the Quarterfinals against GM Javokhir Sindarov or GM Fabiano Caruana. The match se..."
     },
     {
-      "title": "World-сlass commentary meets cutting-edge technology at Salesforce FIDE World Championship Match",
+      "title": "World Class commentary meets cutting-edge technology at Salesforce FIDE World Championship Match",
       "link": "https://en.chessbase.com/post/world-championship-2026-commentary-technology",
       "source": "ChessBase",
       "date": "2026-11-27T23:40:00.000Z",
@@ -259,13 +294,6 @@
       "source": "The Week in Chess",
       "date": "2026-11-25T19:12:00.000Z",
       "summary": "Salesforce FIDE World Chess Championship Match Game 2. Gukesh had his first game with the white pieces and chose the London System, because, why not? \"It's a cool opening.\" As it turned out Sindarov came prepared and after just 15 moves he was very comforta…"
-    },
-    {
-      "title": "Salesforce FIDE World Championship Match: Gukesh and Sindarov size each other up",
-      "link": "https://www.fide.com/salesforce-fide-world-championship-match-gukesh-and-sindarov-size-each-other-up/",
-      "source": "FIDE",
-      "date": "2026-11-25T18:39:08.000Z",
-      "summary": "Game two of the Salesforce FIDE World Championship Match 2026 in Geneva ended in a draw after just 2 hours and 20 moves. Both contenders eventually concluded that there was little the position could offer to upset the balance. Today, the ceremonial first mo…"
     },
     {
       "title": "16th XTX Markets London Chess Classic 2026 - Games and Results",
@@ -441,20 +469,6 @@
       "source": "Chess.com",
       "date": "2026-11-20T20:18:31.000Z",
       "summary": "For the second straight week, a youthful IM won Freestyle Friday on November 20, this time IM Sergey Sklokin-Bagiyan, whose 9.5 points were enough for outright victory. GM Jeffery Xiong finished sole second on nine points, with GMs Alexey Sarana a..."
-    },
-    {
-      "title": "Dau, Movahed, Fedoseev Win 3 0 Thursday",
-      "link": "https://www.chess.com/news/view/duy-dau-movahed-fedoseev-3-0-thursday-11-19-2026",
-      "source": "Chess.com",
-      "date": "2026-11-20T18:52:00.000Z",
-      "summary": "15-year-old IM Khuong Duy Dau won his first-ever 3 0 Thursday title in the first tournament on November 19, just six days after he won his first Freestyle Friday tournament. Later that day, GM Sina Movahed won his fifth title in the second tournam..."
-    },
-    {
-      "title": "Chess.com Releases Behind-The-Scenes Documentary Of Sindarov (Part 1)",
-      "link": "https://www.chess.com/news/view/sindarov-documentary-salesforce-2026-fide-world-championship",
-      "source": "Chess.com",
-      "date": "2026-11-20T16:00:00.000Z",
-      "summary": "\"I will give my all and try to bring the crown to Uzbekistan,\" says 20-year-old World Championship Challenger Javokhir Sindarov in Chess.com's documentary, which will be released on November 20, days before the 2026 Salesforce FIDE World Champions..."
     },
     {
       "title": "89th Tata Steel 2027 - Games and Results",
