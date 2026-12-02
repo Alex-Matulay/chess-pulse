@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T01:00:59.031Z",
+  "updated": "2026-12-02T23:45:14.999Z",
   "sources": [
     "Chess.com",
     "Lichess",
@@ -8,6 +8,62 @@
     "The Week in Chess"
   ],
   "items": [
+    {
+      "title": "World Championship Game 7: Gukesh regains his footing, Sindarov retains two-point lead",
+      "link": "https://en.chessbase.com/post/world-championship-2026-7",
+      "source": "ChessBase",
+      "date": "2026-12-02T23:50:00.000Z",
+      "summary": "Javokhir Sindarov retained his two-point lead at the World Chess Championship in Geneva after drawing game seven against Gukesh Dommaraju. The defending champion opted for the French Defence and managed to put pressure on his opponent in a complex endgame,…"
+    },
+    {
+      "title": "Salesforce FIDE World Championship Match 2026, Game 7: Gukesh recovers with a confident draw",
+      "link": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-7-gukesh-recovers-with-a-confident-draw/",
+      "source": "FIDE",
+      "date": "2026-12-02T21:20:40.000Z",
+      "summary": "After two consecutive losses at the Salesforce FIDE World Championship Match 2026, Gukesh Dommaraju showed resilience, holding Javokhir Sindarov to a draw after a tense struggle. The challenger maintains his two-point lead and remains the clear favourite to…"
+    },
+    {
+      "title": "ChessBase ’27: Openings Explained",
+      "link": "https://en.chessbase.com/post/chessbase-27-openings-explained",
+      "source": "ChessBase",
+      "date": "2026-12-02T20:00:00.000Z",
+      "summary": "The latest version of our database program, ChessBase ’27, gives you a clear edge. It provides AI-powered opening training, for any position and any idea. Set an Elo bracket and ask the AI specific questions about positions, your upcoming opponents, your ow…"
+    },
+    {
+      "title": "Welcome to the Endgame: Never Meet Your Heroes",
+      "link": "https://www.chess.com/news/view/chesscom-bots-december-2026-endgame-heroes",
+      "source": "Chess.com",
+      "date": "2026-12-02T16:00:00.000Z",
+      "summary": "Things are getting a little superpowered around here. This December, five Endgame Hero Bots are taking over the chessboard. Prove your chess skills against these formidable foes and collect exclusive flair as you defeat them. The fate of the board..."
+    },
+    {
+      "title": "Remembering Vlastimil Hort",
+      "link": "https://en.chessbase.com/post/remembering-vlastimil-hort",
+      "source": "ChessBase",
+      "date": "2026-12-02T12:00:00.000Z",
+      "summary": "On 21 November, 144 players from 20 countries gathered in Prague at the Don Giovanni hotel for the second Vlastimil Hort Memorial. IM Jakub Půlpán won the rapid tournament, but some of the most memorable prizes came from Hort's personal collection of vintag…"
+    },
+    {
+      "title": "Rachel Reeves champions girls’ chess",
+      "link": "https://en.chessbase.com/post/rachel-reeves-champions-girls-chess",
+      "source": "ChessBase",
+      "date": "2026-12-02T09:00:00.000Z",
+      "summary": "Former Chancellor Rachel Reeves will help inspire the next generation of female chess players as she takes on a new role as Ambassador for Girls’ Chess. Guess who it was announced would receive the first funding allocation of £25,000 for the next year, with…"
+    },
+    {
+      "title": "Gukesh Presses With Black, Sindarov Holds With No Mistakes",
+      "link": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-7",
+      "source": "Chess.com",
+      "date": "2026-12-02T08:00:00.000Z",
+      "summary": "GM Javokhir Sindarov continues to lead World Champion Gukesh Dommaraju by two points in the Salesforce FIDE World Championship 2026 after a draw in game seven on Wednesday. In an Exchange French Defense, Gukesh created some chances with the black ..."
+    },
+    {
+      "title": "The Sicilian Dragon: A brief history",
+      "link": "https://en.chessbase.com/post/brief-history-sicilian-dragon",
+      "source": "ChessBase",
+      "date": "2026-12-01T23:50:00.000Z",
+      "summary": "The Dragon Variation of the Sicilian Defence is a chess opening with plenty of character. It has been part of tournament history from the very beginning and has made some spectacular appearances in World Championship matches - for better or worse. Here is a…"
+    },
     {
       "title": "Nakamura Comes Back, For Back-To-Back Titled Tuesdays",
       "link": "https://www.chess.com/news/view/nakamura-wins-titled-tuesday-december-1-2026",
@@ -21,20 +77,6 @@
       "source": "Chess.com",
       "date": "2026-12-01T18:40:00.000Z",
       "summary": "GM Fabiano Caruana is back to world number-two on the December FIDE rating list, while GM Magnus Carlsen's lead at the top has shrunk to just 12 points, his narrowest margin since January 2019. The dramatic Total Chess World Championship Tour Pilo..."
-    },
-    {
-      "title": "London Chess Classic - Round 6 live",
-      "link": "https://en.chessbase.com/post/london-chess-classic-abdusattorov-aronian-ivanchuk-and-the-next-generation",
-      "source": "ChessBase",
-      "date": "2026-12-01T16:50:00.000Z",
-      "summary": "While Gukesh and Sindarov are battling for the world championship title in Geneva, the 16th London Chess Classic, featuring a Masters and a Challengers section, is taking place from 25 November to 4 December. Defending champion Nodirbek Abdusattorov faces a…"
-    },
-    {
-      "title": "How To Watch FIDE World Championship 2026 Game 7",
-      "link": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-7",
-      "source": "Chess.com",
-      "date": "2026-12-01T14:00:00.000Z",
-      "summary": "The Salesforce FIDE World Championship 2026 between defending World Champion Gukesh Dommaraju and Challenger GM Javokhir Sindarov continues with game seven on Wednesday, December 2, at 9 a.m. ET / 15:00 CET /&nbsp; 7:30 p.m. IST. Sindarov has a t..."
     },
     {
       "title": "WSTC 2026 Grand Final heads to Istanbul",
@@ -268,13 +310,6 @@
       "summary": "The official FIDE broadcast of the 2026 World Championship in Geneva combines commentary from Peter Svidler, Peter Leko and Maurice Ashley with live reporting from Charlize van Zyl and several new analytical tools. Developed with major input from Vidit Gujr…"
     },
     {
-      "title": "Agenda for FIDE Extraordinary General Assembly",
-      "link": "https://www.fide.com/agenda-for-fide-extraordinary-general-assembly-december-27-2026/",
-      "source": "FIDE",
-      "date": "2026-11-27T19:01:20.000Z",
-      "summary": "Date: December 27, 2026 AGENDA A. Report of the FIDE President B. Report of the Chair of the Constitutional Commission C. Roll Call Section 1 – Financial matters 1.1 Report of the FIDE Treasurer 1.2 FIDE Budget for 2027 and provisional FIDE budget for the y…"
-    },
-    {
       "title": "World Championship Game 3: A lively draw ahead of the first rest day",
       "link": "https://en.chessbase.com/post/world-championship-2026-3",
       "source": "ChessBase",
@@ -478,13 +513,6 @@
       "summary": "GM Hikaru Nakamura's dynasty of dominance has been extended after he won his 75th career Bullet Brawl title on Saturday. With a score of 183, Nakamura was the convincing winner of $400 first prize. GM Arjun Erigaisi, who was Nakamura's most dange..."
     },
     {
-      "title": "FIDE Calls Carlsen's Forfeits 'Unacceptable,' Refers His Conduct To Ethics Commission",
-      "link": "https://www.chess.com/news/view/fide-carlsen-total-chess-forfeits-ethics-commission",
-      "source": "Chess.com",
-      "date": "2026-11-21T19:13:00.000Z",
-      "summary": "FIDE will refer GM Magnus Carlsen's conduct at the Total Chess World Championship Tour Pilot to its Ethics and Disciplinary Commission (EDC), describing his forfeits as \"unacceptable.&rdquo; The tournament&rsquo;s arbiters will also face a separat..."
-    },
-    {
       "title": "Total Chess Pilot 2026 - Games and Results",
       "link": "https://theweekinchess.com/chessnews/events/total-chess-pilot-2026",
       "source": "The Week in Chess",
@@ -539,13 +567,6 @@
       "source": "The Week in Chess",
       "date": "2026-10-22T22:12:00.000Z",
       "summary": "The US Chess Championships took place in Saint Louis Fri 9th Oct to Wed 21st Oct 2026. Wesley So won his fourth title after a tie-break win against defending champion Fabiano Caruana (winner the last four years 2022-25 champion). So had led by a point from…"
-    },
-    {
-      "title": "Ending the Boycott",
-      "link": "https://lichess.org/@/Lichess/blog/ending-the-boycott/Y82ZBf6S",
-      "source": "Lichess",
-      "date": "2026-10-21T16:37:14.559Z",
-      "summary": "Lichess has resumed cooperation with US Chess after positive changes In August 2023, Lichess announced its boycott of both the US Chess Federation and the Saint Louis Chess Club due to serious concerns about their accountability for mishandling of sexual mi…"
     }
   ]
 }
