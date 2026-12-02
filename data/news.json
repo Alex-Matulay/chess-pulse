@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T05:25:46.364Z",
+  "updated": "2026-12-02T01:00:59.031Z",
   "sources": [
     "Chess.com",
     "Lichess",
@@ -8,6 +8,48 @@
     "The Week in Chess"
   ],
   "items": [
+    {
+      "title": "Nakamura Comes Back, For Back-To-Back Titled Tuesdays",
+      "link": "https://www.chess.com/news/view/nakamura-wins-titled-tuesday-december-1-2026",
+      "source": "Chess.com",
+      "date": "2026-12-01T22:41:00.000Z",
+      "summary": "GM Hikaru Nakamura won Titled Tuesday on December 1 (on an off day in the 2026 Salesforce FIDE World Championship), his second in a row. He became the first player to win consecutive Titled Tuesdays since GM Magnus Carlsen did on September 9-16, 2..."
+    },
+    {
+      "title": "December FIDE Ratings: Caruana Returns To No. 2 As Carlsen Drops 19 Points",
+      "link": "https://www.chess.com/news/view/december-2026-fide-rating-list",
+      "source": "Chess.com",
+      "date": "2026-12-01T18:40:00.000Z",
+      "summary": "GM Fabiano Caruana is back to world number-two on the December FIDE rating list, while GM Magnus Carlsen's lead at the top has shrunk to just 12 points, his narrowest margin since January 2019. The dramatic Total Chess World Championship Tour Pilo..."
+    },
+    {
+      "title": "London Chess Classic - Round 6 live",
+      "link": "https://en.chessbase.com/post/london-chess-classic-abdusattorov-aronian-ivanchuk-and-the-next-generation",
+      "source": "ChessBase",
+      "date": "2026-12-01T16:50:00.000Z",
+      "summary": "While Gukesh and Sindarov are battling for the world championship title in Geneva, the 16th London Chess Classic, featuring a Masters and a Challengers section, is taking place from 25 November to 4 December. Defending champion Nodirbek Abdusattorov faces a…"
+    },
+    {
+      "title": "How To Watch FIDE World Championship 2026 Game 7",
+      "link": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-7",
+      "source": "Chess.com",
+      "date": "2026-12-01T14:00:00.000Z",
+      "summary": "The Salesforce FIDE World Championship 2026 between defending World Champion Gukesh Dommaraju and Challenger GM Javokhir Sindarov continues with game seven on Wednesday, December 2, at 9 a.m. ET / 15:00 CET /&nbsp; 7:30 p.m. IST. Sindarov has a t..."
+    },
+    {
+      "title": "WSTC 2026 Grand Final heads to Istanbul",
+      "link": "https://www.fide.com/wstc-2026-grand-final-heads-to-istanbul/",
+      "source": "FIDE",
+      "date": "2026-12-01T09:00:00.000Z",
+      "summary": "The FIDE ISCF World Schools Team Championship 2026 reaches its final chapter this December in Istanbul, Türkiye. From 25 to 30 December, sixteen school teams will meet at the Safir Hall, WOW Convention Center, to decide the first world champions under the n…"
+    },
+    {
+      "title": "FIDE December 2026 rating list published",
+      "link": "https://www.fide.com/fide-december-2026-rating-list-published/",
+      "source": "FIDE",
+      "date": "2026-12-01T08:51:00.000Z",
+      "summary": "The Total Chess World Championship Tour Pilot in Budapest has had a major impact on the FIDE December 2026 rating list alongside several tournaments in Asia. Fabiano Caruana earned 9 rating points in the Hungarian capital, moved to the second position on th…"
+    },
     {
       "title": "WCC 2026 Round 6: Sindarov increases the lead after a sharp exchange sacrifice",
       "link": "https://lichess.org/@/Lichess/blog/wcc-2026-round-6-sindarov-increases-the-lead-after-a-sharp-exchange-sacrifice/CX4FMi5e",
@@ -233,13 +275,6 @@
       "summary": "Date: December 27, 2026 AGENDA A. Report of the FIDE President B. Report of the Chair of the Constitutional Commission C. Roll Call Section 1 – Financial matters 1.1 Report of the FIDE Treasurer 1.2 FIDE Budget for 2027 and provisional FIDE budget for the y…"
     },
     {
-      "title": "4th FIDE Council meeting 24 November, 2026: List of decisions",
-      "link": "https://www.fide.com/4th-fide-council-meeting-24-november-2026-list-of-decisions/",
-      "source": "FIDE",
-      "date": "2026-11-27T17:07:48.000Z",
-      "summary": "4th FIDE Council meeting 24 November 2026 List of decisions CM4-2026/01 To note President’s report. CM4-2026/02 To approve Treasurer’s report. CM4-2026/03 To preliminarily approve the FIDE budget for the year 2027 and the provisional FIDE budget for the yea…"
-    },
-    {
       "title": "World Championship Game 3: A lively draw ahead of the first rest day",
       "link": "https://en.chessbase.com/post/world-championship-2026-3",
       "source": "ChessBase",
@@ -266,13 +301,6 @@
       "source": "Chess.com",
       "date": "2026-11-26T21:30:00.000Z",
       "summary": "World Champion Gukesh Dommaraju's early surprise of playing the Rio de Janeiro Variation of the Berlin gave him a 50-minute lead on the clock, with GM Javokhir Sindarov ultimately reaching move 40 with just six seconds to spare. The game was a thr..."
-    },
-    {
-      "title": "Salesforce FIDE World Championship, Game 3: A tense fight ends in a draw",
-      "link": "https://www.fide.com/salesforce-fide-world-championship-game-3-a-tense-fight-ends-in-a-draw/",
-      "source": "FIDE",
-      "date": "2026-11-26T21:18:21.000Z",
-      "summary": "The third game of the Salesforce FIDE World Championship Match 2026 in Geneva ended in a draw after a 60-move battle. The match is tied at 1½–1½ heading into the rest day. The ceremonial first move was made by Mike Klein, Chess.com Senior Journalist and Con…"
     },
     {
       "title": "Scandinavian Stars Bjerre, Haug Join Martinez In 3 0 Thursday Triumph",
@@ -455,27 +483,6 @@
       "source": "Chess.com",
       "date": "2026-11-21T19:13:00.000Z",
       "summary": "FIDE will refer GM Magnus Carlsen's conduct at the Total Chess World Championship Tour Pilot to its Ethics and Disciplinary Commission (EDC), describing his forfeits as \"unacceptable.&rdquo; The tournament&rsquo;s arbiters will also face a separat..."
-    },
-    {
-      "title": "New Classic Games App In Beta, Play And Learn 10 Incredible Games!",
-      "link": "https://www.chess.com/news/view/announcing-classic-games-beta",
-      "source": "Chess.com",
-      "date": "2026-11-21T14:34:49.000Z",
-      "summary": "We're excited to announce the open Beta of Classic, our new online platform featuring some of the world's most traditional and beloved games. You can now play and learn 10 games, including sudoku, mahjong, Go, solitaire, checkers, and more, all in..."
-    },
-    {
-      "title": "Lazavik Cruises Into Speed Chess Quarterfinals With 12-8 Win Over Andreikin",
-      "link": "https://www.chess.com/news/view/2026-speed-chess-championship-r16-lazavik-andreikin",
-      "source": "Chess.com",
-      "date": "2026-11-21T00:15:00.000Z",
-      "summary": "GM Denis Lazavik is through to face either GM Wesley So or GM Praggnanandhaa Rameshbabu in the Quarterfinals of the Speed Chess Championship XI after defeating GM Dmitry Andreikin 12-8 in the Round of 16. Lazavik won the first game before drawing ..."
-    },
-    {
-      "title": "Firouzja Wins Total Chess World Championship Tour Pilot",
-      "link": "https://www.chess.com/news/view/firouzja-wins-2026-total-chess-world-championship-tour-pilot",
-      "source": "Chess.com",
-      "date": "2026-11-20T21:07:00.000Z",
-      "summary": "GM Alireza Firouzja came back from behind to win the Total Chess World Championship on its 10th and final day. He came into Friday down a set against&nbsp;GM Anish Giri, but won the second set 13-8. He went on to win the tournament and $80,000 in ..."
     },
     {
       "title": "Total Chess Pilot 2026 - Games and Results",
