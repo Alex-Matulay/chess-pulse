@@ -1,7 +1,6 @@
 {
-  "updated": "2026-12-03T23:26:46.724Z",
+  "updated": "2026-12-04T12:41:27.678Z",
   "sources": [
-    "Chess.com",
     "Lichess",
     "ChessBase",
     "FIDE",
@@ -9,11 +8,39 @@
   ],
   "items": [
     {
-      "title": "Daniel King analyses Game 8",
+      "title": "Chess on a CV wins 13 to 1 with senior managers and professionals surveyed",
+      "link": "https://www.fide.com/chess-on-a-cv-wins-13-to-1-with-senior-managers-and-professionals-surveyed/",
+      "source": "FIDE",
+      "date": "2026-12-04T11:00:00.000Z",
+      "summary": "New UK research commissioned by World Chess, the official FIDE gaming platform, shows how chess is seen by the people who hire Chess teaches you to sit with a hard problem, lose, and come back stronger. New research suggests the people who hire notice too:…"
+    },
+    {
+      "title": "FIDE World Rapid & Blitz Championships 2026: Registration deadline extended",
+      "link": "https://www.fide.com/fide-world-rapid-blitz-championships-2026-registration-deadline-extended/",
+      "source": "FIDE",
+      "date": "2026-12-04T08:58:49.000Z",
+      "summary": "The FIDE World Rapid and Blitz Championships are the year-end highlight of the chess calendar. This year, the holiday-season spectacle comes to Istanbul, Türkiye, taking place on its traditional dates, from 26 to 30 December. Numerous top players have alrea…"
+    },
+    {
+      "title": "Daniel King analyses the draw in game 8 of the match in Geneva",
       "link": "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-4",
       "source": "ChessBase",
-      "date": "2026-12-03T19:51:08.000Z",
-      "summary": "The eight game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with an English Setup. Daniel King shows the key moments of Game 8 in his video analysis."
+      "date": "2026-12-04T08:23:34.000Z",
+      "summary": "The eighth game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with an English Setup. Daniel King shows the key moments of Game 8 in his video analysis."
+    },
+    {
+      "title": "WCC 2026 Round 8: Gukesh takes some risks, but the fight ends peacefully",
+      "link": "https://lichess.org/@/Lichess/blog/wcc-2026-round-8-gukesh-takes-some-risks-but-the-fight-ends-peacefully/b6cEMjlJ",
+      "source": "Lichess",
+      "date": "2026-12-04T01:22:29.334Z",
+      "summary": "The English Opening was GM Gukesh D’s choice, with GM Javokhir Sindarov replying symmetrically with 1... c5. Gukesh’s 2. b3 caused a little surprise, but Sindarov followed suit with 2... b6 and the game remained balanced until the world champion decided to…"
+    },
+    {
+      "title": "Comfortable draw for Sindarov in Game 8 - 8",
+      "link": "https://theweekinchess.com/twic-news-feed/comfortable-draw-for-sindarov-in-game-8",
+      "source": "The Week in Chess",
+      "date": "2026-12-03T23:20:00.000Z",
+      "summary": "Gukesh needs to win two games without reply to get back in the World Chess Championship match in Geneva. His choice of 1.c4 c5 2.b3 was aimed at getting a fresh unbalanced position. Sindarov thought for a few minutes and played 2..b6 and later 5...Bxf3 equa…"
     },
     {
       "title": "Salesforce FIDE World Championship Match 2026, Game 8: Sindarov holds his ground with a solid draw",
@@ -21,27 +48,6 @@
       "source": "FIDE",
       "date": "2026-12-03T19:02:34.000Z",
       "summary": "The eighth game of the Salesforce FIDE World Championship Match 2026 in Geneva ended in a draw after a relatively uneventful struggle, with Javokhir Sindarov successfully neutralising Gukesh Dommaraju‘s original opening idea. The traditional first-move cere…"
-    },
-    {
-      "title": "Sindarov Holds Quick Draw, Pressure Builds As Gukesh Trails",
-      "link": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-8",
-      "source": "Chess.com",
-      "date": "2026-12-03T17:00:00.000Z",
-      "summary": "Challenger GM Javokhir Sindarov continues to lead World Champion Gukesh Dommaraju by two points in the Salesforce FIDE World Championship 2026 after a draw in game eight on Thursday. The challenger equalized with Black against the English Opening ..."
-    },
-    {
-      "title": "11-Year-Old Aarit Kapil Scores Final IM Norm, Misses GM Norm Record By Half A Point",
-      "link": "https://www.chess.com/news/view/aarit-kapil-final-im-norm-funchal-open-2026",
-      "source": "Chess.com",
-      "date": "2026-12-03T15:52:12.000Z",
-      "summary": "FM Aarit Kapil secured his third and final international master norm in Madeira, Portugal, scoring 5.5/9 with a stunning 2575 rating performance. The 11-year-old finished just half a point short of becoming the youngest player in history to score ..."
-    },
-    {
-      "title": "World Championship: A safe draw with black for Sindarov",
-      "link": "https://en.chessbase.com/post/world-championship-2026-live",
-      "source": "ChessBase",
-      "date": "2026-12-03T14:45:00.000Z",
-      "summary": "The 2026 World Chess Championship match in Switzerland is seeing India's Gukesh Dommaraju defending the title he won in Singapore two years ago against Uzbekistan's Javokhir Sindarov. Both players are 20 years old, making it the youngest World Championship…"
     },
     {
       "title": "Daniel King analyses Game 7",
@@ -79,13 +85,6 @@
       "summary": "After two consecutive losses at the Salesforce FIDE World Championship Match 2026, Gukesh Dommaraju showed resilience, holding Javokhir Sindarov to a draw after a tense struggle. The challenger maintains his two-point lead and remains the clear favourite to…"
     },
     {
-      "title": "Welcome to the Endgame: Never Meet Your Heroes",
-      "link": "https://www.chess.com/news/view/chesscom-bots-december-2026-endgame-heroes",
-      "source": "Chess.com",
-      "date": "2026-12-02T16:00:00.000Z",
-      "summary": "Things are getting a little superpowered around here. This December, five Endgame Hero Bots are taking over the chessboard. Prove your chess skills against these formidable foes and collect exclusive flair as you defeat them. The fate of the board..."
-    },
-    {
       "title": "Remembering Vlastimil Hort",
       "link": "https://en.chessbase.com/post/remembering-vlastimil-hort",
       "source": "ChessBase",
@@ -100,32 +99,11 @@
       "summary": "Former Chancellor Rachel Reeves will help inspire the next generation of female chess players as she takes on a new role as Ambassador for Girls’ Chess. Guess who it was announced would receive the first funding allocation of £25,000 for the next year, with…"
     },
     {
-      "title": "Gukesh Presses With Black, Sindarov Holds With No Mistakes",
-      "link": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-7",
-      "source": "Chess.com",
-      "date": "2026-12-02T08:00:00.000Z",
-      "summary": "GM Javokhir Sindarov continues to lead World Champion Gukesh Dommaraju by two points in the Salesforce FIDE World Championship 2026 after a draw in game seven on Wednesday. In an Exchange French Defense, Gukesh created some chances with the black ..."
-    },
-    {
       "title": "The Sicilian Dragon: A brief history",
       "link": "https://en.chessbase.com/post/brief-history-sicilian-dragon",
       "source": "ChessBase",
       "date": "2026-12-01T23:50:00.000Z",
       "summary": "The Dragon Variation of the Sicilian Defence is a chess opening with plenty of character. It has been part of tournament history from the very beginning and has made some spectacular appearances in World Championship matches - for better or worse. Here is a…"
-    },
-    {
-      "title": "Nakamura Comes Back, For Back-To-Back Titled Tuesdays",
-      "link": "https://www.chess.com/news/view/nakamura-wins-titled-tuesday-december-1-2026",
-      "source": "Chess.com",
-      "date": "2026-12-01T22:41:00.000Z",
-      "summary": "GM Hikaru Nakamura won Titled Tuesday on December 1 (on an off day in the 2026 Salesforce FIDE World Championship), his second in a row. He became the first player to win consecutive Titled Tuesdays since GM Magnus Carlsen did on September 9-16, 2..."
-    },
-    {
-      "title": "December FIDE Ratings: Caruana Returns To No. 2 As Carlsen Drops 19 Points",
-      "link": "https://www.chess.com/news/view/december-2026-fide-rating-list",
-      "source": "Chess.com",
-      "date": "2026-12-01T18:40:00.000Z",
-      "summary": "GM Fabiano Caruana is back to world number-two on the December FIDE rating list, while GM Magnus Carlsen's lead at the top has shrunk to just 12 points, his narrowest margin since January 2019. The dramatic Total Chess World Championship Tour Pilo..."
     },
     {
       "title": "WSTC 2026 Grand Final heads to Istanbul",
@@ -140,13 +118,6 @@
       "source": "FIDE",
       "date": "2026-12-01T08:51:00.000Z",
       "summary": "The Total Chess World Championship Tour Pilot in Budapest has had a major impact on the FIDE December 2026 rating list alongside several tournaments in Asia. Fabiano Caruana earned 9 rating points in the Hungarian capital, moved to the second position on th…"
-    },
-    {
-      "title": "WCC 2026 Round 6: Sindarov increases the lead after a sharp exchange sacrifice",
-      "link": "https://lichess.org/@/Lichess/blog/wcc-2026-round-6-sindarov-increases-the-lead-after-a-sharp-exchange-sacrifice/CX4FMi5e",
-      "source": "Lichess",
-      "date": "2026-12-01T04:53:11.386Z",
-      "summary": "GM Javokhir Sindarov employed the risky Hyperaccelerated Dragon, trying to surprise GM Gukesh D. His exchange sacrifice on move 13 led to an extremely sharp position that put pressure on Gukesh’s king and clock, ultimately leading to a blunder on move 23 an…"
     },
     {
       "title": "Daniel King analyses Sindarov's second consecutive win in Geneva",
@@ -175,27 +146,6 @@
       "source": "The Week in Chess",
       "date": "2026-11-30T21:18:00.000Z",
       "summary": "Javokhir Sindarov took a giant leap towards becoming World Chess Champion after winning his second game in a row against Gukesh to take a 4-2 lead. Choosing a combative Sicilian sideline instead of the solid Petroff, he soon got chances. Sindarov sacrificed…"
-    },
-    {
-      "title": "Sindarov Wins Brilliancy With Rook Sacrifice, Takes 2-Point Lead",
-      "link": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-6",
-      "source": "Chess.com",
-      "date": "2026-11-30T17:59:00.000Z",
-      "summary": "Challenger GM Javokhir Sindarov has taken a two-point lead, 4-2 against World Champion Gukesh Dommaraju, after winning game six of the Salesforce FIDE World Championship 2026 on Monday with the black pieces. Directly out of the opening, Sindarov p..."
-    },
-    {
-      "title": "Aronian, Yip Lead London Chess Classic After Round 5",
-      "link": "https://www.chess.com/news/view/2026-london-chess-classic-rounds-2-5",
-      "source": "Chess.com",
-      "date": "2026-11-30T17:58:00.000Z",
-      "summary": "GM Levon Aronian leads the XTX Markets London Chess Classic 2026 on 4/5, after picking up wins over English GMs Shreyas Royal, Michael Adams, and Gawain Maroroa Jones. He's trailed by half a point by defending champion GM Nodirbek Abdusattorov, wh..."
-    },
-    {
-      "title": "Vaz Becomes Youngest-Ever World Junior Champion At 15 As India Sweeps Titles",
-      "link": "https://www.chess.com/news/view/vaz-savitha-shri-win-world-junior-championship-2026",
-      "source": "Chess.com",
-      "date": "2026-11-30T13:49:12.000Z",
-      "summary": "Fifteen-year-old GM Ethan Vaz won the 2026 World Junior Championship in Caracas, Venezuela, and broke a 38-year-old record to become the youngest World Junior Champion in history. 19-year-old IM Savitha Shri took the Girls' title, giving India the..."
     },
     {
       "title": "ChessBase 27: The Opening Catalog",
@@ -247,25 +197,11 @@
       "summary": "After a week of exciting battles and intense competition, the FIDE World Cadet Chess Championship 2026 (U8, U10, and U12) in Batumi has crowned its champions and medalists. For the first time, the championship was held in a new format, bringing together 48…"
     },
     {
-      "title": "Challenger Sindarov Scores 1st Win After Endgame Blunder By Gukesh",
-      "link": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-5",
-      "source": "Chess.com",
-      "date": "2026-11-29T07:00:00.000Z",
-      "summary": "Challenger GM Javokhir Sindarov has taken a 3-2 lead against World Champion Gukesh Dommaraju after scoring the first win in game five of the Salesforce FIDE World Championship 2026. Gukesh reached an equal heavy-piece endgame, but with under 10 mi..."
-    },
-    {
       "title": "World Championship Game 4: A Petroff, cool opening ideas, a draw",
       "link": "https://en.chessbase.com/post/world-championship-2026-4",
       "source": "ChessBase",
       "date": "2026-11-29T06:50:00.000Z",
       "summary": "A fourth consecutive draw at the World Chess Championship in Geneva saw Gukesh Dommaraju surprise Javokhir Sindarov with some unusual ideas in the Petroff Defence, most notably the remarkable 9.Qb1. The Uzbek grandmaster responded accurately, though, as nei…"
-    },
-    {
-      "title": "Nakamura Skips More Than 30 Minutes Of Bullet Brawl, Still Wins",
-      "link": "https://www.chess.com/news/view/hikaru-nakamura-wins-bullet-brawl-nov-28-2026",
-      "source": "Chess.com",
-      "date": "2026-11-29T05:55:00.000Z",
-      "summary": "GM Hikaru Nakamura achieved one of the most astonishing feats in Bullet Brawl history on Saturday, winning the tournament despite missing more than 30 minutes of the event to record a YouTube recap of the Salesforce FIDE World Championship 2026. ..."
     },
     {
       "title": "Daniel King analyses game 4 of the World Championship match",
@@ -282,20 +218,6 @@
       "summary": "Gukesh again showed another striking idea when he uncorked 9.Qb1 in an already very rare sideline of the Petroff. The game eventually fizzled out into a draw by repetition on move 34. Both players are showing they are in good form with accurate well-prepare…"
     },
     {
-      "title": "Salesforce FIDE World Championship Match 2026, Game 4: A battle of nerves without a breakthrough",
-      "link": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-4-a-battle-of-nerves-without-a-breakthrough/",
-      "source": "FIDE",
-      "date": "2026-11-28T20:11:41.000Z",
-      "summary": "Game four of the Salesforce FIDE World Championship Match 2026 in Geneva unfolded as a tense yet balanced struggle. Both contenders once again displayed a high level of play, eventually steering the game towards a draw. The special guest of the day was Andr…"
-    },
-    {
-      "title": "Ethan Vaz and Savitha Shri B crowned Under-20 World Champions in Caracas",
-      "link": "https://www.fide.com/ethan-vaz-and-savitha-shri-b-crowned-under-20-world-champions-in-caracas/",
-      "source": "FIDE",
-      "date": "2026-11-28T15:29:46.000Z",
-      "summary": "The 2026 World Junior Chess Championship (Under-20) in Caracas came to a successful conclusion with a closing ceremony attended by representatives of the organisers, players and guests. The competition brought together 103 participants from 32 countries ove…"
-    },
-    {
       "title": "London Chess Classic: Aronian defeats Adams, becomes sole leader",
       "link": "https://en.chessbase.com/post/london-chess-classic-2026-3",
       "source": "ChessBase",
@@ -303,32 +225,11 @@
       "summary": "Levon Aronian took the sole lead in the Masters section of the London Chess Classic after beating Michael Adams in round three. Gawain Maroroa Jones, Nodirbek Abdusattorov and Andy Woodward stand half a point behind the leader, while 17-year-old Ihor Samune…"
     },
     {
-      "title": "Sindarov Holds Draw In Game 4 As Gukesh Again Springs Early Surprise",
-      "link": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-4",
-      "source": "Chess.com",
-      "date": "2026-11-28T11:30:00.000Z",
-      "summary": "World Champion Gukesh Dommaraju again sprang a surprise on move five, this time with White against GM Javokhir Sindarov's Petroff Defense, but the challenger stayed calm, found all the necessary moves, and it was ultimately Gukesh who claimed a fo..."
-    },
-    {
-      "title": "Nakamura Wins A Crucial Freestyle Friday",
-      "link": "https://www.chess.com/news/view/freestyle-friday-november-27-2026",
-      "source": "Chess.com",
-      "date": "2026-11-28T11:16:37.000Z",
-      "summary": "GM Hikaru Nakamura turned up at the Freestyle Friday on November 27 and won the event with a 10/11 score after saving himself from many tough situations, while GM Sina Movahed, IM Sergey Sklokin-Bagiyan, and FM Artin Ashraf all improved their chan..."
-    },
-    {
       "title": "Switzerland's rich chess tournament history",
       "link": "https://en.chessbase.com/post/switzerland-rich-chess-tournament-history",
       "source": "ChessBase",
       "date": "2026-11-28T02:00:00.000Z",
       "summary": "The 2026 World Chess Championship is taking place in Switzerland, a country with a rich chess tradition. A chess festival has been attracting amateurs and professionals for many decades, while the Alpine nation has also hosted a World Chess Championship and…"
-    },
-    {
-      "title": "Firouzja Demolishes Artemiev in 5-Minute Chess, Then Sets Unusual Bullet Record",
-      "link": "https://www.chess.com/news/view/2026-speed-chess-championship-r16-firouzja-artemiev",
-      "source": "Chess.com",
-      "date": "2026-11-28T01:00:00.000Z",
-      "summary": "GM Alireza Firouzja powered to a 6-1 lead in his Speed Chess Championship XI match against GM Vladislav Artemiev and then eased to an 11-7 victory to book a spot in the Quarterfinals against GM Javokhir Sindarov or GM Fabiano Caruana. The match se..."
     },
     {
       "title": "World Class commentary meets cutting-edge technology at Salesforce FIDE World Championship Match",
@@ -345,27 +246,6 @@
       "summary": "World Chess Championship Game 3. Javokhir Sindarov and Gukesh played another high quality game where both sides showed ambition in a level position. Gukesh had equalised with Black by reviving an old Berlin variation."
     },
     {
-      "title": "Gukesh, Sindarov Both Push For Win As Game 3 Ends In Thrilling Draw",
-      "link": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-3",
-      "source": "Chess.com",
-      "date": "2026-11-26T21:30:00.000Z",
-      "summary": "World Champion Gukesh Dommaraju's early surprise of playing the Rio de Janeiro Variation of the Berlin gave him a 50-minute lead on the clock, with GM Javokhir Sindarov ultimately reaching move 40 with just six seconds to spare. The game was a thr..."
-    },
-    {
-      "title": "Scandinavian Stars Bjerre, Haug Join Martinez In 3 0 Thursday Triumph",
-      "link": "https://www.chess.com/news/view/bjerre-haug-martinez-3-0-thursday-11-26-2026",
-      "source": "Chess.com",
-      "date": "2026-11-26T21:00:00.000Z",
-      "summary": "GM Jonas Buhl Bjerre, IM Havard Haug, and GM Jose Martinez were all outright victors of the November 26 3 0 Thursday events, each winning with commanding scores of 10/11. Bjerre's win was particularly special as it was his first title, and the fi..."
-    },
-    {
-      "title": "Abdusattorov, Woodward Start With Wins In London Chess Classic",
-      "link": "https://www.chess.com/news/view/2026-london-chess-classic-round-1",
-      "source": "Chess.com",
-      "date": "2026-11-25T22:38:00.000Z",
-      "summary": "GMs Nodirbek Abdusattorov and Andy Woodward started with wins in round one of the XTX Markets London Chess Classic 2026 on Wednesday. Defending Champion Abdusattorov (with White) defeated GM Shreyas Royal in a Benoni pawn structure with reversed c..."
-    },
-    {
       "title": "Gukesh's London System doesn't surprise Sindarov - 2",
       "link": "https://theweekinchess.com/twic-news-feed/gukeshs-london-system-doesnt-surprise-sindarov",
       "source": "The Week in Chess",
@@ -380,32 +260,11 @@
       "summary": "The 16th XTX Markets London Chess Classic takes place Tue 24th Nov to Mon 7th Dec 2026. Masters: Vasyl Ivanchuk, Gawain Maroroa Jones, Nodirbek Abdusattorov, Levon Aronian, Ihor Samunenkov, Andy Woodward, Luke J McShane, Shreyas Royal, Michael Adams, Sarin…"
     },
     {
-      "title": "Gukesh-Sindarov Game 2 Ends Abruptly In 20-Move London System Draw",
-      "link": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-2",
-      "source": "Chess.com",
-      "date": "2026-11-25T07:56:00.000Z",
-      "summary": "World Champion Gukesh Dommaraju played the London System in game two of the Salesforce FIDE World Championship 2026, but Challenger GM Javokhir Sindarov was ready. Once again, Gukesh fell behind on the clock, but just when Sindarov had gone for a ..."
-    },
-    {
       "title": "World Chess Championship off to a promising start - 1",
       "link": "https://theweekinchess.com/twic-news-feed/world-chess-championship-off-to-a-promising-start",
       "source": "The Week in Chess",
       "date": "2026-11-25T00:36:00.000Z",
       "summary": "Game one of the FIDE World Chess Championship in Geneva was a Berlin Defence drawn by repetition in 38 moves. Javokhir Sindarov opened with 1.e4 and found an older variation that tested his opponent. Gukesh fell behind on the clock but continued to find goo…"
-    },
-    {
-      "title": "Gukesh Survives Pressure To Hold Sindarov To Draw In World Championship Game 1",
-      "link": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-1",
-      "source": "Chess.com",
-      "date": "2026-11-24T21:20:00.000Z",
-      "summary": "GM Javokhir Sindarov seemed to get the better of a tense opening battle in game one of the Salesforce FIDE World Championship 2026, but World Champion Gukesh Dommaraju survived pressure on the board and clock to make a draw. Sindarov, who faced th..."
-    },
-    {
-      "title": "Nakamura Widens Lead In Esports World Cup Qualification Standings",
-      "link": "https://www.chess.com/news/view/nakamura-wins-titled-tuesday-november-24-2026",
-      "source": "Chess.com",
-      "date": "2026-11-24T20:16:14.000Z",
-      "summary": "The 2026 Salesforce FIDE World Championship also began on November 24, but Titled Tuesday continued apace, with its ongoing role in qualification for one of next year's biggest chess competitions, the 2027 Esports World Cup (EWC). GM Hikaru Nakamu..."
     },
     {
       "title": "World Chess Championship 2026 - Games and Results",
@@ -415,46 +274,11 @@
       "summary": "The World Chess Championship 2026 takes place Tue 24th November to Sat 12th December 2026 in Geneva, Switzerland. Defending Champion Gukesh Dommaraju from India faces challenger Javokhir Sindarov. I will have live moves. Sindarov has the white pieces in gam…"
     },
     {
-      "title": "Mizzou Defeats UTD In Tiebreaks To Win Collegiate Chess League",
-      "link": "https://www.chess.com/news/view/ccl-finals-fall-2026",
-      "source": "Chess.com",
-      "date": "2026-11-23T20:45:00.000Z",
-      "summary": "The University of Missouri (Mizzou) defeated the defending champions, University of Texas at Dallas (UTD) in an exciting final match of the Collegiate Chess League Fall 2026 (CCL). Mizzou couldn't hold onto their early lead, allowing the match to ..."
-    },
-    {
-      "title": "🏆 Lagno Clinches WR Women's Chess Tour Grand Final, Yip Wins Rapid Portion",
-      "link": "https://www.chess.com/news/view/lagno-wins-2026-wr-womens-chess-tour-grand-final",
-      "source": "Chess.com",
-      "date": "2026-11-23T20:29:00.000Z",
-      "summary": "GM Kateryna Lagno won the WR Women's Chess Tour - Grand Final 2026 on Monday after finishing second in both the rapid and blitz portions, clinching the inaugural title in the Semifinals. GM Anna Muzychuk won the blitz portion on Sunday, while IM C..."
-    },
-    {
-      "title": "Watch The Salesforce FIDE World Chess Championship On Twitch To Earn Exclusive Flairs",
-      "link": "https://www.chess.com/news/view/fide-world-championship-2026-twitch-drops",
-      "source": "Chess.com",
-      "date": "2026-11-23T17:00:00.000Z",
-      "summary": "The much-anticipated Salesforce FIDE World Championship is about to start. This Tuesday, two stars from two of the world's strongest chess powerhouses will clash for the highest title in chess. On one side, Indian GM Gukesh Dommaraju will fight to..."
-    },
-    {
-      "title": "Vishy Anand's Gukesh-Sindarov World Championship Predictions",
-      "link": "https://www.chess.com/news/view/vishy-anand-gukesh-sindarov-world-championship-predictions",
-      "source": "Chess.com",
-      "date": "2026-11-23T10:57:24.000Z",
-      "summary": "We caught up with five-time World Champion Viswanathan Anand ahead of the 2026 World Chess Championship match between reigning World Champion Gukesh Dommaraju and challenger GM Javokhir Sindarov. With Sindarov coming off a spectacular Candidates v..."
-    },
-    {
       "title": "2026 World Chess Championship Preview: GM Gukesh D vs. GM Javokhir Sindarov",
       "link": "https://lichess.org/@/Lichess/blog/2026-world-chess-championship-preview-gm-gukesh-d-vs-gm-javokhir-sindarov/FMsYNhys",
       "source": "Lichess",
       "date": "2026-11-22T23:00:02.149Z",
       "summary": "GM Gukesh D is defending his title against challenger GM Javokhir Sindarov in Switzerland starting on Tuesday, November 24. Lichess will show all the games on our tournament broadcast page, provide daily world championship articles , featuring annotations b…"
-    },
-    {
-      "title": "Muzychuk Wins Blitz Portion Of WR Women's Chess Tour Grand Final",
-      "link": "https://www.chess.com/news/view/2026-wr-womens-chess-tour-grand-final-day-1",
-      "source": "Chess.com",
-      "date": "2026-11-22T21:59:00.000Z",
-      "summary": "GM Anna Muzychuk won the blitz portion of the WR Women's Chess Tour - Grand Final 2026 after defeating GM Kateryna Lagno 2.5-1.5 in the Final. Muzychuk leads the event, but there is a full rapid knockout tournament to go. The second and final day..."
     },
     {
       "title": "Total Chess Pilot 2026 - Games and Results",
