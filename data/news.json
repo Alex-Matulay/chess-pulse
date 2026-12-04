@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T12:41:27.678Z",
+  "updated": "2026-12-04T21:19:09.552Z",
   "sources": [
     "Lichess",
     "ChessBase",
@@ -7,6 +7,27 @@
     "The Week in Chess"
   ],
   "items": [
+    {
+      "title": "Daniel King analyses game 9 of the match in Geneva",
+      "link": "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-8",
+      "source": "ChessBase",
+      "date": "2026-12-04T22:04:46.000Z",
+      "summary": "The 9th game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with a Modern Defence. Daniel King shows the key moments of Game 9 in his video analysis."
+    },
+    {
+      "title": "Statement by the FIDE Council",
+      "link": "https://www.fide.com/statement-by-the-fide-council/",
+      "source": "FIDE",
+      "date": "2026-12-04T19:57:55.000Z",
+      "summary": "The FIDE Council has taken note of the statement issued by the U.S. Securities and Exchange Commission (SEC) on December 4, 2026 regarding the filing of a civil lawsuit against Freedom Holding Corp. and its CEO, Mr. Timur Turlov. President Turlov informed t…"
+    },
+    {
+      "title": "World Championship: Game nine, a double-edged battle, ends in a draw",
+      "link": "https://en.chessbase.com/post/world-championship-2026-live",
+      "source": "ChessBase",
+      "date": "2026-12-04T14:45:00.000Z",
+      "summary": "The 2026 World Chess Championship match in Switzerland is seeing India's Gukesh Dommaraju defending the title he won in Singapore two years ago against Uzbekistan's Javokhir Sindarov. Both players are 20 years old, making it the youngest World Championship…"
+    },
     {
       "title": "Chess on a CV wins 13 to 1 with senior managers and professionals surveyed",
       "link": "https://www.fide.com/chess-on-a-cv-wins-13-to-1-with-senior-managers-and-professionals-surveyed/",
@@ -188,13 +209,6 @@
       "source": "FIDE",
       "date": "2026-11-29T20:51:29.000Z",
       "summary": "Javokhir Sindarov took the first decisive game of the Salesforce FIDE World Championship Match 2026. Gukesh Dommaraju came under considerable pressure from the opening but managed to reach a good position, only to falter when he exchanged queens and entered…"
-    },
-    {
-      "title": "Winners crowned at FIDE World Cadet Chess Championship 2026",
-      "link": "https://www.fide.com/winners-crowned-at-fide-world-cadet-chess-championship-2026/",
-      "source": "FIDE",
-      "date": "2026-11-29T15:29:19.000Z",
-      "summary": "After a week of exciting battles and intense competition, the FIDE World Cadet Chess Championship 2026 (U8, U10, and U12) in Batumi has crowned its champions and medalists. For the first time, the championship was held in a new format, bringing together 48…"
     },
     {
       "title": "World Championship Game 4: A Petroff, cool opening ideas, a draw",
