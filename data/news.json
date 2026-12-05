@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T12:52:21.436Z",
+  "updated": "2026-12-05T21:04:56.295Z",
   "sources": [
     "Lichess",
     "ChessBase",
@@ -7,6 +7,20 @@
     "The Week in Chess"
   ],
   "items": [
+    {
+      "title": "Arte & Lógica win inaugural Brazilian Corporate Chess Championship",
+      "link": "https://en.chessbase.com/post/arte-logica-brazilian-corporate-ch",
+      "source": "ChessBase",
+      "date": "2026-12-05T18:30:00.000Z",
+      "summary": "The inaugural Brazilian Corporate Team Chess Championship brought together 23 teams in João Pessoa from 20 to 22 November. \"Arte & Lógica Educativa\" claimed the title with six wins in as many matches, fielding a combination of experienced players and young…"
+    },
+    {
+      "title": "ChessBase on site: All about the new products at the World Championship stand in Geneva",
+      "link": "https://en.chessbase.com/post/chessbase-stand-world-championship-2026",
+      "source": "ChessBase",
+      "date": "2026-12-05T16:40:00.000Z",
+      "summary": "What have you always wanted to know about ChessBase? Come along to the World Championship stand and ask the experts. ChessBase not only provides coverage of the 2026 World Chess Championship between defending champion Gukesh Dommaraju and challenger Javokhi…"
+    },
     {
       "title": "World Championship Game 9: Gukesh muddies the waters, Sindarov misses winning chances",
       "link": "https://en.chessbase.com/post/world-championship-2026-9",
@@ -356,13 +370,6 @@
       "source": "The Week in Chess",
       "date": "2026-10-22T22:12:00.000Z",
       "summary": "The US Chess Championships took place in Saint Louis Fri 9th Oct to Wed 21st Oct 2026. Wesley So won his fourth title after a tie-break win against defending champion Fabiano Caruana (winner the last four years 2022-25 champion). So had led by a point from…"
-    },
-    {
-      "title": "Ending the Boycott",
-      "link": "https://lichess.org/@/Lichess/blog/ending-the-boycott/Y82ZBf6S",
-      "source": "Lichess",
-      "date": "2026-10-21T16:37:14.559Z",
-      "summary": "Lichess has resumed cooperation with US Chess after positive changes In August 2023, Lichess announced its boycott of both the US Chess Federation and the Saint Louis Chess Club due to serious concerns about their accountability for mishandling of sexual mi…"
     }
   ]
 }
