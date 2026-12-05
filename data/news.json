@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T03:16:46.485Z",
+  "updated": "2026-12-05T12:52:21.436Z",
   "sources": [
     "Lichess",
     "ChessBase",
@@ -7,6 +7,20 @@
     "The Week in Chess"
   ],
   "items": [
+    {
+      "title": "World Championship Game 9: Gukesh muddies the waters, Sindarov misses winning chances",
+      "link": "https://en.chessbase.com/post/world-championship-2026-9",
+      "source": "ChessBase",
+      "date": "2026-12-05T12:30:00.000Z",
+      "summary": "The most error-ridden but also the most enthralling game of the World Chess Championship in Geneva ended in a 41-move draw. Gukesh Dommaraju opted for the Modern Defence, looking to create winning chances with black, while Javokhir Sindarov missed opportuni…"
+    },
+    {
+      "title": "WCC 2026 Round 9: Mutual mistakes surprisingly lead to a draw",
+      "link": "https://lichess.org/@/Lichess/blog/wcc-2026-round-9-mutual-mistakes-surprisingly-lead-to-a-draw/26kMccRa",
+      "source": "Lichess",
+      "date": "2026-12-05T03:51:11.675Z",
+      "summary": "With the end of the match approaching, GM Gukesh D resorted to the Modern Defense in order to reduce his two-point deficit. GM Javokhir Sindarov chose an ambitious setup that involved long castling and early g4- and h4-pushes. Gukesh even had a slight edge…"
+    },
     {
       "title": "Salesforce FIDE World Championship Match 2026, Game 9: Roller-coaster game ends in a draw",
       "link": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-9-roller-coaster-game-ends-in-a-draw/",
@@ -34,13 +48,6 @@
       "source": "FIDE",
       "date": "2026-12-04T19:57:55.000Z",
       "summary": "The FIDE Council has taken note of the statement issued by the U.S. Securities and Exchange Commission (SEC) on December 4, 2026 regarding the filing of a civil lawsuit against Freedom Holding Corp. and its CEO, Mr. Timur Turlov. President Turlov informed t…"
-    },
-    {
-      "title": "World Championship: Game nine, a double-edged battle, ends in a draw",
-      "link": "https://en.chessbase.com/post/world-championship-2026-live",
-      "source": "ChessBase",
-      "date": "2026-12-04T14:45:00.000Z",
-      "summary": "The 2026 World Chess Championship match in Switzerland is seeing India's Gukesh Dommaraju defending the title he won in Singapore two years ago against Uzbekistan's Javokhir Sindarov. Both players are 20 years old, making it the youngest World Championship…"
     },
     {
       "title": "Chess on a CV wins 13 to 1 with senior managers and professionals surveyed",
@@ -90,13 +97,6 @@
       "source": "ChessBase",
       "date": "2026-12-03T02:18:51.000Z",
       "summary": "The seventh game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with a French. Daniel King shows the key moments of Game 7 in his video analysis."
-    },
-    {
-      "title": "WCC 2026 Round 7: Gukesh piles on the pressure, but Sindarov holds",
-      "link": "https://lichess.org/@/Lichess/blog/wcc-2026-round-7-gukesh-piles-on-the-pressure-but-sindarov-holds/cbdWSQsd",
-      "source": "Lichess",
-      "date": "2026-12-03T01:55:32.742Z",
-      "summary": "World Champion GM Gukesh D clearly indicated his desire to play for a win already on move 1 by playing the French Defense, but GM Javokhir Sindarov tried to play it safe with the Exchange variation. Gukesh chose a rare and combative setup, and his efforts f…"
     },
     {
       "title": "Gukesh steadies the ship with a draw in game 7 - 7",
