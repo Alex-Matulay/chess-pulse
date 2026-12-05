@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T21:19:09.552Z",
+  "updated": "2026-12-05T03:16:46.485Z",
   "sources": [
     "Lichess",
     "ChessBase",
@@ -8,11 +8,25 @@
   ],
   "items": [
     {
-      "title": "Daniel King analyses game 9 of the match in Geneva",
+      "title": "Salesforce FIDE World Championship Match 2026, Game 9: Roller-coaster game ends in a draw",
+      "link": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-9-roller-coaster-game-ends-in-a-draw/",
+      "source": "FIDE",
+      "date": "2026-12-04T22:21:37.000Z",
+      "summary": "In the most exciting game of the match so far, Javokhir Sindarov came close to defeating Gukesh Dommaraju after the World Champion took early risks and launched an ambitious attack. Following a breathtaking time scramble, the game eventually simplified into…"
+    },
+    {
+      "title": "Daniel King analyses the very exciting game 9 from the match in Geneva",
       "link": "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-8",
       "source": "ChessBase",
       "date": "2026-12-04T22:04:46.000Z",
-      "summary": "The 9th game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with a Modern Defence. Daniel King shows the key moments of Game 9 in his video analysis."
+      "summary": "The ninth game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with a Modern Defence and developed into a sharp, double-edged battle. Daniel King shows the key moments of Game 9 in his…"
+    },
+    {
+      "title": "Gukesh survives to fight another day after a wild game 9 - 9",
+      "link": "https://theweekinchess.com/twic-news-feed/gukesh-survives-to-fight-another-day-after-a-wild-game-9",
+      "source": "The Week in Chess",
+      "date": "2026-12-04T21:51:00.000Z",
+      "summary": "Gukesh came prepared for a fight in game 9 but instead he almost lost in a very exciting game. Gukesh chose the Modern today in search of a sharp game, a decision that didn't surprise Sindarov given his opponent's need for a win. Gukesh was doing well for a…"
     },
     {
       "title": "Statement by the FIDE Council",
@@ -202,13 +216,6 @@
       "source": "The Week in Chess",
       "date": "2026-11-29T21:53:00.000Z",
       "summary": "Javokhir Sindarov won game five of his World Chess Championship match against Gukesh to take a 3-2 lead. Sindarov switched from the 1.e4 of the first two games to 1.Nf3 and he gained an advantage. 15.Rfd1 (15.h4) was inaccurate and led to equality but Sinda…"
-    },
-    {
-      "title": "Salesforce FIDE World Championship Match 2026, Game 5: Sindarov strikes first as Gukesh blunders",
-      "link": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-5-sindarov-strikes-first-as-gukesh-blunders/",
-      "source": "FIDE",
-      "date": "2026-11-29T20:51:29.000Z",
-      "summary": "Javokhir Sindarov took the first decisive game of the Salesforce FIDE World Championship Match 2026. Gukesh Dommaraju came under considerable pressure from the opening but managed to reach a good position, only to falter when he exchanged queens and entered…"
     },
     {
       "title": "World Championship Game 4: A Petroff, cool opening ideas, a draw",
