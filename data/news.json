@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T02:55:42.834Z",
+  "updated": "2026-12-06T11:21:27.982Z",
   "sources": [
     "Lichess",
     "ChessBase",
@@ -7,6 +7,13 @@
     "The Week in Chess"
   ],
   "items": [
+    {
+      "title": "Abdusattorov and Svane clinch titles at London Chess Classic",
+      "link": "https://en.chessbase.com/post/london-chess-classic-2026-9",
+      "source": "ChessBase",
+      "date": "2026-12-06T03:35:00.000Z",
+      "summary": "Nodirbek Abdusattorov won the Masters tournament at the London Chess Classic with an undefeated score of 7 points from 9 games. While Abdusattorov secured the tournament victory by beating Luke McShane in the final round, the decisive encounter in the Chall…"
+    },
     {
       "title": "Arte & Lógica win inaugural Brazilian Corporate Chess Championship",
       "link": "https://en.chessbase.com/post/arte-logica-brazilian-corporate-ch",
@@ -27,6 +34,13 @@
       "source": "ChessBase",
       "date": "2026-12-05T12:30:00.000Z",
       "summary": "The most error-ridden but also the most enthralling game of the World Chess Championship in Geneva ended in a 41-move draw. Gukesh Dommaraju opted for the Modern Defence, looking to create winning chances with black, while Javokhir Sindarov missed opportuni…"
+    },
+    {
+      "title": "Ask ChessBase on the Mac",
+      "link": "https://en.chessbase.com/post/ask-chessbase-on-the-mac",
+      "source": "ChessBase",
+      "date": "2026-12-05T08:00:00.000Z",
+      "summary": "The new AI feature from ChessBase '27 answers your questions about any position in plain language: not just an evaluation number, but the REASON behind it. You can ask in plain language and get a clear verdict, backed by an engine check. The structure is gi…"
     },
     {
       "title": "WCC 2026 Round 9: Mutual mistakes surprisingly lead to a draw",
