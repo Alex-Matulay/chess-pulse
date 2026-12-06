@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T11:21:27.982Z",
+  "updated": "2026-12-06T19:47:49.175Z",
   "sources": [
     "Lichess",
     "ChessBase",
@@ -7,6 +7,20 @@
     "The Week in Chess"
   ],
   "items": [
+    {
+      "title": "World Championship: Gukesh misses chances in game ten",
+      "link": "https://en.chessbase.com/post/world-championship-2026-live",
+      "source": "ChessBase",
+      "date": "2026-12-06T14:45:00.000Z",
+      "summary": "The 2026 World Chess Championship match in Switzerland is seeing India's Gukesh Dommaraju defending the title he won in Singapore two years ago against Uzbekistan's Javokhir Sindarov. Both players are 20 years old, making it the youngest World Championship…"
+    },
+    {
+      "title": "Ask ChessBase on the Mac",
+      "link": "https://en.chessbase.com/post/ask-chessbase-on-the-mac",
+      "source": "ChessBase",
+      "date": "2026-12-06T08:00:00.000Z",
+      "summary": "The new AI feature from ChessBase '27 answers your questions about any position in plain language: not just an evaluation number, but the REASON behind it. You can ask in plain language and get a clear verdict, backed by an engine check. The structure is gi…"
+    },
     {
       "title": "Abdusattorov and Svane clinch titles at London Chess Classic",
       "link": "https://en.chessbase.com/post/london-chess-classic-2026-9",
@@ -34,13 +48,6 @@
       "source": "ChessBase",
       "date": "2026-12-05T12:30:00.000Z",
       "summary": "The most error-ridden but also the most enthralling game of the World Chess Championship in Geneva ended in a 41-move draw. Gukesh Dommaraju opted for the Modern Defence, looking to create winning chances with black, while Javokhir Sindarov missed opportuni…"
-    },
-    {
-      "title": "Ask ChessBase on the Mac",
-      "link": "https://en.chessbase.com/post/ask-chessbase-on-the-mac",
-      "source": "ChessBase",
-      "date": "2026-12-05T08:00:00.000Z",
-      "summary": "The new AI feature from ChessBase '27 answers your questions about any position in plain language: not just an evaluation number, but the REASON behind it. You can ask in plain language and get a clear verdict, backed by an engine check. The structure is gi…"
     },
     {
       "title": "WCC 2026 Round 9: Mutual mistakes surprisingly lead to a draw",
