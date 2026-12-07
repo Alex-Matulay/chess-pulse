@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T19:47:49.175Z",
+  "updated": "2026-12-07T01:41:08.454Z",
   "sources": [
     "Lichess",
     "ChessBase",
@@ -7,6 +7,34 @@
     "The Week in Chess"
   ],
   "items": [
+    {
+      "title": "Daniel King analyses game 10 from the match in Geneva",
+      "link": "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-9",
+      "source": "ChessBase",
+      "date": "2026-12-07T00:57:56.000Z",
+      "summary": "The tenth game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with a Petroff Defence. Daniel King shows the key moments of Game 9 in his video analysis."
+    },
+    {
+      "title": "Gukesh misses his first true winning chances of the match - 10",
+      "link": "https://theweekinchess.com/twic-news-feed/gukesh-misses-his-first-true-winning-chances-of-the-match",
+      "source": "The Week in Chess",
+      "date": "2026-12-06T23:46:00.000Z",
+      "summary": "Javokhir Sindarov maintained his two-point lead after surviving his most difficult game of the match so far. Gukesh arrived armed with the novelty 8.Qe2!? against the Petroff and generated serious winning chances, but after missing his best opportunities he…"
+    },
+    {
+      "title": "Salesforce FIDE World Championship Match 2026, Game 10: Gukesh misses a chance to strike back",
+      "link": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-10-gukesh-misses-a-chance-to-strike-back/",
+      "source": "FIDE",
+      "date": "2026-12-06T22:20:23.000Z",
+      "summary": "Gukesh Dommaraju arrived exceptionally well-prepared for the 10th game of the Salesforce FIDE World Championship Match 2026. He managed to obtain an advantageous position but subsequently failed to find the most precise continuations and eventually had to n…"
+    },
+    {
+      "title": "WCC 2026 Round 10: Gukesh Misses His Chance",
+      "link": "https://lichess.org/@/Lichess/blog/wcc-2026-round-10-gukesh-misses-his-chance/nOUzubsM",
+      "source": "Lichess",
+      "date": "2026-12-06T19:49:46.014Z",
+      "summary": "GM Gukesh D and GM Javokhir Sindarov drew their 10th game of the match, with Gukesh missing one chance for a sizable advantage, his largest of the match. Lichess will show all the games on our tournament broadcast page, provide daily world championship arti…"
+    },
     {
       "title": "World Championship: Gukesh misses chances in game ten",
       "link": "https://en.chessbase.com/post/world-championship-2026-live",
@@ -104,13 +132,6 @@
       "source": "ChessBase",
       "date": "2026-12-04T08:23:34.000Z",
       "summary": "The eighth game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with an English Setup. Daniel King shows the key moments of Game 8 in his video analysis."
-    },
-    {
-      "title": "WCC 2026 Round 8: Gukesh takes some risks, but the fight ends peacefully",
-      "link": "https://lichess.org/@/Lichess/blog/wcc-2026-round-8-gukesh-takes-some-risks-but-the-fight-ends-peacefully/b6cEMjlJ",
-      "source": "Lichess",
-      "date": "2026-12-04T01:22:29.334Z",
-      "summary": "The English Opening was GM Gukesh D’s choice, with GM Javokhir Sindarov replying symmetrically with 1... c5. Gukesh’s 2. b3 caused a little surprise, but Sindarov followed suit with 2... b6 and the game remained balanced until the world champion decided to…"
     },
     {
       "title": "Comfortable draw for Sindarov in Game 8 - 8",
@@ -223,13 +244,6 @@
       "source": "ChessBase",
       "date": "2026-11-30T11:54:35.000Z",
       "summary": "The best way to learn and understand openings in chess is with a teacher who has a deep understanding of the subject. But paying top trainers can be expensive – unless they come with your software. ChessBase 27 has very competent openings expert built in, o…"
-    },
-    {
-      "title": "FIDE Extraordinary General Assembly, 27 December 2026: Development funding and key priorities",
-      "link": "https://www.fide.com/fide-extraordinary-general-assembly-27-december-2026-development-funding-and-key-priorities/",
-      "source": "FIDE",
-      "date": "2026-11-30T09:48:46.000Z",
-      "summary": "On 27 December 2026, FIDE will hold an Extraordinary General Assembly in an online format. The convening of the Assembly is part of the implementation of the President’s pre-election commitments to greater transparency and openness in FIDE’s activities, as…"
     },
     {
       "title": "Daniel King goes over the first decisive game of the match in Geneva",
@@ -384,13 +398,6 @@
       "source": "The Week in Chess",
       "date": "2026-10-23T19:33:00.000Z",
       "summary": "The 41st European Club Cup took place in Budva, Montenegro Sat 17th Oct to Fri 23rd Oct 2026. In the Open top seeds Bayegan Pendik Chess Sports Club (Giri, Erdogmus, Tabatabaei, Rapport, Mamedyarov) just edged out Novy Bor Chess Club (Yakubboev, Sarin, Hari…"
-    },
-    {
-      "title": "US Chess Championships 2026 - Games and results",
-      "link": "https://theweekinchess.com/chessnews/events/us-chess-championships-2026",
-      "source": "The Week in Chess",
-      "date": "2026-10-22T22:12:00.000Z",
-      "summary": "The US Chess Championships took place in Saint Louis Fri 9th Oct to Wed 21st Oct 2026. Wesley So won his fourth title after a tie-break win against defending champion Fabiano Caruana (winner the last four years 2022-25 champion). So had led by a point from…"
     }
   ]
 }
