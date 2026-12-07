@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T01:41:08.454Z",
+  "updated": "2026-12-07T10:54:37.066Z",
   "sources": [
     "Lichess",
     "ChessBase",
@@ -8,11 +8,32 @@
   ],
   "items": [
     {
+      "title": "Denis Lazavik wins European Rapid Championship 2026",
+      "link": "https://www.fide.com/denis-lazavik-wins-european-rapid-championship-2026/",
+      "source": "FIDE",
+      "date": "2026-12-07T10:38:11.000Z",
+      "summary": "Denis Lazavik has established himself as one of the strongest online players in the world, but the European Rapid Championship in Portimão marks the 20-year-old Belarusian’s biggest over-the-board title to date. Lazavik scored eight wins and three draws to…"
+    },
+    {
+      "title": "16th XTX Markets London Chess Classic 2026 - Games and Results",
+      "link": "https://theweekinchess.com/chessnews/events/16th-xtx-markets-london-chess-classic-2026",
+      "source": "The Week in Chess",
+      "date": "2026-12-07T09:52:00.000Z",
+      "summary": "The 16th XTX Markets London Chess Classic 2026 took place Tue 24th November to Mon 7th December 2026. In the Masters event defending champion Nodirbek Abdusattorov took clear first place with 7/9, a point clear of Ihor Samunenkov on 6. In the Challengers 20…"
+    },
+    {
+      "title": "World Championship Game 10: Inspired play by Gukesh, Sindarov holds firm",
+      "link": "https://en.chessbase.com/post/world-championship-2026-10",
+      "source": "ChessBase",
+      "date": "2026-12-07T08:20:00.000Z",
+      "summary": "Gukesh Dommaraju came closer than ever to scoring his first win at the World Chess Championship in Geneva, following some inspired attacking play from the white side of a Petroff Defence. Javokhir Sindarov defended tenaciously, though, and even obtained cha…"
+    },
+    {
       "title": "Daniel King analyses game 10 from the match in Geneva",
       "link": "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-9",
       "source": "ChessBase",
       "date": "2026-12-07T00:57:56.000Z",
-      "summary": "The tenth game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with a Petroff Defence. Daniel King shows the key moments of Game 9 in his video analysis."
+      "summary": "The tenth game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with a Petroff Defence. Daniel King shows the key moments of Game 10 in his video analysis."
     },
     {
       "title": "Gukesh misses his first true winning chances of the match - 10",
@@ -34,13 +55,6 @@
       "source": "Lichess",
       "date": "2026-12-06T19:49:46.014Z",
       "summary": "GM Gukesh D and GM Javokhir Sindarov drew their 10th game of the match, with Gukesh missing one chance for a sizable advantage, his largest of the match. Lichess will show all the games on our tournament broadcast page, provide daily world championship arti…"
-    },
-    {
-      "title": "World Championship: Gukesh misses chances in game ten",
-      "link": "https://en.chessbase.com/post/world-championship-2026-live",
-      "source": "ChessBase",
-      "date": "2026-12-06T14:45:00.000Z",
-      "summary": "The 2026 World Chess Championship match in Switzerland is seeing India's Gukesh Dommaraju defending the title he won in Singapore two years ago against Uzbekistan's Javokhir Sindarov. Both players are 20 years old, making it the youngest World Championship…"
     },
     {
       "title": "Ask ChessBase on the Mac",
@@ -225,13 +239,6 @@
       "summary": "Javokhir Sindarov scored a second consecutive victory over Gukesh Dommaraju to take a two-point lead at the World Chess Championship in Geneva. Playing black, Sindarov opted for the Hyperaccelerated Dragon and unleashed a remarkable exchange sacrifice on mo…"
     },
     {
-      "title": "Salesforce FIDE World Championship Match 2026, Game 6: Sindarov strikes again with a spectacular victory",
-      "link": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-6-sindarov-strikes-again-with-a-spectacular-victory/",
-      "source": "FIDE",
-      "date": "2026-11-30T21:54:54.000Z",
-      "summary": "Javokhir Sindarov, the challenger in the Salesforce FIDE World Championship Match 2026 in Geneva, has taken another major step towards the title by winning his second consecutive game. Beyond the result itself, it was the convincing manner in which he execu…"
-    },
-    {
       "title": "Sindarov senses his chance and moves in for the kill - 6",
       "link": "https://theweekinchess.com/twic-news-feed/sindarov-senses-his-chance-and-moves-in-for-the-kill",
       "source": "The Week in Chess",
@@ -321,13 +328,6 @@
       "source": "The Week in Chess",
       "date": "2026-11-25T19:12:00.000Z",
       "summary": "Salesforce FIDE World Chess Championship Match Game 2. Gukesh had his first game with the white pieces and chose the London System, because, why not? \"It's a cool opening.\" As it turned out Sindarov came prepared and after just 15 moves he was very comforta…"
-    },
-    {
-      "title": "16th XTX Markets London Chess Classic 2026 - Games and Results",
-      "link": "https://theweekinchess.com/chessnews/events/16th-xtx-markets-london-chess-classic-2026",
-      "source": "The Week in Chess",
-      "date": "2026-11-25T17:21:00.000Z",
-      "summary": "The 16th XTX Markets London Chess Classic takes place Tue 24th Nov to Mon 7th Dec 2026. Masters: Vasyl Ivanchuk, Gawain Maroroa Jones, Nodirbek Abdusattorov, Levon Aronian, Ihor Samunenkov, Andy Woodward, Luke J McShane, Shreyas Royal, Michael Adams, Sarin…"
     },
     {
       "title": "World Chess Championship off to a promising start - 1",
