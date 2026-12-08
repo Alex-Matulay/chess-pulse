@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T10:54:37.066Z",
+  "updated": "2026-12-08T00:16:07.041Z",
   "sources": [
     "Lichess",
     "ChessBase",
@@ -7,6 +7,48 @@
     "The Week in Chess"
   ],
   "items": [
+    {
+      "title": "Salesforce FIDE World Championship Match 2026, Game 11: Gukesh grinds out his first win in the match",
+      "link": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-11-gukesh-grinds-out-his-first-win-in-the-match/",
+      "source": "FIDE",
+      "date": "2026-12-07T22:58:07.000Z",
+      "summary": "The reigning World Champion scored his first victory in the Salesforce FIDE World Championship Match 2026 in Geneva. With three rounds remaining and Sindarov leading 6–5, the contest is now completely open again. In the first surprise of the round, Sindarov…"
+    },
+    {
+      "title": "Gukesh right back in the match after victory in game 11 - 11",
+      "link": "https://theweekinchess.com/twic-news-feed/gukesh-right-back-in-the-match-after-victory-in-game-11",
+      "source": "The Week in Chess",
+      "date": "2026-12-07T22:36:00.000Z",
+      "summary": "Pressure in sport does strange things to a player. Gukesh had managed to get two stressful games in a row against Sindarov; it was he who needed the fight. One can't help feeling it was an accumulation of this stress that finally got some uncharacteristic e…"
+    },
+    {
+      "title": "FIDE announces the composition of its non-elected Commissions and Committees",
+      "link": "https://www.fide.com/fide-announces-the-composition-of-its-non-elected-commissions-and-committees/",
+      "source": "FIDE",
+      "date": "2026-12-07T18:55:07.000Z",
+      "summary": "FIDE is pleased to announce the appointments to non-elected positions within its Commissions and Committees. FIDE Commissions and Committees play a vital role in shaping the future of chess worldwide. Their expertise, commitment and close connection with th…"
+    },
+    {
+      "title": "Freestyle Chess targets November/December 2027 for Open and Women’s World Championships",
+      "link": "https://www.fide.com/freestyle-chess-targets-november-december-2027-for-open-and-womens-world-championships/",
+      "source": "FIDE",
+      "date": "2026-12-07T17:00:53.000Z",
+      "summary": "Qualified players retain their places Hamburg, December 7, 2026 – The 2027 FIDE Freestyle Chess World Championships will not take place in February. Freestyle Chess is now targeting November/December 2027 for the Open and the inaugural Women’s Championship.…"
+    },
+    {
+      "title": "FIDE Infinite Chess unveils Advanced Handbook for autism education",
+      "link": "https://www.fide.com/fide-infinite-chess-unveils-advanced-handbook-for-autism-education/",
+      "source": "FIDE",
+      "date": "2026-12-07T16:17:18.000Z",
+      "summary": "The FIDE Infinite Chess project marked another important milestone on December 5, 2026 with an international educational seminar dedicated to the launch of the second part of the Infinite Chess Handbook. Bringing together 125 registered participants from 56…"
+    },
+    {
+      "title": "World Championship: Gukesh wins with black, cuts deficit to one point with three games to go",
+      "link": "https://en.chessbase.com/post/world-championship-2026-live",
+      "source": "ChessBase",
+      "date": "2026-12-07T14:45:00.000Z",
+      "summary": "The 2026 World Chess Championship match in Switzerland is seeing India's Gukesh Dommaraju defending the title he won in Singapore two years ago against Uzbekistan's Javokhir Sindarov. Both players are 20 years old, making it the youngest World Championship…"
+    },
     {
       "title": "Denis Lazavik wins European Rapid Championship 2026",
       "link": "https://www.fide.com/denis-lazavik-wins-european-rapid-championship-2026/",
@@ -25,7 +67,7 @@
       "title": "World Championship Game 10: Inspired play by Gukesh, Sindarov holds firm",
       "link": "https://en.chessbase.com/post/world-championship-2026-10",
       "source": "ChessBase",
-      "date": "2026-12-07T08:20:00.000Z",
+      "date": "2026-12-07T06:20:00.000Z",
       "summary": "Gukesh Dommaraju came closer than ever to scoring his first win at the World Chess Championship in Geneva, following some inspired attacking play from the white side of a Petroff Defence. Javokhir Sindarov defended tenaciously, though, and even obtained cha…"
     },
     {
@@ -155,13 +197,6 @@
       "summary": "Gukesh needs to win two games without reply to get back in the World Chess Championship match in Geneva. His choice of 1.c4 c5 2.b3 was aimed at getting a fresh unbalanced position. Sindarov thought for a few minutes and played 2..b6 and later 5...Bxf3 equa…"
     },
     {
-      "title": "Salesforce FIDE World Championship Match 2026, Game 8: Sindarov holds his ground with a solid draw",
-      "link": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-8-sindarov-holds-his-ground-with-a-solid-draw/",
-      "source": "FIDE",
-      "date": "2026-12-03T19:02:34.000Z",
-      "summary": "The eighth game of the Salesforce FIDE World Championship Match 2026 in Geneva ended in a draw after a relatively uneventful struggle, with Javokhir Sindarov successfully neutralising Gukesh Dommaraju‘s original opening idea. The traditional first-move cere…"
-    },
-    {
       "title": "Daniel King analyses Game 7",
       "link": "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-7",
       "source": "ChessBase",
@@ -183,13 +218,6 @@
       "summary": "Javokhir Sindarov retained his two-point lead at the World Chess Championship in Geneva after drawing game seven against Gukesh Dommaraju. The defending champion opted for the French Defence and managed to put pressure on his opponent in a complex endgame,…"
     },
     {
-      "title": "Salesforce FIDE World Championship Match 2026, Game 7: Gukesh recovers with a confident draw",
-      "link": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-7-gukesh-recovers-with-a-confident-draw/",
-      "source": "FIDE",
-      "date": "2026-12-02T21:20:40.000Z",
-      "summary": "After two consecutive losses at the Salesforce FIDE World Championship Match 2026, Gukesh Dommaraju showed resilience, holding Javokhir Sindarov to a draw after a tense struggle. The challenger maintains his two-point lead and remains the clear favourite to…"
-    },
-    {
       "title": "Remembering Vlastimil Hort",
       "link": "https://en.chessbase.com/post/remembering-vlastimil-hort",
       "source": "ChessBase",
@@ -209,20 +237,6 @@
       "source": "ChessBase",
       "date": "2026-12-01T23:50:00.000Z",
       "summary": "The Dragon Variation of the Sicilian Defence is a chess opening with plenty of character. It has been part of tournament history from the very beginning and has made some spectacular appearances in World Championship matches - for better or worse. Here is a…"
-    },
-    {
-      "title": "WSTC 2026 Grand Final heads to Istanbul",
-      "link": "https://www.fide.com/wstc-2026-grand-final-heads-to-istanbul/",
-      "source": "FIDE",
-      "date": "2026-12-01T09:00:00.000Z",
-      "summary": "The FIDE ISCF World Schools Team Championship 2026 reaches its final chapter this December in Istanbul, Türkiye. From 25 to 30 December, sixteen school teams will meet at the Safir Hall, WOW Convention Center, to decide the first world champions under the n…"
-    },
-    {
-      "title": "FIDE December 2026 rating list published",
-      "link": "https://www.fide.com/fide-december-2026-rating-list-published/",
-      "source": "FIDE",
-      "date": "2026-12-01T08:51:00.000Z",
-      "summary": "The Total Chess World Championship Tour Pilot in Budapest has had a major impact on the FIDE December 2026 rating list alongside several tournaments in Asia. Fabiano Caruana earned 9 rating points in the Hungarian capital, moved to the second position on th…"
     },
     {
       "title": "Daniel King analyses Sindarov's second consecutive win in Geneva",
@@ -391,13 +405,6 @@
       "source": "ChessBase",
       "date": "2026-10-24T07:00:00.000Z",
       "summary": "For Jochen Schwarz, club player from Bremen, FritzTrainer courses have become an essential part of his hobby. Over the past ten years, he has studied numerous courses and now shares some of the favourites that have impressed him most."
-    },
-    {
-      "title": "41st European Club Cup 2026 - Games and Results",
-      "link": "https://theweekinchess.com/chessnews/events/41st-european-club-cup-2026",
-      "source": "The Week in Chess",
-      "date": "2026-10-23T19:33:00.000Z",
-      "summary": "The 41st European Club Cup took place in Budva, Montenegro Sat 17th Oct to Fri 23rd Oct 2026. In the Open top seeds Bayegan Pendik Chess Sports Club (Giri, Erdogmus, Tabatabaei, Rapport, Mamedyarov) just edged out Novy Bor Chess Club (Yakubboev, Sarin, Hari…"
     }
   ]
 }
