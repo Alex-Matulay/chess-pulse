@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T00:16:07.041Z",
+  "updated": "2026-12-08T11:34:45.740Z",
   "sources": [
     "Lichess",
     "ChessBase",
@@ -7,6 +7,27 @@
     "The Week in Chess"
   ],
   "items": [
+    {
+      "title": "Gukesh and Sindarov commanding Staunton pieces: the modern version of a timeless classic",
+      "link": "https://www.fide.com/gukesh-and-sindarov-commanding-staunton-pieces-the-modern-version-of-a-timeless-classic/",
+      "source": "FIDE",
+      "date": "2026-12-08T09:00:00.000Z",
+      "summary": "When it comes to the World Championship, every detail matters. The feel of a piece in the hand, its balance, its weight all contribute to the playing experience. That is why only the very best equipment is chosen for chess’s most prestigious stage. The piec…"
+    },
+    {
+      "title": "WCC 2026 Round 11: Gukesh Strikes Back",
+      "link": "https://lichess.org/@/Lichess/blog/wcc-2026-round-11-gukesh-strikes-back/KYzdBwr5",
+      "source": "Lichess",
+      "date": "2026-12-08T05:23:29.992Z",
+      "summary": "GM Gukesh D defeated GM Javokhir Sindarov in an entertaining King's Indian Attack game, leaving him one point behind with three more games to go. Lichess will show all the games on our tournament broadcast page, provide daily world championship articles , f…"
+    },
+    {
+      "title": "Daniel King analyses Gukesh's first victory in Geneva",
+      "link": "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-10",
+      "source": "ChessBase",
+      "date": "2026-12-08T03:40:30.000Z",
+      "summary": "The eleventh game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with a King's Indian Attack. Daniel King shows the key moments of Game 11 in his video analysis."
+    },
     {
       "title": "Salesforce FIDE World Championship Match 2026, Game 11: Gukesh grinds out his first win in the match",
       "link": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-11-gukesh-grinds-out-his-first-win-in-the-match/",
@@ -134,13 +155,6 @@
       "summary": "The most error-ridden but also the most enthralling game of the World Chess Championship in Geneva ended in a 41-move draw. Gukesh Dommaraju opted for the Modern Defence, looking to create winning chances with black, while Javokhir Sindarov missed opportuni…"
     },
     {
-      "title": "WCC 2026 Round 9: Mutual mistakes surprisingly lead to a draw",
-      "link": "https://lichess.org/@/Lichess/blog/wcc-2026-round-9-mutual-mistakes-surprisingly-lead-to-a-draw/26kMccRa",
-      "source": "Lichess",
-      "date": "2026-12-05T03:51:11.675Z",
-      "summary": "With the end of the match approaching, GM Gukesh D resorted to the Modern Defense in order to reduce his two-point deficit. GM Javokhir Sindarov chose an ambitious setup that involved long castling and early g4- and h4-pushes. Gukesh even had a slight edge…"
-    },
-    {
       "title": "Salesforce FIDE World Championship Match 2026, Game 9: Roller-coaster game ends in a draw",
       "link": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-9-roller-coaster-game-ends-in-a-draw/",
       "source": "FIDE",
@@ -174,13 +188,6 @@
       "source": "FIDE",
       "date": "2026-12-04T11:00:00.000Z",
       "summary": "New UK research commissioned by World Chess, the official FIDE gaming platform, shows how chess is seen by the people who hire Chess teaches you to sit with a hard problem, lose, and come back stronger. New research suggests the people who hire notice too:…"
-    },
-    {
-      "title": "FIDE World Rapid & Blitz Championships 2026: Registration deadline extended",
-      "link": "https://www.fide.com/fide-world-rapid-blitz-championships-2026-registration-deadline-extended/",
-      "source": "FIDE",
-      "date": "2026-12-04T08:58:49.000Z",
-      "summary": "The FIDE World Rapid and Blitz Championships are the year-end highlight of the chess calendar. This year, the holiday-season spectacle comes to Istanbul, Türkiye, taking place on its traditional dates, from 26 to 30 December. Numerous top players have alrea…"
     },
     {
       "title": "Daniel King analyses the draw in game 8 of the match in Geneva",
@@ -398,13 +405,6 @@
       "source": "The Week in Chess",
       "date": "2026-10-30T13:53:00.000Z",
       "summary": "The Clutch Chess: Champions Showdown took place Tue 27th Oct 2026 to 29th Oct 2026. The idea of the event was to have increasing scores from day 1 to day 3 so that the scoring is volatile and likely there will be something to play for right to the end. Javo…"
-    },
-    {
-      "title": "Review: My favourite FritzTrainer courses",
-      "link": "https://en.chessbase.com/post/review-my-favourite-fritztrainer-courses",
-      "source": "ChessBase",
-      "date": "2026-10-24T07:00:00.000Z",
-      "summary": "For Jochen Schwarz, club player from Bremen, FritzTrainer courses have become an essential part of his hobby. Over the past ten years, he has studied numerous courses and now shares some of the favourites that have impressed him most."
     }
   ]
 }
