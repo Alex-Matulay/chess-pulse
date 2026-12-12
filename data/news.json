@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T00:06:22.172Z",
+  "updated": "2026-12-12T15:17:34.597Z",
   "sources": [
     "Lichess",
     "ChessBase",
@@ -7,6 +7,27 @@
     "The Week in Chess"
   ],
   "items": [
+    {
+      "title": "ChessBase in Geneva - Interviews with Gukesh, Leko, Madaminov and Turlov (4)",
+      "link": "https://en.chessbase.com/post/chessbase-in-geneva-interviews-with-gukesh-leko-madaminov-and-turlov-4",
+      "source": "ChessBase",
+      "date": "2026-12-12T16:08:05.000Z",
+      "summary": "The day after the match, the fan zone was packed! Arne Kaehler got a short interview with Gukesh, after he signed copies for fans. Peter Leko had time for an in-depth look at one of his favourite game of the match. When an exhausted Sindarov couldn't stay f…"
+    },
+    {
+      "title": "Roman Vidonyak – Interview with a world champion's coach",
+      "link": "https://en.chessbase.com/post/roman-vidonyak-interview-post-wch-2026",
+      "source": "ChessBase",
+      "date": "2026-12-12T14:35:00.000Z",
+      "summary": "Javokhir Sindarov is the 19th world champion in chess history, and he owes much of his success to renowned coach Roman Vidonyak. The two have enjoyed a close working relationship built on trust for quite some time, and the effectiveness of their partnership…"
+    },
+    {
+      "title": "Javokhir Sindarov: “I just want to play chess and love the game”",
+      "link": "https://www.fide.com/javokhir-sindarov-i-just-want-to-play-chess-and-love-the-game/",
+      "source": "FIDE",
+      "date": "2026-12-12T00:53:44.000Z",
+      "summary": "With the Salesforce FIDE World Championship Match 2026 having finished a day early, December 11 became a media day for Javokhir Sindarov and Gukesh Dommaraju. Both players took the opportunity to give exclusive interviews to selected members of the press an…"
+    },
     {
       "title": "Faustino Oro becomes the youngest Argentine Chess Champion in history",
       "link": "https://www.fide.com/faustino-oro-becomes-the-youngest-argentine-chess-champion-in-history/",
@@ -195,13 +216,6 @@
       "source": "ChessBase",
       "date": "2026-12-08T09:20:00.000Z",
       "summary": "Gukesh Dommaraju scored his first victory at the World Chess Championship in Geneva, defeating Javokhir Sindarov with the black pieces in a 68-move encounter. The defending champion demonstrated the practical difficulties of defending an objectively drawn r…"
-    },
-    {
-      "title": "Gukesh and Sindarov commanding Staunton pieces: the modern version of a timeless classic",
-      "link": "https://www.fide.com/gukesh-and-sindarov-commanding-staunton-pieces-the-modern-version-of-a-timeless-classic/",
-      "source": "FIDE",
-      "date": "2026-12-08T09:00:00.000Z",
-      "summary": "When it comes to the World Championship, every detail matters. The feel of a piece in the hand, its balance, its weight all contribute to the playing experience. That is why only the very best equipment is chosen for chess’s most prestigious stage. The piec…"
     },
     {
       "title": "Daniel King analyses Gukesh's first victory in Geneva",
