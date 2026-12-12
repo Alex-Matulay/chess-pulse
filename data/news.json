@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T06:20:46.050Z",
+  "updated": "2026-12-12T00:06:22.172Z",
   "sources": [
     "Lichess",
     "ChessBase",
@@ -8,18 +8,46 @@
   ],
   "items": [
     {
-      "title": "Javokhir Sindarov becomes the 19th undisputed world chess champion!",
-      "link": "https://en.chessbase.com/post/world-championship-2026-13",
+      "title": "Faustino Oro becomes the youngest Argentine Chess Champion in history",
+      "link": "https://www.fide.com/faustino-oro-becomes-the-youngest-argentine-chess-champion-in-history/",
+      "source": "FIDE",
+      "date": "2026-12-11T23:42:46.000Z",
+      "summary": "At just 13 years old, Grandmaster Faustino Oro secured the title at the 101st Argentine Chess Championship with one round to spare. The 12-player round-robin took place in La Plata, in the province of Buenos Aires, from December 2 to 11, attracting the crea…"
+    },
+    {
+      "title": "What's on the Telly? (1)",
+      "link": "https://en.chessbase.com/post/what-s-on-the-telly-1",
       "source": "ChessBase",
-      "date": "2026-12-11T03:50:00.000Z",
-      "summary": "Javokhir Sindarov became the 19th undisputed world chess champion after holding a 69-move draw against Gukesh Dommaraju in game thirteen of their match in Geneva. The 21-year-old Uzbek grandmaster secured the title with a game to spare, winning the match by…"
+      "date": "2026-12-11T16:45:00.000Z",
+      "summary": "Exactly a hundred years ago Scottish inventor John Logie Baird became the first man in history to give a successful public demonstration of television. The first BBC TV chess content that came to the attention of John Henderson was a 1972 documentary, \"This…"
+    },
+    {
+      "title": "ChessBase in Geneva - The Moment Sindarov Became World Champion (3)",
+      "link": "https://en.chessbase.com/post/chessbase-in-geneva-the-moment-sindarov-became-world-champion-3",
+      "source": "ChessBase",
+      "date": "2026-12-11T10:30:00.000Z",
+      "summary": "On the off day, with no game on the schedule, the ChessBase crew went out to see Geneva's most beautiful spots. We took a little boat ride on the lake and spent some time in the charming old city. A day later, it was back to chess, and time to focus on the…"
+    },
+    {
+      "title": "Statement by the FIDE Council",
+      "link": "https://www.fide.com/statement-by-the-fide-council-2/",
+      "source": "FIDE",
+      "date": "2026-12-11T08:20:00.000Z",
+      "summary": "The FIDE Council expresses serious concern regarding the “International Chess Federations Summit” organised by Mr. Wadim Rosenstein in Bangkok from 25 to 28 December 2026. The event has been deliberately scheduled to coincide with the FIDE Extraordinary Gen…"
     },
     {
       "title": "Daniel King analyses the final game of the 2026 World Championship in Geneva",
       "link": "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-11",
       "source": "ChessBase",
       "date": "2026-12-11T00:10:52.000Z",
-      "summary": "The thirteenth game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with A Sicilian Alapin. Daniel King shows the key moments of Game 12 in his video analysis."
+      "summary": "The thirteenth game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with a Sicilian Alapin. Daniel King shows the key moments of Game 13 in his video analysis."
+    },
+    {
+      "title": "Javokhir Sindarov becomes the 19th undisputed world chess champion!",
+      "link": "https://en.chessbase.com/post/world-championship-2026-13",
+      "source": "ChessBase",
+      "date": "2026-12-11T00:05:00.000Z",
+      "summary": "Javokhir Sindarov became the 19th undisputed world chess champion after holding a 69-move draw against Gukesh Dommaraju in game thirteen of their match in Geneva. The 21-year-old Uzbek grandmaster secured the title with a game to spare, winning the match by…"
     },
     {
       "title": "Sindarov is the new World Chess Champion but only after surviving a real fight in game 13 - 13",
@@ -183,25 +211,11 @@
       "summary": "The eleventh game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with a King's Indian Attack. Daniel King shows the key moments of Game 11 in his video analysis."
     },
     {
-      "title": "Salesforce FIDE World Championship Match 2026, Game 11: Gukesh grinds out his first win in the match",
-      "link": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-11-gukesh-grinds-out-his-first-win-in-the-match/",
-      "source": "FIDE",
-      "date": "2026-12-07T22:58:07.000Z",
-      "summary": "The reigning World Champion scored his first victory in the Salesforce FIDE World Championship Match 2026 in Geneva. With three rounds remaining and Sindarov leading 6–5, the contest is now completely open again. In the first surprise of the round, Sindarov…"
-    },
-    {
       "title": "Gukesh right back in the match after victory in game 11 - 11",
       "link": "https://theweekinchess.com/twic-news-feed/gukesh-right-back-in-the-match-after-victory-in-game-11",
       "source": "The Week in Chess",
       "date": "2026-12-07T22:36:00.000Z",
       "summary": "Pressure in sport does strange things to a player. Gukesh had managed to get two stressful games in a row against Sindarov; it was he who needed the fight. One can't help feeling it was an accumulation of this stress that finally got some uncharacteristic e…"
-    },
-    {
-      "title": "FIDE announces the composition of its non-elected Commissions and Committees",
-      "link": "https://www.fide.com/fide-announces-the-composition-of-its-non-elected-commissions-and-committees/",
-      "source": "FIDE",
-      "date": "2026-12-07T18:55:07.000Z",
-      "summary": "FIDE is pleased to announce the appointments to non-elected positions within its Commissions and Committees. FIDE Commissions and Committees play a vital role in shaping the future of chess worldwide. Their expertise, commitment and close connection with th…"
     },
     {
       "title": "16th XTX Markets London Chess Classic 2026 - Games and Results",
