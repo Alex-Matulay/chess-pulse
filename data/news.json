@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T06:11:47.738Z",
+  "updated": "2026-12-13T22:30:45.555Z",
   "sources": [
     "Lichess",
     "ChessBase",
@@ -7,6 +7,41 @@
     "The Week in Chess"
   ],
   "items": [
+    {
+      "title": "ChessBase in Geneva - A new world champion during L'Escalade (5)",
+      "link": "https://en.chessbase.com/post/chessbase-in-geneva-a-new-world-champion-during-l-escalade-5",
+      "source": "ChessBase",
+      "date": "2026-12-13T20:15:00.000Z",
+      "summary": "On our last day in Geneva the whole city was celebrating L'Escalade, the anniversary of Geneva's famous defence against the surprise attack by the Duke of Savoy in 1602. We headed in for the big evening: a live string ensemble, a light show, the crowning of…"
+    },
+    {
+      "title": "A new chapter in chess history",
+      "link": "https://en.chessbase.com/post/a-new-chapter-in-chess-history",
+      "source": "ChessBase",
+      "date": "2026-12-13T17:35:36.000Z",
+      "summary": "It has never been easy to categorise chess as an activity. A game, a sport, an art form, a science… chess is a fascinating blend of all these elements! At the end of the match there was a big closing ceremony at CERN's Globe of Science and Innovation (CERN…"
+    },
+    {
+      "title": "Lorenzo Lodici and Olga Zimina claim 2026 Italian Chess Championship titles",
+      "link": "https://www.fide.com/lorenzo-lodici-and-olga-zimina-claim-2026-italian-chess-championship-titles/",
+      "source": "FIDE",
+      "date": "2026-12-13T15:12:16.000Z",
+      "summary": "GM Lorenzo Lodici and IM Olga Zimina emerged as the winners of the 2026 Italian Chess Championship in the Open and Women’s sections, respectively. Lodici claimed his second national title, while Zimina secured her fifth Italian crown. The 2026 edition of th…"
+    },
+    {
+      "title": "Upcoming tournaments and events",
+      "link": "https://en.chessbase.com/post/upcoming-tournaments-and-events-6",
+      "source": "ChessBase",
+      "date": "2026-12-13T13:00:00.000Z",
+      "summary": "Looking for an interesting over-the-board chess tournament to play, attend, or simply watch? There are plenty being staged all over the world, and we bring you ten remarkable chess events across five continents, taking place in December 2026 and January 202…"
+    },
+    {
+      "title": "Uzbekistan and Kazakhstan dominate FIDE World U7-17 Rapid Championship",
+      "link": "https://www.fide.com/uzbekistan-and-kazakhstan-dominate-fide-world-u7-17-rapid-championship/",
+      "source": "FIDE",
+      "date": "2026-12-13T11:23:00.000Z",
+      "summary": "Young players from Uzbekistan and Kazakhstan were a dominant force at the FIDE World U7-17 Rapid Championship, claiming two-thirds of all medals awarded.⁪ Slovenia, Russia, Syria, Egypt, and Iran each secured one gold medal.⁤ The competition took place in C…"
+    },
     {
       "title": "Review: Robert Ris – Hyper-Accelerated Dragon Vol. 1 & 2",
       "link": "https://en.chessbase.com/post/review-robert-ris-hyper-accelerated-dragon-vol-1-2",
@@ -134,25 +169,11 @@
       "summary": "The FIDE World U7-17 Rapid and Blitz Championship is taking place in Cairo,⁮ Egypt, from December 9 to 14. The rapid event has brought together young players from 29 countries,⁡ competing across six age categories (Open and Girls sections).⁭ After five roun…"
     },
     {
-      "title": "Indian National Championship 2026: Abhijeet Gupta and Rakshitta Ravi win titles",
-      "link": "https://www.fide.com/indian-national-championship-2026-abhijeet-gupta-and-rakshitta-ravi-win-titles/",
-      "source": "FIDE",
-      "date": "2026-12-10T16:42:50.000Z",
-      "summary": "GM Abhijeet Gupta and WGM Rakshitta Ravi are the newly crowned Indian chess champions. Gupta repeated his 2011 success, whilst Ravi claimed her maiden national title. The 63rd Indian National Championship and the 52nd Indian National Women’s Championship ra…"
-    },
-    {
       "title": "Lichess Game of the Month: October '26",
       "link": "https://lichess.org/@/Lichess/blog/lichess-game-of-the-month-october-26/Ljs0pFus",
       "source": "Lichess",
       "date": "2026-12-10T16:39:44.753Z",
       "summary": "Anastasia's mate delivers the crushing final blow By November 12th, several of your best games of October were shared via our forum post . Our team went on to carefully check all submitted games and found that the game of @Alex_Ivanov was outstanding. Congr…"
-    },
-    {
-      "title": "Ticket sales for the FIDE World Rapid & Blitz Championships now open",
-      "link": "https://www.fide.com/ticket-sales-for-the-fide-world-rapid-blitz-championships-now-open/",
-      "source": "FIDE",
-      "date": "2026-12-10T16:11:02.000Z",
-      "summary": "If you’re a chess fan and will be in Istanbul at the end of the year, this is an event you won’t want to miss. The FIDE World Rapid & Blitz Championships 2026 will take place at the WOW Istanbul Hotel & Convention Center, with the Rapid Championship running…"
     },
     {
       "title": "World Championship: Draw agreed, Sindarov clinches world title!",
