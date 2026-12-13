@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T15:17:34.597Z",
+  "updated": "2026-12-13T06:11:47.738Z",
   "sources": [
     "Lichess",
     "ChessBase",
@@ -7,6 +7,41 @@
     "The Week in Chess"
   ],
   "items": [
+    {
+      "title": "Review: Robert Ris – Hyper-Accelerated Dragon Vol. 1 & 2",
+      "link": "https://en.chessbase.com/post/review-robert-ris-hyper-accelerated-dragon-vol-1-2",
+      "source": "ChessBase",
+      "date": "2026-12-13T07:00:00.000Z",
+      "summary": "The Dragon Variation enjoys legendary cult status. Some players devote their entire chess careers to studying it, exploring its possibilities and pitfalls. Those who wish to avoid the most dangerous lines of the Yugoslav Attack often turn to more positional…"
+    },
+    {
+      "title": "Salesforce FIDE World Championship Match 2026: A new chapter in chess history closes under the sign of science",
+      "link": "https://www.fide.com/salesforce-fide-world-championship-match-2026-a-new-chapter-in-chess-history-closes-under-the-sign-of-science/",
+      "source": "FIDE",
+      "date": "2026-12-12T23:01:16.000Z",
+      "summary": "It has never been easy to categorise chess as an activity. A game, a sport, an art form, a science… chess is a fascinating blend of all these elements! The opening ceremony took place three weeks ago at the Palais des Nations in Geneva, where some of the wo…"
+    },
+    {
+      "title": "Gukesh, the day after: \"I don't have any regrets\"",
+      "link": "https://en.chessbase.com/post/gukesh-interview-post-wch-2026",
+      "source": "ChessBase",
+      "date": "2026-12-12T20:00:00.000Z",
+      "summary": "On 10 December, Javokhir Sindarov held game 13 to reach 7½ points out of 14 and became the 19th undisputed world chess champion. Gukesh Dommaraju, who won the title in Singapore in 2024, finished on 5½. The next afternoon Gukesh came back to the Fondation M…"
+    },
+    {
+      "title": "Gukesh opens up about life beyond the World Championship",
+      "link": "https://www.fide.com/gukesh-opens-up-about-life-beyond-the-world-championship/",
+      "source": "FIDE",
+      "date": "2026-12-12T17:57:37.000Z",
+      "summary": "On Friday, December 11, Gukesh Dommaraju took part in a series of media activities at the Fondation Martin Bodmer. Later, he graciously made his way to the Fan Zone, where he mingled with a large number of spectators who had faithfully come to Cologny despi…"
+    },
+    {
+      "title": "FIDE Extraordinary General Assembly 2026: List of Member Federations having right to vote",
+      "link": "https://www.fide.com/fide-extraordinary-general-assembly-2026-list-of-member-federations-having-right-to-vote/",
+      "source": "FIDE",
+      "date": "2026-12-12T16:27:01.000Z",
+      "summary": "In accordance with the FIDE Regulations, FIDE is publishing the list of Member Federations entitled to vote at the FIDE Extraordinary General Assembly, together with the names of their Presidents and Delegates, as well as the list of suspended Member Federa…"
+    },
     {
       "title": "ChessBase in Geneva - Interviews with Gukesh, Leko, Madaminov and Turlov (4)",
       "link": "https://en.chessbase.com/post/chessbase-in-geneva-interviews-with-gukesh-leko-madaminov-and-turlov-4",
@@ -134,13 +169,6 @@
       "summary": "On day two we take you behind the scenes. We start outside the players' hall, then go into the exclusive VIP area to see the trophy and the Svidler & Leko commentary studio. In the fan zone we talk with Alina Baiguzhina and Goofygenchess (Suthershun Asokan)…"
     },
     {
-      "title": "Perfect score in Fujairah: Danila Pavlov wins WFCC Grand Prix Final",
-      "link": "https://www.fide.com/perfect-score-in-fujairah-danila-pavlov-wins-wfcc-grand-prix-final/",
-      "source": "FIDE",
-      "date": "2026-12-10T11:04:24.000Z",
-      "summary": "Danila Pavlov (FIDE) is the champion of the WFCC Fujairah Grand Prix 2025–26. At the Grand Final, held from 27 to 30 November 2026 in the new building of the Fujairah Chess & Culture Club, he solved all 18 problems without dropping a single point, finishing…"
-    },
-    {
       "title": "Club teams welcome: World Senior Team Chess Championship 2027 in Magdeburg",
       "link": "https://en.chessbase.com/post/world-senior-teams-2027-magdeburg",
       "source": "ChessBase",
@@ -169,13 +197,6 @@
       "summary": "The Kasparov Chess Foundation (KCF) Academy opens its fourth season on 9 January 2027. The 24-week online program combines a structured curriculum at four rating levels, weekly workshops, and Sunday masterclasses with Garry Kasparov, Veselin Topalov, and ot…"
     },
     {
-      "title": "FIDE EDU 2026: A year of growth, inspiration, and global connection in chess education",
-      "link": "https://www.fide.com/fide-edu-2026-a-year-of-growth-inspiration-and-global-connection-in-chess-education/",
-      "source": "FIDE",
-      "date": "2026-12-09T08:59:00.000Z",
-      "summary": "The 2026 FIDE year of chess in education spotlighted chess as a powerful tool in schools, capable of enhancing the teaching of various subjects, promoting and supporting community and culture building, and serving as a vehicle for self-empowerment and rehab…"
-    },
-    {
       "title": "World Championship Game 12: A birthday to remember as Sindarov inches closer to the crown",
       "link": "https://en.chessbase.com/post/world-championship-2026-12",
       "source": "ChessBase",
@@ -188,13 +209,6 @@
       "source": "ChessBase",
       "date": "2026-12-08T22:32:40.000Z",
       "summary": "The twelfth game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with another Petroff. Daniel King shows the key moments of Game 12 in his video analysis."
-    },
-    {
-      "title": "Salesforce FIDE World Championship Match 2026, Game 12: Sindarov scores crucial birthday victory",
-      "link": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-12-sindarov-scores-crucial-birthday-victory/",
-      "source": "FIDE",
-      "date": "2026-12-08T20:25:24.000Z",
-      "summary": "After suffering a painful defeat yesterday, Javokhir Sindarov bounced back with a convincing victory to extend his lead to two points. The challenger is now just half a point away from becoming the new World Champion. In the finest tradition of classical ma…"
     },
     {
       "title": "WCC 2026 Round 12: Sindarov Half a Point Away From the Title",
