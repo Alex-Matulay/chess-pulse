@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T08:12:33.783Z",
+  "updated": "2026-12-16T04:02:43.426Z",
   "sources": [
     "Lichess",
     "ChessBase",
@@ -7,6 +7,41 @@
     "The Week in Chess"
   ],
   "items": [
+    {
+      "title": "Nikita Vitiugov on six months as Javokhir Sindarov's second",
+      "link": "https://en.chessbase.com/post/nikita-vitiugov-interview-post-wch-2026",
+      "source": "ChessBase",
+      "date": "2026-12-15T23:55:00.000Z",
+      "summary": "On every playing day in Geneva, after Javokhir Sindarov walked into the playing hall, one person would always walk up with him to the hall and discuss something with him. He was Nikita Vitiugov. On 10 December Sindarov held game thirteen to reach 7½ points…"
+    },
+    {
+      "title": "Vishy's verdict",
+      "link": "https://en.chessbase.com/post/vishy-s-verdict",
+      "source": "ChessBase",
+      "date": "2026-12-15T15:28:33.000Z",
+      "summary": "Viswanathan Anand concludes that Javokhir Sindarov deservedly won the World Championship, because he arrived in peak form, stayed flexible, and solved practical problems sharper at the board. Gukesh arrived as the underdog following two years of heavy publi…"
+    },
+    {
+      "title": "What's on the Telly? (2)",
+      "link": "https://en.chessbase.com/post/what-s-on-the-telly-2",
+      "source": "ChessBase",
+      "date": "2026-12-15T12:25:38.000Z",
+      "summary": "Since 1972 BBC TV has been broadcasting chess content. Now historical chess content is being regularly being uploaded each week to the free YouTube channel BBC Archive. If you are interested in catching up with the last fifty years of chess history, you cou…"
+    },
+    {
+      "title": "Champions crowned in Cairo: 2026 FIDE World U7-17 Rapid and Blitz Championships wrap up",
+      "link": "https://www.fide.com/winners-crowned-at-fide-world-u7-17-rapid-and-blitz-championships/",
+      "source": "FIDE",
+      "date": "2026-12-15T12:14:55.000Z",
+      "summary": "The FIDE World U7-17 Rapid and Blitz Championship concluded in Cairo, Egypt, with two days of blitz played from December 13 to 14. The champions emerged in twelve sections, with Uzbekistan topping the medal count, claiming five gold medals. Russia won three…"
+    },
+    {
+      "title": "Istanbul prepares for a spectacular end to the chess year",
+      "link": "https://en.chessbase.com/post/istanbul-prepares-for-a-spectacular-end-to-the-chess-year",
+      "source": "ChessBase",
+      "date": "2026-12-15T11:00:00.000Z",
+      "summary": "Four world titles, more than €1 million in prize money and many of the world's best players: the FIDE World Rapid & Blitz Championships in Istanbul from 26 to 30 December promise an exciting finale to the chess year. Magnus Carlsen will be looking to defend…"
+    },
     {
       "title": "Ivan Sokolov: Understanding Middlegame Strategies Vol.15 Italian Structures and Plans",
       "link": "https://en.chessbase.com/post/ivan-sokolov-understanding-middlegame-strategies-vol-15-italian-structures-and-plans",
@@ -41,13 +76,6 @@
       "source": "Lichess",
       "date": "2026-12-14T19:11:43.886Z",
       "summary": "2026 is coming to a close and we’ve created a personalized recap of your chess year. It’s time to take a look back at your games from this year and see what you’ve been up to! How many moves did you make? Which time control did you play the most? What was y…"
-    },
-    {
-      "title": "Istanbul prepares for a spectacular end to the chess year",
-      "link": "https://www.fide.com/istanbul-prepares-for-a-spectacular-end-to-the-chess-year/",
-      "source": "FIDE",
-      "date": "2026-12-14T13:37:06.000Z",
-      "summary": "The WOW Istanbul Hotel & Convention Center will host the FIDE World Rapid & Blitz Championships from December 26th to 30th. With a combined prize fund exceeding €1 million, the event is the most prestigious tournament in the fast-chess calendar, bringing to…"
     },
     {
       "title": "Kasparov, 63, on the greatest players in chess history",
@@ -174,13 +202,6 @@
       "source": "ChessBase",
       "date": "2026-12-11T10:30:00.000Z",
       "summary": "On the off day, with no game on the schedule, the ChessBase crew went out to see Geneva's most beautiful spots. We took a little boat ride on the lake and spent some time in the charming old city. A day later, it was back to chess, and time to focus on the…"
-    },
-    {
-      "title": "Statement by the FIDE Council",
-      "link": "https://www.fide.com/statement-by-the-fide-council-2/",
-      "source": "FIDE",
-      "date": "2026-12-11T08:20:00.000Z",
-      "summary": "The FIDE Council expresses serious concern regarding the “International Chess Federations Summit” organised by Mr. Wadim Rosenstein in Bangkok from 25 to 28 December 2026. The event has been deliberately scheduled to coincide with the FIDE Extraordinary Gen…"
     },
     {
       "title": "Daniel King analyses the final game of the 2026 World Championship in Geneva",
@@ -545,27 +566,6 @@
       "source": "The Week in Chess",
       "date": "2026-11-25T00:36:00.000Z",
       "summary": "Game one of the FIDE World Chess Championship in Geneva was a Berlin Defence drawn by repetition in 38 moves. Javokhir Sindarov opened with 1.e4 and found an older variation that tested his opponent. Gukesh fell behind on the clock but continued to find goo…"
-    },
-    {
-      "title": "World Chess Championship 2026 - Games and Results",
-      "link": "https://theweekinchess.com/chessnews/events/world-chess-championship-2026",
-      "source": "The Week in Chess",
-      "date": "2026-11-23T22:54:00.000Z",
-      "summary": "The World Chess Championship 2026 took place Tue 24th November to Thu 10th December 2026 in Geneva, Switzerland. Defending Champion Gukesh Dommaraju from India was defeated by his challenger, Javokhir Sindarov, 7½-5½. The match started with four draws. Guke…"
-    },
-    {
-      "title": "Total Chess Pilot 2026 - Games and Results",
-      "link": "https://theweekinchess.com/chessnews/events/total-chess-pilot-2026",
-      "source": "The Week in Chess",
-      "date": "2026-11-20T20:59:00.000Z",
-      "summary": "The Total Chess Pilot tournament took place in Budapest Tue 10th Nov to Sat 21st Nov 2026. Three stages. A preliminary blitz, group stages and then a final knockout stage. Games took place across a multiplicity of time controls and weighted results. (Blitz:…"
-    },
-    {
-      "title": "89th Tata Steel 2027 - Games and Results",
-      "link": "https://theweekinchess.com/chessnews/events/89th-tata-steel-2027",
-      "source": "The Week in Chess",
-      "date": "2026-11-10T15:28:00.000Z",
-      "summary": "The 89th Tata Steel Chess tournament takes place in Wijk aan Zee Fri 15th Jan to Sun 31st Jan 2027. Masters: Vincent Keymer, Arjun Erigaisi, Anish Giri, Rameshbabu Praggnanandhaa, Dommaraju Gukesh, Nodirbek Abdusattorov, Javokhir Sindarov, Hans Niemann, Vla…"
     }
   ]
 }
