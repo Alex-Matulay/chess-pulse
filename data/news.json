@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T15:45:19.900Z",
+  "updated": "2026-12-16T22:51:39.755Z",
   "sources": [
     "Lichess",
     "ChessBase",
@@ -7,6 +7,20 @@
     "The Week in Chess"
   ],
   "items": [
+    {
+      "title": "Jon Speelman: Learning through teaching",
+      "link": "https://en.chessbase.com/post/speelman-agony-246",
+      "source": "ChessBase",
+      "date": "2026-12-16T22:05:00.000Z",
+      "summary": "In his latest column, Jon Speelman reflects on the exchange of ideas between chess teachers and their pupils before examining a tactical game from the London Chess Classic Open. The encounter provides an introduction to the theme of clearance sacrifices, wh…"
+    },
+    {
+      "title": "Magistral Szmetan-Giardelli 2026 - Games and results",
+      "link": "https://theweekinchess.com/chessnews/events/magistral-szmetan-giardelli-2026",
+      "source": "The Week in Chess",
+      "date": "2026-12-16T21:43:00.000Z",
+      "summary": "The Magistral Szmetan-Giardelli 2026 is a 10 player Round Robin taking place in Buenos Aires 13th to 21st December 2026. Players: Aryan Tari, Ivan Cheparinov, Julio Granda Zuniga, Alexei Shirov, Diego Flores, Faustino Oro, Federico Perez Ponsa, Sandro Marec…"
+    },
     {
       "title": "Elite chess - soon to be child's play?",
       "link": "https://en.chessbase.com/post/elite-chess-soon-to-be-childs-play",
@@ -34,6 +48,13 @@
       "source": "ChessBase",
       "date": "2026-12-15T23:55:00.000Z",
       "summary": "On every playing day in Geneva, after Javokhir Sindarov walked into the playing hall, one person would always walk up with him to the hall and discuss something with him. He was Nikita Vitiugov. On 10 December Sindarov held game thirteen to reach 7½ points…"
+    },
+    {
+      "title": "13th Sunway Sitges 2026 - Games and results",
+      "link": "https://theweekinchess.com/chessnews/events/13th-sunway-sitges-2026",
+      "source": "The Week in Chess",
+      "date": "2026-12-15T21:53:00.000Z",
+      "summary": "The 13th Sunway Sitges Chess Festival takes place in Sitges, Spain, 12th to 22nd December 2026. The main event is a 10 round Swiss. Top seeds: Brandon Jacobson, Jules Moussard, Maxime Lagarde, Volodymyr Vetoshko, David Gavrilescu and Yannay Ben Ari. Last ye…"
     },
     {
       "title": "Vishy's verdict",
@@ -545,27 +566,6 @@
       "source": "The Week in Chess",
       "date": "2026-11-28T21:00:00.000Z",
       "summary": "Gukesh again showed another striking idea when he uncorked 9.Qb1 in an already very rare sideline of the Petroff. The game eventually fizzled out into a draw by repetition on move 34. Both players are showing they are in good form with accurate well-prepare…"
-    },
-    {
-      "title": "London Chess Classic: Aronian defeats Adams, becomes sole leader",
-      "link": "https://en.chessbase.com/post/london-chess-classic-2026-3",
-      "source": "ChessBase",
-      "date": "2026-11-28T12:30:00.000Z",
-      "summary": "Levon Aronian took the sole lead in the Masters section of the London Chess Classic after beating Michael Adams in round three. Gawain Maroroa Jones, Nodirbek Abdusattorov and Andy Woodward stand half a point behind the leader, while 17-year-old Ihor Samune…"
-    },
-    {
-      "title": "Switzerland's rich chess tournament history",
-      "link": "https://en.chessbase.com/post/switzerland-rich-chess-tournament-history",
-      "source": "ChessBase",
-      "date": "2026-11-28T02:00:00.000Z",
-      "summary": "The 2026 World Chess Championship is taking place in Switzerland, a country with a rich chess tradition. A chess festival has been attracting amateurs and professionals for many decades, while the Alpine nation has also hosted a World Chess Championship and…"
-    },
-    {
-      "title": "World Class commentary meets cutting-edge technology at Salesforce FIDE World Championship Match",
-      "link": "https://en.chessbase.com/post/world-championship-2026-commentary-technology",
-      "source": "ChessBase",
-      "date": "2026-11-27T23:40:00.000Z",
-      "summary": "The official FIDE broadcast of the 2026 World Championship in Geneva combines commentary from Peter Svidler, Peter Leko and Maurice Ashley with live reporting from Charlize van Zyl and several new analytical tools. Developed with major input from Vidit Gujr…"
     }
   ]
 }
