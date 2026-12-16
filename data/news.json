@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T04:02:43.426Z",
+  "updated": "2026-12-16T15:45:19.900Z",
   "sources": [
     "Lichess",
     "ChessBase",
@@ -7,6 +7,27 @@
     "The Week in Chess"
   ],
   "items": [
+    {
+      "title": "Elite chess - soon to be child's play?",
+      "link": "https://en.chessbase.com/post/elite-chess-soon-to-be-childs-play",
+      "source": "ChessBase",
+      "date": "2026-12-16T14:00:00.000Z",
+      "summary": "Javokhir Sindarov is the second-youngest world chess champion in history. World champions seem to be getting younger and younger. But is this really the case? And what are the reasons behind it? Anyone aspiring to become world champion should certainly star…"
+    },
+    {
+      "title": "Karpov, 75, on the greatest players in chess history",
+      "link": "https://en.chessbase.com/post/karpov-75-on-the-greatest-players-in-chess-history-3",
+      "source": "ChessBase",
+      "date": "2026-12-16T11:21:14.000Z",
+      "summary": "Anatoly Karpov, known for his masterful positional style and exceptional endgame technique, was the undisputed World Chess Champion from 1975 to 1985. That made for one of the most dominant tournament records in chess history. Karpov, who turned 75 this yea…"
+    },
+    {
+      "title": "Chess, intelligence and the business of overpromising",
+      "link": "https://en.chessbase.com/post/chess-intelligence-business-overpromising",
+      "source": "ChessBase",
+      "date": "2026-12-16T07:00:00.000Z",
+      "summary": "Is excellence in chess an indicator of superior intelligence? Drawing on recent remarks by Daniil Dubov and the reflections of Miguel de Unamuno, this article examines the relationship between talent, cognitive abilities and the practice of chess. It also d…"
+    },
     {
       "title": "Nikita Vitiugov on six months as Javokhir Sindarov's second",
       "link": "https://en.chessbase.com/post/nikita-vitiugov-interview-post-wch-2026",
@@ -545,27 +566,6 @@
       "source": "ChessBase",
       "date": "2026-11-27T23:40:00.000Z",
       "summary": "The official FIDE broadcast of the 2026 World Championship in Geneva combines commentary from Peter Svidler, Peter Leko and Maurice Ashley with live reporting from Charlize van Zyl and several new analytical tools. Developed with major input from Vidit Gujr…"
-    },
-    {
-      "title": "Gukesh revives an old line of the Berlin in a 60 move draw - 3",
-      "link": "https://theweekinchess.com/twic-news-feed/gukesh-revives-an-old-line-of-the-berlin-in-a-60-move-draw",
-      "source": "The Week in Chess",
-      "date": "2026-11-26T23:40:00.000Z",
-      "summary": "World Chess Championship Game 3. Javokhir Sindarov and Gukesh played another high quality game where both sides showed ambition in a level position. Gukesh had equalised with Black by reviving an old Berlin variation."
-    },
-    {
-      "title": "Gukesh's London System doesn't surprise Sindarov - 2",
-      "link": "https://theweekinchess.com/twic-news-feed/gukeshs-london-system-doesnt-surprise-sindarov",
-      "source": "The Week in Chess",
-      "date": "2026-11-25T19:12:00.000Z",
-      "summary": "Salesforce FIDE World Chess Championship Match Game 2. Gukesh had his first game with the white pieces and chose the London System, because, why not? \"It's a cool opening.\" As it turned out Sindarov came prepared and after just 15 moves he was very comforta…"
-    },
-    {
-      "title": "World Chess Championship off to a promising start - 1",
-      "link": "https://theweekinchess.com/twic-news-feed/world-chess-championship-off-to-a-promising-start",
-      "source": "The Week in Chess",
-      "date": "2026-11-25T00:36:00.000Z",
-      "summary": "Game one of the FIDE World Chess Championship in Geneva was a Berlin Defence drawn by repetition in 38 moves. Javokhir Sindarov opened with 1.e4 and found an older variation that tested his opponent. Gukesh fell behind on the clock but continued to find goo…"
     }
   ]
 }
