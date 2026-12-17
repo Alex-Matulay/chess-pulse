@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T16:13:25.951Z",
+  "updated": "2026-12-17T20:54:26.329Z",
   "sources": [
     "Lichess",
     "ChessBase",
@@ -7,6 +7,13 @@
     "The Week in Chess"
   ],
   "items": [
+    {
+      "title": "Speed Chess Championship live: Keymer vs Abdusattorov",
+      "link": "https://en.chessbase.com/post/speed-chess-championship-live-keymer-vs-abdusattorov",
+      "source": "ChessBase",
+      "date": "2026-12-17T18:30:00.000Z",
+      "summary": "Vincent Keymer and Nodirbek Abdusattorov are among the world's best players and have faced each other many times. Now they meet online in the round of 16 of the Speed Chess Championship. Can Keymer win against the former World Rapid Champion? | Follow the m…"
+    },
     {
       "title": "Speed Chess Championship live: Movahed challenges Carlsen",
       "link": "https://en.chessbase.com/post/speed-chess-championship-live-movahed-challenges-carlsen",
@@ -559,13 +566,6 @@
       "source": "ChessBase",
       "date": "2026-11-29T06:50:00.000Z",
       "summary": "A fourth consecutive draw at the World Chess Championship in Geneva saw Gukesh Dommaraju surprise Javokhir Sindarov with some unusual ideas in the Petroff Defence, most notably the remarkable 9.Qb1. The Uzbek grandmaster responded accurately, though, as nei…"
-    },
-    {
-      "title": "Daniel King analyses game 4 of the World Championship match",
-      "link": "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-2",
-      "source": "ChessBase",
-      "date": "2026-11-29T02:27:52.000Z",
-      "summary": "The fourth game of the World Championship match between defending champion Gukesh and challenger Javokhir Sindarov started off with a Petroff. Daniel King shows the key moments of Game 4 in his video analysis."
     }
   ]
 }
