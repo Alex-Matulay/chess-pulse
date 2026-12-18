@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T13:35:25.424Z",
+  "updated": "2026-12-18T18:35:27.676Z",
   "sources": [
     "Lichess",
     "ChessBase",
@@ -7,6 +7,27 @@
     "The Week in Chess"
   ],
   "items": [
+    {
+      "title": "Speed Chess Championship live: Carlsen vs Abdusattorov",
+      "link": "https://en.chessbase.com/post/speed-chess-championship-live-carlsen-vs-abdusattorov",
+      "source": "ChessBase",
+      "date": "2026-12-18T18:15:00.000Z",
+      "summary": "Magnus Carlsen has already won the Speed Chess Championship five times. On his way to a sixth title, he faces Nodirbek Abdusattorov in the quarterfinals, after the Uzbek grandmaster knocked out Vincent Keymer. Whenever Carlsen enters a chess tournament, reg…"
+    },
+    {
+      "title": "Chess brings together refugee and host communities at the 2026 Kakuma and Kalobeyei End of Year Tournament",
+      "link": "https://www.fide.com/chess-brings-together-refugee-and-host-communities-at-the-2026-kakuma-and-kalobeyei-end-of-year-tournament/",
+      "source": "FIDE",
+      "date": "2026-12-18T15:05:12.000Z",
+      "summary": "A total of 116 active players closed out the 2026 season in northern Kenya, building on five years of impact under the FIDE Chess for Protection initiative.On Tuesday, December 15, 2026, 116 active players from the Kakuma refugee camps (Kakuma 1, 2, 3, and…"
+    },
+    {
+      "title": "Speed Chess Championship: Carlsen, Sindarov and Abdusattorov advance",
+      "link": "https://en.chessbase.com/post/speed-chess-ch-2026-round-of-16",
+      "source": "ChessBase",
+      "date": "2026-12-18T15:00:00.000Z",
+      "summary": "The recently crowned world champion Javokhir Sindarov defeated Fabiano Caruana 13½–8½ in the Speed Chess Championship, winning all three segments of their match to set up a quarterfinal encounter with Alireza Firouzja. Magnus Carlsen also advanced with a 14…"
+    },
     {
       "title": "FIDE Statement on late entries for the World Rapid and Blitz Championships 2026 in Istanbul",
       "link": "https://www.fide.com/fide-statement-on-late-entries-for-the-world-rapid-and-blitz-championships-2026-in-istanbul/",
@@ -244,13 +265,6 @@
       "source": "ChessBase",
       "date": "2026-12-12T14:35:00.000Z",
       "summary": "Javokhir Sindarov is the 19th world champion in chess history, and he owes much of his success to renowned coach Roman Vidonyak. The two have enjoyed a close working relationship built on trust for quite some time, and the effectiveness of their partnership…"
-    },
-    {
-      "title": "Javokhir Sindarov: “I just want to play chess and love the game”",
-      "link": "https://www.fide.com/javokhir-sindarov-i-just-want-to-play-chess-and-love-the-game/",
-      "source": "FIDE",
-      "date": "2026-12-12T00:53:44.000Z",
-      "summary": "With the Salesforce FIDE World Championship Match 2026 having finished a day early, December 11 became a media day for Javokhir Sindarov and Gukesh Dommaraju. Both players took the opportunity to give exclusive interviews to selected members of the press an…"
     },
     {
       "title": "What's on the Telly? (1)",
@@ -552,20 +566,6 @@
       "source": "ChessBase",
       "date": "2026-11-30T02:35:56.000Z",
       "summary": "The fifth game of the World Championship match between defending champion Gukesh and challenger Javokhir Sindarov saw the challenger taking the lead. Daniel King shows the key moments of Game 5 in his video analysis."
-    },
-    {
-      "title": "World Championship Game 5: Sindarov breaks the deadlock",
-      "link": "https://en.chessbase.com/post/world-championship-2026-5",
-      "source": "ChessBase",
-      "date": "2026-11-29T23:20:00.000Z",
-      "summary": "Javokhir Sindarov broke the deadlock at the World Chess Championship in Geneva, scoring a 47-move victory over Gukesh Dommaraju in Sunday's fifth game. The defending champion made the first major mistake of the match by offering a queen trade that led to a…"
-    },
-    {
-      "title": "Gukesh's carelessness in time trouble costs him game 5 - 5",
-      "link": "https://theweekinchess.com/twic-news-feed/gukeshs-carelessness-in-time-trouble-costs-him-game-5",
-      "source": "The Week in Chess",
-      "date": "2026-11-29T21:53:00.000Z",
-      "summary": "Javokhir Sindarov won game five of his World Chess Championship match against Gukesh to take a 3-2 lead. Sindarov switched from the 1.e4 of the first two games to 1.Nf3 and he gained an advantage. 15.Rfd1 (15.h4) was inaccurate and led to equality but Sinda…"
     }
   ]
 }
