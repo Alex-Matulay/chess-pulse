@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T06:08:55.803Z",
+  "updated": "2026-12-18T13:35:25.424Z",
   "sources": [
     "Lichess",
     "ChessBase",
@@ -7,6 +7,13 @@
     "The Week in Chess"
   ],
   "items": [
+    {
+      "title": "FIDE Statement on late entries for the World Rapid and Blitz Championships 2026 in Istanbul",
+      "link": "https://www.fide.com/fide-statement-on-late-entries-for-the-world-rapid-and-blitz-championships-2026-in-istanbul/",
+      "source": "FIDE",
+      "date": "2026-12-18T09:57:26.000Z",
+      "summary": "With this statement, FIDE would like to clarify its position regarding the treatment of late entries for the World Rapid and Blitz Championships in Istanbul. First, we would like to recall the registration timeline established for the event: 1.⁠ ⁠Initial re…"
+    },
     {
       "title": "Kirill Shevchenko apologises: \"I take full responsibility\"",
       "link": "https://en.chessbase.com/post/kirill-shevchenko-apologises",
@@ -244,13 +251,6 @@
       "source": "FIDE",
       "date": "2026-12-12T00:53:44.000Z",
       "summary": "With the Salesforce FIDE World Championship Match 2026 having finished a day early, December 11 became a media day for Javokhir Sindarov and Gukesh Dommaraju. Both players took the opportunity to give exclusive interviews to selected members of the press an…"
-    },
-    {
-      "title": "Faustino Oro becomes the youngest Argentine Chess Champion in history",
-      "link": "https://www.fide.com/faustino-oro-becomes-the-youngest-argentine-chess-champion-in-history/",
-      "source": "FIDE",
-      "date": "2026-12-11T23:42:46.000Z",
-      "summary": "At just 13 years old, Grandmaster Faustino Oro secured the title at the 101st Argentine Chess Championship with one round to spare. The 12-player round-robin took place in La Plata, in the province of Buenos Aires, from December 2 to 11, attracting the crea…"
     },
     {
       "title": "What's on the Telly? (1)",
