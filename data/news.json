@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T20:54:26.329Z",
+  "updated": "2026-12-18T00:08:39.062Z",
   "sources": [
     "Lichess",
     "ChessBase",
@@ -7,6 +7,13 @@
     "The Week in Chess"
   ],
   "items": [
+    {
+      "title": "Kirill Shevchenko apologises: \"I take full responsibility\"",
+      "link": "https://en.chessbase.com/post/kirill-shevchenko-apologises",
+      "source": "ChessBase",
+      "date": "2026-12-17T21:50:00.000Z",
+      "summary": "Kirill Shevchenko has publicly apologised for concealing a mobile phone during the 2024 Spanish Team Championship, two months after completing the active part of his FIDE suspension. In a statement posted on X, he accepted responsibility for his conduct, di…"
+    },
     {
       "title": "Speed Chess Championship live: Keymer vs Abdusattorov",
       "link": "https://en.chessbase.com/post/speed-chess-championship-live-keymer-vs-abdusattorov",
@@ -559,13 +566,6 @@
       "source": "The Week in Chess",
       "date": "2026-11-29T21:53:00.000Z",
       "summary": "Javokhir Sindarov won game five of his World Chess Championship match against Gukesh to take a 3-2 lead. Sindarov switched from the 1.e4 of the first two games to 1.Nf3 and he gained an advantage. 15.Rfd1 (15.h4) was inaccurate and led to equality but Sinda…"
-    },
-    {
-      "title": "World Championship Game 4: A Petroff, cool opening ideas, a draw",
-      "link": "https://en.chessbase.com/post/world-championship-2026-4",
-      "source": "ChessBase",
-      "date": "2026-11-29T06:50:00.000Z",
-      "summary": "A fourth consecutive draw at the World Chess Championship in Geneva saw Gukesh Dommaraju surprise Javokhir Sindarov with some unusual ideas in the Petroff Defence, most notably the remarkable 9.Qb1. The Uzbek grandmaster responded accurately, though, as nei…"
     }
   ]
 }
