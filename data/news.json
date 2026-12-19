@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T01:51:04.139Z",
+  "updated": "2026-12-19T07:22:26.089Z",
   "sources": [
     "Lichess",
     "ChessBase",
@@ -7,6 +7,13 @@
     "The Week in Chess"
   ],
   "items": [
+    {
+      "title": "Niemann and Erdogmus among six contenders at Gashimov Memorial",
+      "link": "https://en.chessbase.com/post/gashimov-memorial-2026-preview",
+      "source": "ChessBase",
+      "date": "2026-12-19T06:10:00.000Z",
+      "summary": "The 12th edition of the Vugar Gashimov Memorial takes place on 19–21 December in Shusha, Azerbaijan. Six grandmasters, with an average age of 21, will compete in a combined rapid and blitz tournament. Hans Niemann heads the field in both rating lists, while…"
+    },
     {
       "title": "Speed Chess Championship live: Carlsen vs Abdusattorov",
       "link": "https://en.chessbase.com/post/speed-chess-championship-live-carlsen-vs-abdusattorov",
@@ -559,13 +566,6 @@
       "source": "ChessBase",
       "date": "2026-11-30T11:54:35.000Z",
       "summary": "The best way to learn and understand openings in chess is with a teacher who has a deep understanding of the subject. But paying top trainers can be expensive – unless they come with your software. ChessBase 27 has very competent openings expert built in, o…"
-    },
-    {
-      "title": "Daniel King goes over the first decisive game of the match in Geneva",
-      "link": "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-5",
-      "source": "ChessBase",
-      "date": "2026-11-30T02:35:56.000Z",
-      "summary": "The fifth game of the World Championship match between defending champion Gukesh and challenger Javokhir Sindarov saw the challenger taking the lead. Daniel King shows the key moments of Game 5 in his video analysis."
     }
   ]
 }
