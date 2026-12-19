@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T13:47:35.681Z",
+  "updated": "2026-12-19T18:01:22.309Z",
   "sources": [
     "Lichess",
     "ChessBase",
@@ -7,6 +7,13 @@
     "The Week in Chess"
   ],
   "items": [
+    {
+      "title": "Speed Chess Championship: Carlsen knocks out Abdusattorov",
+      "link": "https://en.chessbase.com/post/speed-chess-ch-2026-carlsen-abdusattorov",
+      "source": "ChessBase",
+      "date": "2026-12-19T16:20:00.000Z",
+      "summary": "The quarterfinal match between Magnus Carlsen and Nodirbek Abdusattorov at the Speed Chess Championship took place on Friday. Carlsen defeated Abdusattorov 12½–10½ to advance to the semifinals, which will be held in London in February 2027. Carlsen won both…"
+    },
     {
       "title": "Niemann and Erdogmus among six contenders at Gashimov Memorial",
       "link": "https://en.chessbase.com/post/gashimov-memorial-2026-preview",
@@ -559,13 +566,6 @@
       "source": "The Week in Chess",
       "date": "2026-11-30T21:18:00.000Z",
       "summary": "Javokhir Sindarov took a giant leap towards becoming World Chess Champion after winning his second game in a row against Gukesh to take a 4-2 lead. Choosing a combative Sicilian sideline instead of the solid Petroff, he soon got chances. Sindarov sacrificed…"
-    },
-    {
-      "title": "ChessBase 27: The Opening Catalog",
-      "link": "https://en.chessbase.com/post/chessbase-27-the-opening-catalog-2",
-      "source": "ChessBase",
-      "date": "2026-11-30T11:54:35.000Z",
-      "summary": "The best way to learn and understand openings in chess is with a teacher who has a deep understanding of the subject. But paying top trainers can be expensive – unless they come with your software. ChessBase 27 has very competent openings expert built in, o…"
     }
   ]
 }
