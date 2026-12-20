@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T16:43:42.625Z",
+  "updated": "2026-12-20T20:24:35.265Z",
   "sources": [
     "Lichess",
     "ChessBase",
@@ -7,6 +7,13 @@
     "The Week in Chess"
   ],
   "items": [
+    {
+      "title": "Vaclav Finek gets the better of David Navara in Prague",
+      "link": "https://en.chessbase.com/post/match-navara-finek-2026-report",
+      "source": "ChessBase",
+      "date": "2026-12-20T20:00:00.000Z",
+      "summary": "In 2003, an 18-year-old David Navara defeated Viktor Korchnoi in the first of a long series of matches organised by the Prague Chess Society. Twenty-three years later, it was Navara's turn to face a promising teenager. On Thursday, 16-year-old Vaclav Finek…"
+    },
     {
       "title": "Shant Sargsyan takes first place at Karen Asrian Memorial",
       "link": "https://en.chessbase.com/post/karen-asrian-memorial-2026-report",
@@ -559,13 +566,6 @@
       "source": "ChessBase",
       "date": "2026-12-02T23:50:00.000Z",
       "summary": "Javokhir Sindarov retained his two-point lead at the World Chess Championship in Geneva after drawing game seven against Gukesh Dommaraju. The defending champion opted for the French Defence and managed to put pressure on his opponent in a complex endgame,…"
-    },
-    {
-      "title": "Remembering Vlastimil Hort",
-      "link": "https://en.chessbase.com/post/remembering-vlastimil-hort",
-      "source": "ChessBase",
-      "date": "2026-12-02T12:00:00.000Z",
-      "summary": "On 21 November, 144 players from 20 countries gathered in Prague at the Don Giovanni hotel for the second Vlastimil Hort Memorial. IM Jakub Půlpán won the rapid tournament, but some of the most memorable prizes came from Hort's personal collection of vintag…"
     }
   ]
 }
