@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T05:51:12.239Z",
+  "updated": "2026-12-20T11:32:00.526Z",
   "sources": [
     "Lichess",
     "ChessBase",
@@ -7,6 +7,27 @@
     "The Week in Chess"
   ],
   "items": [
+    {
+      "title": "Review: New releases in November!",
+      "link": "https://en.chessbase.com/post/review-new-releases-in-november",
+      "source": "ChessBase",
+      "date": "2026-12-20T12:00:00.000Z",
+      "summary": "The end of the year brings a range of interesting new releases to the ChessBase Shop. ChessBase ’27, ChessBase for Mac and the new databases offer powerful tools for analysis, opening preparation and game searches. New training courses range from Ivan Sokol…"
+    },
+    {
+      "title": "Gashimov Memorial: Niemann and Tabatabaei a point ahead",
+      "link": "https://en.chessbase.com/post/gashimov-memorial-2026-1",
+      "source": "ChessBase",
+      "date": "2026-12-20T10:50:00.000Z",
+      "summary": "Hans Niemann and Amin Tabatabaei emerged as the early co-leaders at the Vugar Gashimov Memorial in Shusha, Azerbaijan. Both grandmasters scored two wins and three draws in Saturday's five rapid rounds, leaving them a full point ahead of Raunak Sadhwani, Ayd…"
+    },
+    {
+      "title": "Aram Hakobyan: Marshall Repertoire - Vol.1+2: Main Lines & Sidelines",
+      "link": "https://en.chessbase.com/post/aram-hakobyan-marshall-repertoire-vol-1-2-main-lines-sidelines",
+      "source": "ChessBase",
+      "date": "2026-12-20T07:00:00.000Z",
+      "summary": "GM Aram Hakobyan's two-volume Marshall Repertoire gives Black a complete answer to the Closed Ruy Lopez, built for a time when many White players try to avoid the Marshall Gambit. Volume 1 covers the main lines: the quiet 6.d3 systems, direct replies to the…"
+    },
     {
       "title": "So and Erigaisi join Wijk aan Zee field as Sindarov and Firouzja withdraw",
       "link": "https://en.chessbase.com/post/tata-steel-chess-2027-lineup",
@@ -545,27 +566,6 @@
       "source": "ChessBase",
       "date": "2026-12-02T09:00:00.000Z",
       "summary": "Former Chancellor Rachel Reeves will help inspire the next generation of female chess players as she takes on a new role as Ambassador for Girls’ Chess. Guess who it was announced would receive the first funding allocation of £25,000 for the next year, with…"
-    },
-    {
-      "title": "The Sicilian Dragon: A brief history",
-      "link": "https://en.chessbase.com/post/brief-history-sicilian-dragon",
-      "source": "ChessBase",
-      "date": "2026-12-01T23:50:00.000Z",
-      "summary": "The Dragon Variation of the Sicilian Defence is a chess opening with plenty of character. It has been part of tournament history from the very beginning and has made some spectacular appearances in World Championship matches - for better or worse. Here is a…"
-    },
-    {
-      "title": "Daniel King analyses Sindarov's second consecutive win in Geneva",
-      "link": "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-6",
-      "source": "ChessBase",
-      "date": "2026-12-01T01:23:35.000Z",
-      "summary": "The sixth game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with a Hyper-Accelerated Dragon. Daniel King shows the key moments of Game 6 in his video analysis."
-    },
-    {
-      "title": "World Championship Game 6: Echoes of Kasparov as Sindarov wins brilliantly",
-      "link": "https://en.chessbase.com/post/world-championship-2026-6",
-      "source": "ChessBase",
-      "date": "2026-11-30T22:40:00.000Z",
-      "summary": "Javokhir Sindarov scored a second consecutive victory over Gukesh Dommaraju to take a two-point lead at the World Chess Championship in Geneva. Playing black, Sindarov opted for the Hyperaccelerated Dragon and unleashed a remarkable exchange sacrifice on mo…"
     }
   ]
 }
