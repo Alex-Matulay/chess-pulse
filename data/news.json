@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T11:32:00.526Z",
+  "updated": "2026-12-20T16:43:42.625Z",
   "sources": [
     "Lichess",
     "ChessBase",
@@ -7,6 +7,13 @@
     "The Week in Chess"
   ],
   "items": [
+    {
+      "title": "Shant Sargsyan takes first place at Karen Asrian Memorial",
+      "link": "https://en.chessbase.com/post/karen-asrian-memorial-2026-report",
+      "source": "ChessBase",
+      "date": "2026-12-20T16:00:00.000Z",
+      "summary": "Shant Sargsyan won the 16th edition of the Karen Asrian Memorial, a ten-player rapid tournament held on 17–18 December in Yerevan. Sargsyan scored an undefeated 7/9 to finish a full point ahead of Zaven Andriasian, with Aram Hakobyan completing the podium.…"
+    },
     {
       "title": "Review: New releases in November!",
       "link": "https://en.chessbase.com/post/review-new-releases-in-november",
@@ -559,13 +566,6 @@
       "source": "ChessBase",
       "date": "2026-12-02T12:00:00.000Z",
       "summary": "On 21 November, 144 players from 20 countries gathered in Prague at the Don Giovanni hotel for the second Vlastimil Hort Memorial. IM Jakub Půlpán won the rapid tournament, but some of the most memorable prizes came from Hort's personal collection of vintag…"
-    },
-    {
-      "title": "Rachel Reeves champions girls’ chess",
-      "link": "https://en.chessbase.com/post/rachel-reeves-champions-girls-chess",
-      "source": "ChessBase",
-      "date": "2026-12-02T09:00:00.000Z",
-      "summary": "Former Chancellor Rachel Reeves will help inspire the next generation of female chess players as she takes on a new role as Ambassador for Girls’ Chess. Guess who it was announced would receive the first funding allocation of £25,000 for the next year, with…"
     }
   ]
 }
