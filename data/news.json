@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T16:32:49.688Z",
+  "updated": "2026-12-21T23:24:43.942Z",
   "sources": [
     "Lichess",
     "ChessBase",
@@ -7,6 +7,13 @@
     "The Week in Chess"
   ],
   "items": [
+    {
+      "title": "Speed Chess Championship live: Sindarov vs Firouzja",
+      "link": "https://en.chessbase.com/post/speed-chess-championship-live-sindarov-vs-firouzja",
+      "source": "ChessBase",
+      "date": "2026-12-21T19:30:00.000Z",
+      "summary": "Recently crowned world chess champion Javokhir Sindarov faces blitz and bullet specialist Alireza Firouzja in the quarterfinals of the Speed Chess Championship. The winner will face Denis Lazavik in the semis, which are set to take place on 5-7 February in…"
+    },
     {
       "title": "Speed Chess Championship live: Nakamura vs Nihal",
       "link": "https://en.chessbase.com/post/speed-chess-championship-live-nakamura-vs-nihal",
@@ -559,13 +566,6 @@
       "source": "The Week in Chess",
       "date": "2026-12-03T23:20:00.000Z",
       "summary": "Gukesh needs to win two games without reply to get back in the World Chess Championship match in Geneva. His choice of 1.c4 c5 2.b3 was aimed at getting a fresh unbalanced position. Sindarov thought for a few minutes and played 2..b6 and later 5...Bxf3 equa…"
-    },
-    {
-      "title": "Daniel King analyses Game 7",
-      "link": "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-7",
-      "source": "ChessBase",
-      "date": "2026-12-03T02:18:51.000Z",
-      "summary": "The seventh game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with a French. Daniel King shows the key moments of Game 7 in his video analysis."
     }
   ]
 }
