@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T00:07:03.020Z",
+  "updated": "2026-12-21T06:47:09.828Z",
   "sources": [
     "Lichess",
     "ChessBase",
@@ -7,6 +7,13 @@
     "The Week in Chess"
   ],
   "items": [
+    {
+      "title": "Kasparov Chess University Cup",
+      "link": "https://en.chessbase.com/post/kasparov-chess-foundation-university",
+      "source": "ChessBase",
+      "date": "2026-12-21T06:23:15.000Z",
+      "summary": "College chess teams can start preparing for an international competition without leaving campus. The sixth annual Kasparov Chess Foundation University Cup takes place online February 6 – 7, 2027, and registration is now open. With no entry fee, the tourname…"
+    },
     {
       "title": "Vaclav Finek gets the better of David Navara in Prague",
       "link": "https://en.chessbase.com/post/match-navara-finek-2026-report",
@@ -559,13 +566,6 @@
       "source": "The Week in Chess",
       "date": "2026-12-03T00:25:00.000Z",
       "summary": "The seventh game of the World Chess Championship in Geneva was drawn in 48 moves. After losing two games in a row Gukesh still came for a fight. He chose the French Defence hoping for a sharp struggle. Sindarov tried to calm things down with the Exchange Va…"
-    },
-    {
-      "title": "World Championship Game 7: Gukesh regains his footing, Sindarov retains two-point lead",
-      "link": "https://en.chessbase.com/post/world-championship-2026-7",
-      "source": "ChessBase",
-      "date": "2026-12-02T23:50:00.000Z",
-      "summary": "Javokhir Sindarov retained his two-point lead at the World Chess Championship in Geneva after drawing game seven against Gukesh Dommaraju. The defending champion opted for the French Defence and managed to put pressure on his opponent in a complex endgame,…"
     }
   ]
 }
