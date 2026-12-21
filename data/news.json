@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T06:47:09.828Z",
+  "updated": "2026-12-21T16:32:49.688Z",
   "sources": [
     "Lichess",
     "ChessBase",
@@ -7,6 +7,13 @@
     "The Week in Chess"
   ],
   "items": [
+    {
+      "title": "Speed Chess Championship live: Nakamura vs Nihal",
+      "link": "https://en.chessbase.com/post/speed-chess-championship-live-nakamura-vs-nihal",
+      "source": "ChessBase",
+      "date": "2026-12-21T15:45:00.000Z",
+      "summary": "Hikaru Nakamura has already won the Speed Chess Championship five times and, as one of the world's best online blitz players, is the favourite in his quarterfinal match against Nihal Sarin. However, Nihal is himself a renowned blitz specialist and an excell…"
+    },
     {
       "title": "Kasparov Chess University Cup",
       "link": "https://en.chessbase.com/post/kasparov-chess-foundation-university",
@@ -559,13 +566,6 @@
       "source": "ChessBase",
       "date": "2026-12-03T02:18:51.000Z",
       "summary": "The seventh game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with a French. Daniel King shows the key moments of Game 7 in his video analysis."
-    },
-    {
-      "title": "Gukesh steadies the ship with a draw in game 7 - 7",
-      "link": "https://theweekinchess.com/twic-news-feed/gukesh-steadies-the-ship-with-a-draw-in-game-7",
-      "source": "The Week in Chess",
-      "date": "2026-12-03T00:25:00.000Z",
-      "summary": "The seventh game of the World Chess Championship in Geneva was drawn in 48 moves. After losing two games in a row Gukesh still came for a fight. He chose the French Defence hoping for a sharp struggle. Sindarov tried to calm things down with the Exchange Va…"
     }
   ]
 }
