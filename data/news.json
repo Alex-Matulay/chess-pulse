@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T00:58:11.773Z",
+  "updated": "2026-12-23T06:56:53.625Z",
   "sources": [
     "Lichess",
     "ChessBase",
@@ -7,6 +7,13 @@
     "The Week in Chess"
   ],
   "items": [
+    {
+      "title": "Speed Chess Championship: Sindarov beats Firouzja, Nihal stuns Nakamura",
+      "link": "https://en.chessbase.com/post/speed-chess-ch-2026-qf-underdogs",
+      "source": "ChessBase",
+      "date": "2026-12-23T04:25:00.000Z",
+      "summary": "Nihal Sarin (pictured) and Javokhir Sindarov defeated Hikaru Nakamura and Alireza Firouzja respectively to grab the last two spots in the semifinals of the Speed Chess Championship. Nihal won both blitz sections against five-time champion Nakamura, while Si…"
+    },
     {
       "title": "Svitlana's Smart Moves - How to defeat the Scandinavian",
       "link": "https://en.chessbase.com/post/svitlana-s-smart-moves-how-to-defeat-the-scandinavian",
@@ -559,13 +566,6 @@
       "source": "ChessBase",
       "date": "2026-12-05T16:40:00.000Z",
       "summary": "What have you always wanted to know about ChessBase? Come along to the World Championship stand and ask the experts. ChessBase not only provides coverage of the 2026 World Chess Championship between defending champion Gukesh Dommaraju and challenger Javokhi…"
-    },
-    {
-      "title": "World Championship Game 9: Gukesh muddies the waters, Sindarov misses winning chances",
-      "link": "https://en.chessbase.com/post/world-championship-2026-9",
-      "source": "ChessBase",
-      "date": "2026-12-05T12:30:00.000Z",
-      "summary": "The most error-ridden but also the most enthralling game of the World Chess Championship in Geneva ended in a 41-move draw. Gukesh Dommaraju opted for the Modern Defence, looking to create winning chances with black, while Javokhir Sindarov missed opportuni…"
     }
   ]
 }
