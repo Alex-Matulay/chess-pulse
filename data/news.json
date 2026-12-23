@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T14:40:05.201Z",
+  "updated": "2026-12-23T20:24:46.097Z",
   "sources": [
     "Chess.com",
     "Lichess",
@@ -8,6 +8,13 @@
     "The Week in Chess"
   ],
   "items": [
+    {
+      "title": "Tari wins Szmetan-Giardelli Masters, Oro and Granda tie for second place",
+      "link": "https://en.chessbase.com/post/szmetan-giardelli-masters-2026-report",
+      "source": "ChessBase",
+      "date": "2026-12-23T21:10:00.000Z",
+      "summary": "Aryan Tari won the Szmetan-Giardelli Masters in Buenos Aires for a second consecutive year. The Norwegian grandmaster scored an undefeated 6½/9, finishing half a point ahead of 13-year-old Faustino Oro and 59-year-old Julio Granda. While Granda remains one…"
+    },
     {
       "title": "Chennai to host inaugural round of Total Chess Tour in March 2027",
       "link": "https://en.chessbase.com/post/total-chess-tour-2027-chennai",
@@ -28,6 +35,13 @@
       "source": "The Week in Chess",
       "date": "2026-12-23T12:54:00.000Z",
       "summary": "The 13th Sunway Sitges Chess Festival took place in Sitges, Spain, 12th to 22nd December 2026. Brandon Jacobson won with 9/10, a point clear of the field. The top seed won eight games and drew two, beating Jules Moussard, David Gavrilescu and Dimitris Alexa…"
+    },
+    {
+      "title": "15th India National Schools Chess Championship breaks participation record",
+      "link": "https://www.fide.com/15th-india-national-schools-chess-championships-break-participation-record/",
+      "source": "FIDE",
+      "date": "2026-12-23T11:41:00.000Z",
+      "summary": "From December 16 to 20, 2026, the 15th National Schools Chess Championship was hosted in Ahmedabad, Gujarat. Jointly organized by the Gujarat State Chess Association (GSCA) and the All India Chess Federation (AICF), the event achieved an all-time participat…"
     },
     {
       "title": "Chennai, home of Viswanathan Anand, to host inaugural round of the Total Chess World Championship Tour in March 2027",
@@ -527,13 +541,6 @@
       "summary": "Looking for an interesting over-the-board chess tournament to play, attend, or simply watch? There are plenty being staged all over the world, and we bring you ten remarkable chess events across five continents, taking place in December 2026 and January 202…"
     },
     {
-      "title": "Uzbekistan and Kazakhstan dominate FIDE World U7-17 Rapid Championship",
-      "link": "https://www.fide.com/uzbekistan-and-kazakhstan-dominate-fide-world-u7-17-rapid-championship/",
-      "source": "FIDE",
-      "date": "2026-12-13T11:23:00.000Z",
-      "summary": "Young players from Uzbekistan and Kazakhstan were a dominant force at the FIDE World U7-17 Rapid Championship, claiming two-thirds of all medals awarded.⁪ Slovenia, Russia, Syria, Egypt, and Iran each secured one gold medal.⁤ The competition took place in C…"
-    },
-    {
       "title": "Review: Robert Ris – Hyper-Accelerated Dragon Vol. 1 & 2",
       "link": "https://en.chessbase.com/post/review-robert-ris-hyper-accelerated-dragon-vol-1-2",
       "source": "ChessBase",
@@ -560,13 +567,6 @@
       "source": "ChessBase",
       "date": "2026-12-12T16:08:05.000Z",
       "summary": "The day after the match, the fan zone was packed! Arne Kaehler got a short interview with Gukesh, after he signed copies for fans. Peter Leko had time for an in-depth look at one of his favourite game of the match. When an exhausted Sindarov couldn't stay f…"
-    },
-    {
-      "title": "Roman Vidonyak – Interview with a world champion's coach",
-      "link": "https://en.chessbase.com/post/roman-vidonyak-interview-post-wch-2026",
-      "source": "ChessBase",
-      "date": "2026-12-12T14:35:00.000Z",
-      "summary": "Javokhir Sindarov is the 19th world champion in chess history, and he owes much of his success to renowned coach Roman Vidonyak. The two have enjoyed a close working relationship built on trust for quite some time, and the effectiveness of their partnership…"
     }
   ]
 }
