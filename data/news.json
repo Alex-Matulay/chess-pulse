@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T08:12:43.336Z",
+  "updated": "2026-12-24T16:04:55.741Z",
   "sources": [
     "Lichess",
     "ChessBase",
@@ -8,11 +8,18 @@
   ],
   "items": [
     {
-      "title": "From Bombay to the Elbe",
-      "link": "https://en.chessbase.com/post/from-bombay-to-the-elbe-2",
+      "title": "North American Junior Championship 2026: Tani Adewumi and Sophie Li claim titles",
+      "link": "https://www.fide.com/2026-north-american-junior-championship/",
+      "source": "FIDE",
+      "date": "2026-12-24T14:51:35.000Z",
+      "summary": "The Charlotte Chess Center recently wrapped up the 2026 North American Junior Championship. IM Tani Adewumi won the Open event, earning his third and final GM norm while crossing the 2500 Elo rating mark in the process – he is now America’s newest GM-elect!…"
+    },
+    {
+      "title": "A Carol For Two Bishops",
+      "link": "https://en.chessbase.com/post/a-carol-for-two-bishops",
       "source": "ChessBase",
-      "date": "2026-12-24T08:00:00.000Z",
-      "summary": "A four-decade personal and technological bridge between Hamburg and India has helped transform Indian chess from a single prodigy into a global superpower of 100 grandmasters. At the heart of this bond is Frederic Friedel, co-founder of the Hamburg-based so…"
+      "date": "2026-12-24T12:00:00.000Z",
+      "summary": "Emanuel Lasker was born on Christmas Eve, 1868. Perhaps this explains his generosity towards Johann Hermann Bauer, whom he presented with two beautifully gift-wrapped bishops at the Amsterdam tournament of 1889. Our Radio ChessBase Christmas Special celebra…"
     },
     {
       "title": "Tari wins Szmetan-Giardelli Masters, Oro and Granda tie for second place",
@@ -363,13 +370,6 @@
       "source": "ChessBase",
       "date": "2026-12-13T17:35:36.000Z",
       "summary": "It has never been easy to categorise chess as an activity. A game, a sport, an art form, a science… chess is a fascinating blend of all these elements! At the end of the match there was a big closing ceremony at CERN's Globe of Science and Innovation (CERN…"
-    },
-    {
-      "title": "Lorenzo Lodici and Olga Zimina claim 2026 Italian Chess Championship titles",
-      "link": "https://www.fide.com/lorenzo-lodici-and-olga-zimina-claim-2026-italian-chess-championship-titles/",
-      "source": "FIDE",
-      "date": "2026-12-13T15:12:16.000Z",
-      "summary": "GM Lorenzo Lodici and IM Olga Zimina emerged as the winners of the 2026 Italian Chess Championship in the Open and Women’s sections, respectively. Lodici claimed his second national title, while Zimina secured her fifth Italian crown. The 2026 Italian Chess…"
     },
     {
       "title": "Upcoming tournaments and events",
