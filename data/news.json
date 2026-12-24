@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T01:05:58.610Z",
+  "updated": "2026-12-24T08:12:43.336Z",
   "sources": [
     "Lichess",
     "ChessBase",
@@ -7,6 +7,13 @@
     "The Week in Chess"
   ],
   "items": [
+    {
+      "title": "From Bombay to the Elbe",
+      "link": "https://en.chessbase.com/post/from-bombay-to-the-elbe-2",
+      "source": "ChessBase",
+      "date": "2026-12-24T08:00:00.000Z",
+      "summary": "A four-decade personal and technological bridge between Hamburg and India has helped transform Indian chess from a single prodigy into a global superpower of 100 grandmasters. At the heart of this bond is Frederic Friedel, co-founder of the Hamburg-based so…"
+    },
     {
       "title": "Tari wins Szmetan-Giardelli Masters, Oro and Granda tie for second place",
       "link": "https://en.chessbase.com/post/szmetan-giardelli-masters-2026-report",
@@ -92,7 +99,7 @@
       "summary": "How do you manage your time, play for a win when a draw is not enough, or defend a seemingly lost position? In his video course *Practical Tips for the Tournament Player*, Slovak grandmaster Ján Markoš explores the difficult decisions players face at the bo…"
     },
     {
-      "title": "Hans Niemann Niemann lives up to his billing at the Gashimov Memorial",
+      "title": "Hans Niemann lives up to his billing at the Gashimov Memorial",
       "link": "https://en.chessbase.com/post/gashimov-memorial-2026-final",
       "source": "ChessBase",
       "date": "2026-12-22T01:20:00.000Z",
@@ -559,13 +566,6 @@
       "source": "The Week in Chess",
       "date": "2026-12-06T23:46:00.000Z",
       "summary": "Javokhir Sindarov maintained his two-point lead after surviving his most difficult game of the match so far. Gukesh arrived armed with the novelty 8.Qe2!? against the Petroff and generated serious winning chances, but after missing his best opportunities he…"
-    },
-    {
-      "title": "Ask ChessBase on the Mac",
-      "link": "https://en.chessbase.com/post/ask-chessbase-on-the-mac",
-      "source": "ChessBase",
-      "date": "2026-12-06T08:00:00.000Z",
-      "summary": "The new AI feature from ChessBase '27 answers your questions about any position in plain language: not just an evaluation number, but the REASON behind it. You can ask in plain language and get a clear verdict, backed by an engine check. The structure is gi…"
     }
   ]
 }
