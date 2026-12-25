@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T17:00:07.073Z",
+  "updated": "2026-12-25T21:54:33.636Z",
   "sources": [
     "Chess.com",
     "Lichess",
@@ -8,6 +8,20 @@
     "The Week in Chess"
   ],
   "items": [
+    {
+      "title": "Chess calendar 2027",
+      "link": "https://en.chessbase.com/post/chess-calendar-2027",
+      "source": "ChessBase",
+      "date": "2026-12-25T20:15:00.000Z",
+      "summary": "Chess fans can once again look forward to a packed tournament calendar in 2027. The action gets under way on 7 January with the Tata Steel Chess India tournament in Kolkata. Highlights include the World Cups, featuring a new format, and the Grand Swiss tour…"
+    },
+    {
+      "title": "Sarana, Caruana, Zhigalko Winners On Entertaining Christmas Eve",
+      "link": "https://www.chess.com/news/view/sarana-caruana-zhigalko-3-0-thursday-12-24-2026",
+      "source": "Chess.com",
+      "date": "2026-12-25T17:53:00.000Z",
+      "summary": "GM Alexey Sarana won his game in the final moments of an exciting last round in the first event to triumph on tiebreak over GM Pranav Venkatesh, GM Fabiano Caruana also outwitted GM Hikaru Nakamura through tiebreak to forge ahead in a multi-horse ..."
+    },
     {
       "title": "FIDE and Freedom Holding Corp. sign memorandum outlining €14 million in support for chess in 2027",
       "link": "https://www.fide.com/fide-and-freedom-holding-corp-sign-memorandum-outlining-e14-million-in-support-for-chess-in-2027/",
@@ -541,13 +555,6 @@
       "summary": "Denis Lazavik, Dmitrij Kollars and David Navara claimed gold medals at the European Rapid, Blitz and Fischer Random Chess Championships, held in Portimão, Portugal. Lazavik finished a half-point ahead of the field in the rapid, while Kollars and Navara took…"
     },
     {
-      "title": "Nihal Blows Niemann Away In Bullet To Set Up Quarterfinal Vs. Nakamura",
-      "link": "https://www.chess.com/news/view/2026-speed-chess-championship-r16-nihal-niemann",
-      "source": "Chess.com",
-      "date": "2026-12-14T22:34:46.000Z",
-      "summary": "Reigning Bullet Chess Champion GM Nihal Sarin went on a five-game winning streak as he dominated the 1+1 section to beat GM Hans Niemann 13.5-10.5 in their Round of 16 Speed Chess Championship XI clash. Nihal at one point trailed by four points an..."
-    },
-    {
       "title": "Who is the best chess player in the world?",
       "link": "https://en.chessbase.com/post/who-is-the-best-chess-player-in-the-world",
       "source": "ChessBase",
@@ -560,13 +567,6 @@
       "source": "Lichess",
       "date": "2026-12-14T19:11:43.886Z",
       "summary": "2026 is coming to a close and we’ve created a personalized recap of your chess year. It’s time to take a look back at your games from this year and see what you’ve been up to! How many moves did you make? Which time control did you play the most? What was y…"
-    },
-    {
-      "title": "Kasparov, 63, on the greatest players in chess history",
-      "link": "https://en.chessbase.com/post/kasparov-63-on-the-greatest-players-in-chess-history",
-      "source": "ChessBase",
-      "date": "2026-12-14T12:30:00.000Z",
-      "summary": "It is certainly illuminating when you ask one of the greatest chess players in history to tell you who were the best, and what makes them so special. Garry Kasparov, who turned 63 this year, reveals who he thinks were the five greatest of all time. Watch th…"
     }
   ]
 }
