@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T02:06:08.145Z",
+  "updated": "2026-12-25T09:49:27.857Z",
   "sources": [
     "Lichess",
     "ChessBase",
@@ -7,6 +7,13 @@
     "The Week in Chess"
   ],
   "items": [
+    {
+      "title": "Calabria - the cradle of modern chess",
+      "link": "https://en.chessbase.com/post/calabria-cradle-of-modern-chess",
+      "source": "ChessBase",
+      "date": "2026-12-25T08:00:00.000Z",
+      "summary": "The roots of modern chess lie in Calabria. Many may be unaware of this, but when they hear the name Greco, who was born in Cosenza, the story begins to make sense. Greco, however, had a predecessor who also hailed from Calabria. Roger Lorenz set out to trac…"
+    },
     {
       "title": "North American Junior Championships: Tani Adewumi, Sophie Li claim titles",
       "link": "https://en.chessbase.com/post/north-american-junior-ch-2026-report",
@@ -559,13 +566,6 @@
       "source": "ChessBase",
       "date": "2026-12-08T03:40:30.000Z",
       "summary": "The eleventh game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with a King's Indian Attack. Daniel King shows the key moments of Game 11 in his video analysis."
-    },
-    {
-      "title": "Gukesh right back in the match after victory in game 11 - 11",
-      "link": "https://theweekinchess.com/twic-news-feed/gukesh-right-back-in-the-match-after-victory-in-game-11",
-      "source": "The Week in Chess",
-      "date": "2026-12-07T22:36:00.000Z",
-      "summary": "Pressure in sport does strange things to a player. Gukesh had managed to get two stressful games in a row against Sindarov; it was he who needed the fight. One can't help feeling it was an accumulation of this stress that finally got some uncharacteristic e…"
     }
   ]
 }
