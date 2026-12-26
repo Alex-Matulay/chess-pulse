@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T08:29:08.118Z",
+  "updated": "2026-12-26T15:29:24.751Z",
   "sources": [
     "Lichess",
     "ChessBase",
@@ -7,6 +7,13 @@
     "The Week in Chess"
   ],
   "items": [
+    {
+      "title": "World Rapid Championship - Live!",
+      "link": "https://en.chessbase.com/post/world-rapid-blitz-2026-live",
+      "source": "ChessBase",
+      "date": "2026-12-26T11:50:00.000Z",
+      "summary": "The World Rapid and Blitz Championships are taking place from 26 to 30 December in Istanbul, Türkiye. The first three days are devoted to rapid chess, with Magnus Carlsen and Aleksandra Goryachkina defending their titles in the open and women's sections res…"
+    },
     {
       "title": "Learning strategy from Boris Spassky",
       "link": "https://en.chessbase.com/post/learning-strategy-from-boris-spassky",
@@ -559,13 +566,6 @@
       "source": "ChessBase",
       "date": "2026-12-09T06:25:00.000Z",
       "summary": "On his 21st birthday, Javokhir Sindarov regained his two-point lead at the World Chess Championship in Geneva, defeating Gukesh Dommaraju with the black pieces in a 33-move encounter. The defending champion saw his position collapse after embarking on a dub…"
-    },
-    {
-      "title": "Daniel King analyses Sindarov's crucial victory in game 12",
-      "link": "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-12",
-      "source": "ChessBase",
-      "date": "2026-12-08T22:32:40.000Z",
-      "summary": "The twelfth game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with another Petroff. Daniel King shows the key moments of Game 12 in his video analysis."
     }
   ]
 }
