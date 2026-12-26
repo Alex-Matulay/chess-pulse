@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T01:59:45.430Z",
+  "updated": "2026-12-26T08:29:08.118Z",
   "sources": [
     "Lichess",
     "ChessBase",
@@ -7,6 +7,13 @@
     "The Week in Chess"
   ],
   "items": [
+    {
+      "title": "Learning strategy from Boris Spassky",
+      "link": "https://en.chessbase.com/post/learning-strategy-from-boris-spassky",
+      "source": "ChessBase",
+      "date": "2026-12-26T07:45:00.000Z",
+      "summary": "Boris Spassky's attacking prowess was closely linked to his exceptional positional judgement. In the 17th volume of the Master Class series, four experts examine different aspects of the tenth world champion's play. Among the games selected by Mihail Marin…"
+    },
     {
       "title": "Chess calendar 2027",
       "link": "https://en.chessbase.com/post/chess-calendar-2027",
@@ -559,13 +566,6 @@
       "source": "ChessBase",
       "date": "2026-12-08T22:32:40.000Z",
       "summary": "The twelfth game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with another Petroff. Daniel King shows the key moments of Game 12 in his video analysis."
-    },
-    {
-      "title": "Gukesh blows up in game 12 and now Sindarov is on the verge of becoming World Champion - 12",
-      "link": "https://theweekinchess.com/twic-news-feed/gukesh-blows-up-in-game-12-and-now-sindarov-is-on-the-verge-of-becoming-world-champion",
-      "source": "The Week in Chess",
-      "date": "2026-12-08T17:24:00.000Z",
-      "summary": "After his amazing comeback with a win in Game 11, Gukesh wanted to capitalise on this momentum in Game 12. The Petroff led to a solid position for Black and equality. Gukesh tried for more; between 23.Reg1?!, 25.Kc1? and 26.Kd2? he went from equal to lost i…"
     }
   ]
 }
