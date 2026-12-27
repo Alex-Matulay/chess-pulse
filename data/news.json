@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T04:00:00.395Z",
+  "updated": "2026-12-27T11:02:42.626Z",
   "sources": [
     "Lichess",
     "ChessBase",
@@ -7,6 +7,27 @@
     "The Week in Chess"
   ],
   "items": [
+    {
+      "title": "World Rapid Championship - Live!",
+      "link": "https://en.chessbase.com/post/world-rapid-blitz-2026-live",
+      "source": "ChessBase",
+      "date": "2026-12-27T11:50:00.000Z",
+      "summary": "The World Rapid and Blitz Championships are taking place from 26 to 30 December in Istanbul, Türkiye. The first three days are devoted to rapid chess, with Magnus Carlsen and Aleksandra Goryachkina defending their titles in the open and women's sections res…"
+    },
+    {
+      "title": "ChessBase Christmas Puzzles 2",
+      "link": "https://en.chessbase.com/post/chessbase-christmas-puzzles-4",
+      "source": "ChessBase",
+      "date": "2026-12-27T10:30:00.000Z",
+      "summary": "The second instalment, provided by Werner Keym. Again it is about unusual move and unexpected manoeuvres. Like in this position. Can you figure out what White must play in order to deliver mate in three moves? Congratulations if you can't do it in your mind…"
+    },
+    {
+      "title": "World Schools Team Championship 2026 in Istanbul",
+      "link": "https://en.chessbase.com/post/world-schools-team-championship-2026-in-istanbul",
+      "source": "ChessBase",
+      "date": "2026-12-27T08:00:00.000Z",
+      "summary": "Over the past few days, young chess players from 15 countries have made their way to Istanbul. Today, they finally sat down to compete for the world title. The Grand Final of the FIDE ISCF World Schools Team Championship 2026 got underway at the WOW Convent…"
+    },
     {
       "title": "World Rapid Open: Sarana sole leader with perfect score",
       "link": "https://en.chessbase.com/post/world-rapid-blitz-2026-open-1",
@@ -545,27 +566,6 @@
       "source": "ChessBase",
       "date": "2026-12-10T09:00:00.000Z",
       "summary": "The 2027 World Senior Team Chess Championship will take place in Magdeburg, Germany, from 31 March to 11 April. Alongside national teams, clubs, cities and regions are welcome to enter, with no limit on the number of teams per federation. The nine-round com…"
-    },
-    {
-      "title": "Igor Novikov (1962-2026)",
-      "link": "https://en.chessbase.com/post/igor-novikov-1962-2026",
-      "source": "ChessBase",
-      "date": "2026-12-10T01:00:00.000Z",
-      "summary": "Ukrainian-born grandmaster Igor Novikov passed away last Sunday while travelling in Thailand. Novikov was one of the most promising young talents in the Soviet Union. He later represented Ukraine, winning a silver medal at the 1996 Chess Olympiad. In recent…"
-    },
-    {
-      "title": "Chess for an Unknown Mind (2)",
-      "link": "https://en.chessbase.com/post/chess-for-an-unknown-mind-2",
-      "source": "ChessBase",
-      "date": "2026-12-09T18:30:00.000Z",
-      "summary": "Could binary code teach chess without words or humanlike vision? Golden Board explores this through examples, exercises, and AI experiments. It also preserves 64 human games, offering another intelligence a chance to discover not just the rules, but somethi…"
-    },
-    {
-      "title": "Train systematically, learn from the chess elite",
-      "link": "https://en.chessbase.com/post/train-systematically-learn-from-the-chess-elite",
-      "source": "ChessBase",
-      "date": "2026-12-09T16:45:00.000Z",
-      "summary": "The Kasparov Chess Foundation (KCF) Academy opens its fourth season on 9 January 2027. The 24-week online program combines a structured curriculum at four rating levels, weekly workshops, and Sunday masterclasses with Garry Kasparov, Veselin Topalov, and ot…"
     }
   ]
 }
