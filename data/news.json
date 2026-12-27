@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T11:02:42.626Z",
+  "updated": "2026-12-27T17:44:05.382Z",
   "sources": [
     "Lichess",
     "ChessBase",
@@ -7,6 +7,13 @@
     "The Week in Chess"
   ],
   "items": [
+    {
+      "title": "Sparkassen Chess Trophy with 440 participants",
+      "link": "https://en.chessbase.com/post/sparkassen-chess-trophy-with-440-participants",
+      "source": "ChessBase",
+      "date": "2026-12-27T18:10:00.000Z",
+      "summary": "Excitement is building ahead of the 54th International Dortmund Chess Days: from 8 to 15 August 2027, the Sparkassen Chess Trophy will once again welcome chess players from Germany and abroad to Dortmund. The two major open tournaments will feature a signif…"
+    },
     {
       "title": "World Rapid Championship - Live!",
       "link": "https://en.chessbase.com/post/world-rapid-blitz-2026-live",
@@ -559,13 +566,6 @@
       "source": "ChessBase",
       "date": "2026-12-10T12:01:52.000Z",
       "summary": "On day two we take you behind the scenes. We start outside the players' hall, then go into the exclusive VIP area to see the trophy and the Svidler & Leko commentary studio. In the fan zone we talk with Alina Baiguzhina and Goofygenchess (Suthershun Asokan)…"
-    },
-    {
-      "title": "Club teams welcome: World Senior Team Chess Championship 2027 in Magdeburg",
-      "link": "https://en.chessbase.com/post/world-senior-teams-2027-magdeburg",
-      "source": "ChessBase",
-      "date": "2026-12-10T09:00:00.000Z",
-      "summary": "The 2027 World Senior Team Chess Championship will take place in Magdeburg, Germany, from 31 March to 11 April. Alongside national teams, clubs, cities and regions are welcome to enter, with no limit on the number of teams per federation. The nine-round com…"
     }
   ]
 }
