@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T17:44:05.382Z",
+  "updated": "2026-12-27T21:50:09.763Z",
   "sources": [
     "Lichess",
     "ChessBase",
@@ -8,11 +8,25 @@
   ],
   "items": [
     {
+      "title": "FIDE World Rapid Championship 2026 Day 2: 15-year-old IM Khagan Ahmad leads the Open, Lagno dominates the Women",
+      "link": "https://www.fide.com/fide-world-rapid-championship-2026-day-2-15-year-old-im-khagan-ahmad-leads-the-open-lagno-dominates-the-women/",
+      "source": "FIDE",
+      "date": "2026-12-27T19:34:46.000Z",
+      "summary": "Marc’Andria Maurizzi and Kateryna Lagno selected players of the day The second day of the 2026 FIDE World Rapid Championship in Istanbul delivered plenty of drama, with the leading positions changing hands and several unexpected challengers making their pre…"
+    },
+    {
       "title": "Sparkassen Chess Trophy with 440 participants",
       "link": "https://en.chessbase.com/post/sparkassen-chess-trophy-with-440-participants",
       "source": "ChessBase",
       "date": "2026-12-27T18:10:00.000Z",
       "summary": "Excitement is building ahead of the 54th International Dortmund Chess Days: from 8 to 15 August 2027, the Sparkassen Chess Trophy will once again welcome chess players from Germany and abroad to Dortmund. The two major open tournaments will feature a signif…"
+    },
+    {
+      "title": "WSTC Grand Final: Eight teams qualify for the quarterfinals",
+      "link": "https://www.fide.com/wstc-grand-final-eight-teams-qualify-for-the-quarterfinals/",
+      "source": "FIDE",
+      "date": "2026-12-27T18:00:53.000Z",
+      "summary": "The group stage of the FIDE ISCF World Schools Team Championship 2026 Grand Final has come to an end, with eight of the 16 schools still in contention for the title. All four teams from the Asian continental stage have qualified for the quarterfinals at the…"
     },
     {
       "title": "World Rapid Championship - Live!",
@@ -211,13 +225,6 @@
       "summary": "For years, Mac users had been asking for a native version of ChessBase. Now it is finally here. But how do you adapt a program with roughly one million lines of code to a different operating system? In an interview with IM Grayson Rorrer for American Chess…"
     },
     {
-      "title": "FIDE Circuit 2026-27: Sindarov leads before the final competition of the year",
-      "link": "https://www.fide.com/fide-circuit-2026-27-sindarov-leads-before-the-final-competition-of-the-year/",
-      "source": "FIDE",
-      "date": "2026-12-22T16:15:11.000Z",
-      "summary": "Javokhir Sindarov has preserved his top position in the FIDE Circuit 2026–27 following a successful summer campaign in the U.S., which included victories (in both rapid and blitz) at the Naroditsky Memorial and podium finishes at the Saint Louis Rapid & Bli…"
-    },
-    {
       "title": "Review: Practical Tips for the Tournament Player Vol. 1 by GM Ján Markoš",
       "link": "https://en.chessbase.com/post/review-practical-tips-for-the-tournament-player-vol-1-by-gm-jn-marko",
       "source": "ChessBase",
@@ -314,13 +321,6 @@
       "source": "ChessBase",
       "date": "2026-12-18T18:15:00.000Z",
       "summary": "Magnus Carlsen has already won the Speed Chess Championship five times. On his way to a sixth title, he faces Nodirbek Abdusattorov in the quarterfinals, after the Uzbek grandmaster knocked out Vincent Keymer. Whenever Carlsen enters a chess tournament, reg…"
-    },
-    {
-      "title": "Chess brings together refugee and host communities at the 2026 Kakuma and Kalobeyei End of Year Tournament",
-      "link": "https://www.fide.com/chess-brings-together-refugee-and-host-communities-at-the-2026-kakuma-and-kalobeyei-end-of-year-tournament/",
-      "source": "FIDE",
-      "date": "2026-12-18T15:05:12.000Z",
-      "summary": "A total of 116 active players closed out the 2026 season in northern Kenya, building on five years of impact under the FIDE Chess for Protection initiative.On Tuesday, December 15, 2026, 116 active players from the Kakuma refugee camps (Kakuma 1, 2, 3, and…"
     },
     {
       "title": "Speed Chess Championship: Carlsen, Sindarov and Abdusattorov advance",
