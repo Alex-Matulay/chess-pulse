@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T01:54:56.233Z",
+  "updated": "2026-12-28T09:15:49.039Z",
   "sources": [
     "Lichess",
     "ChessBase",
@@ -7,6 +7,27 @@
     "The Week in Chess"
   ],
   "items": [
+    {
+      "title": "World Rapid Open: 15-year-old Ahmad among six co-leaders",
+      "link": "https://en.chessbase.com/post/world-rapid-blitz-2026-open-2",
+      "source": "ChessBase",
+      "date": "2026-12-28T08:40:00.000Z",
+      "summary": "Six players share the lead on 7/9 going into the final day of the World Rapid Championship in Istanbul. Magnus Carlsen, Arjun Erigaisi, Praggnanandhaa Rameshbabu and Fabiano Caruana are joined by French youngster Marc'Andria Maurizzi and 15-year-old Azerbai…"
+    },
+    {
+      "title": "Astana to host the 2030 FIDE Chess Olympiad",
+      "link": "https://www.fide.com/astana-to-host-the-2030-fide-chess-olympiad/",
+      "source": "FIDE",
+      "date": "2026-12-28T08:20:05.000Z",
+      "summary": "Astana, Kazakhstan, has been awarded the right to host the 2030 FIDE Chess Olympiad, the FIDE Chess Olympiad for People with Disabilities, and the FIDE Congress. The decision was made on 27 December 2026 during the Extraordinary FIDE General Assembly, held…"
+    },
+    {
+      "title": "Women's World Rapid: A perfect birthday for Kateryna Lagno",
+      "link": "https://en.chessbase.com/post/world-rapid-blitz-2026-women-2",
+      "source": "ChessBase",
+      "date": "2026-12-28T06:00:00.000Z",
+      "summary": "Kateryna Lagno celebrated her 37th birthday by winning four games in a row to take the sole lead at the Women's World Rapid Championship in Istanbul. Lagno defeated erstwhile leader Nana Dzagnidze in round eight and now stands half a point ahead of four pur…"
+    },
     {
       "title": "ChessBase in Istanbul - My best move!",
       "link": "https://en.chessbase.com/post/world-rapid-blitz-2026-my-best-move",
@@ -34,13 +55,6 @@
       "source": "FIDE",
       "date": "2026-12-27T18:00:53.000Z",
       "summary": "The group stage of the FIDE ISCF World Schools Team Championship 2026 Grand Final has come to an end, with eight of the 16 schools still in contention for the title. All four teams from the Asian continental stage have qualified for the quarterfinals at the…"
-    },
-    {
-      "title": "World Rapid Championship - Live!",
-      "link": "https://en.chessbase.com/post/world-rapid-blitz-2026-live",
-      "source": "ChessBase",
-      "date": "2026-12-27T11:50:00.000Z",
-      "summary": "The World Rapid and Blitz Championships are taking place from 26 to 30 December in Istanbul, Türkiye. The first three days are devoted to rapid chess, with Magnus Carlsen and Aleksandra Goryachkina defending their titles in the open and women's sections res…"
     },
     {
       "title": "ChessBase Christmas Puzzles 2",
@@ -216,13 +230,6 @@
       "source": "ChessBase",
       "date": "2026-12-22T19:14:22.000Z",
       "summary": "Svitlana shows how White can tackle the Scandinavian Defence and get more than just a small opening edge. She covers the main setups with ...Qa5, ...Qd6, ...Qd8 and the Portuguese Variation, highlighting recurring ideas such as Ne5, Bc4, g4, h4 and timely q…"
-    },
-    {
-      "title": "FIDE Extraordinary General Assembly 2026: List of Member Federations having right to vote",
-      "link": "https://www.fide.com/fide-extraordinary-general-assembly-2026-list-of-member-federations-having-right-to-vote-2/",
-      "source": "FIDE",
-      "date": "2026-12-22T19:00:37.000Z",
-      "summary": "In accordance with the FIDE Regulations, FIDE is publishing the list of Member Federations entitled to vote at the FIDE Extraordinary General Assembly, together with the names of their Presidents and Delegates, as well as the list of suspended Member Federa…"
     },
     {
       "title": "ChessBase for Mac: Why it took so long",
@@ -559,13 +566,6 @@
       "source": "Lichess",
       "date": "2026-12-10T16:39:44.753Z",
       "summary": "Anastasia's mate delivers the crushing final blow By November 12th, several of your best games of October were shared via our forum post . Our team went on to carefully check all submitted games and found that the game of @Alex_Ivanov was outstanding. Congr…"
-    },
-    {
-      "title": "World Championship: Draw agreed, Sindarov clinches world title!",
-      "link": "https://en.chessbase.com/post/world-championship-2026-live",
-      "source": "ChessBase",
-      "date": "2026-12-10T14:45:00.000Z",
-      "summary": "The 2026 World Chess Championship match in Switzerland saw India's Gukesh Dommaraju, the defending champion, facing Uzbekistan's Javokhir Sindarov, the challenger. The match was decided in 13 games, as Sindarov was crowned the 19th undisputed world chess ch…"
     }
   ]
 }
