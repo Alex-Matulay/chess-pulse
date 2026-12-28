@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T21:50:09.763Z",
+  "updated": "2026-12-28T01:54:56.233Z",
   "sources": [
     "Lichess",
     "ChessBase",
@@ -7,6 +7,13 @@
     "The Week in Chess"
   ],
   "items": [
+    {
+      "title": "ChessBase in Istanbul - My best move!",
+      "link": "https://en.chessbase.com/post/world-rapid-blitz-2026-my-best-move",
+      "source": "ChessBase",
+      "date": "2026-12-27T23:55:00.000Z",
+      "summary": "At the World Rapid and Blitz Championships in Istanbul, our ChessBase reporter Arne Kaehler asks the players to take us through a key moment from one of their games. What was the idea behind a particular move, what did they see at the board, and why did it…"
+    },
     {
       "title": "FIDE World Rapid Championship 2026 Day 2: 15-year-old IM Khagan Ahmad leads the Open, Lagno dominates the Women",
       "link": "https://www.fide.com/fide-world-rapid-championship-2026-day-2-15-year-old-im-khagan-ahmad-leads-the-open-lagno-dominates-the-women/",
@@ -559,13 +566,6 @@
       "source": "ChessBase",
       "date": "2026-12-10T14:45:00.000Z",
       "summary": "The 2026 World Chess Championship match in Switzerland saw India's Gukesh Dommaraju, the defending champion, facing Uzbekistan's Javokhir Sindarov, the challenger. The match was decided in 13 games, as Sindarov was crowned the 19th undisputed world chess ch…"
-    },
-    {
-      "title": "ChessBase in Geneva - The greatest birthday present! (2)",
-      "link": "https://en.chessbase.com/post/chessbase-in-genf-2-das-beste-geburtstagsgeschenk",
-      "source": "ChessBase",
-      "date": "2026-12-10T12:01:52.000Z",
-      "summary": "On day two we take you behind the scenes. We start outside the players' hall, then go into the exclusive VIP area to see the trophy and the Svidler & Leko commentary studio. In the fan zone we talk with Alina Baiguzhina and Goofygenchess (Suthershun Asokan)…"
     }
   ]
 }
