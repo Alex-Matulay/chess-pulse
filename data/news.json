@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T09:15:49.039Z",
+  "updated": "2026-12-28T20:34:48.093Z",
   "sources": [
     "Lichess",
     "ChessBase",
@@ -7,6 +7,20 @@
     "The Week in Chess"
   ],
   "items": [
+    {
+      "title": "WSTC Grand Final: Kurchatov and Wisdom to play for the world title",
+      "link": "https://www.fide.com/wstc-grand-final-kurchatov-and-wisdom-to-play-for-the-world-title/",
+      "source": "FIDE",
+      "date": "2026-12-28T19:29:14.000Z",
+      "summary": "A place in the final of the FIDE ISCF World Schools Team Championship 2026 came down to four games of blitz. Coaches and spectators gathered around the boards, and on the top board, FM Abdumajid Botiraliev delivered a checkmate with just 16 seconds remainin…"
+    },
+    {
+      "title": "World Rapid Championship - Live!",
+      "link": "https://en.chessbase.com/post/world-rapid-blitz-2026-live",
+      "source": "ChessBase",
+      "date": "2026-12-28T11:50:00.000Z",
+      "summary": "The World Rapid and Blitz Championships are taking place from 26 to 30 December in Istanbul, Türkiye. The first three days are devoted to rapid chess, with Magnus Carlsen and Aleksandra Goryachkina defending their titles in the open and women's sections res…"
+    },
     {
       "title": "World Rapid Open: 15-year-old Ahmad among six co-leaders",
       "link": "https://en.chessbase.com/post/world-rapid-blitz-2026-open-2",
@@ -209,13 +223,6 @@
       "source": "FIDE",
       "date": "2026-12-23T11:41:00.000Z",
       "summary": "From December 16 to 20, 2026, the 15th National Schools Chess Championship was hosted in Ahmedabad, Gujarat. Jointly organized by the Gujarat State Chess Association (GSCA) and the All India Chess Federation (AICF), the event achieved an all-time participat…"
-    },
-    {
-      "title": "Chennai, home of Viswanathan Anand, to host inaugural round of the Total Chess World Championship Tour in March 2027",
-      "link": "https://www.fide.com/chennai-home-of-viswanathan-anand-to-host-inaugural-round-of-total-chess-world-championship-tour-in-march-2027/",
-      "source": "FIDE",
-      "date": "2026-12-23T09:08:19.000Z",
-      "summary": "Mr Meghanatha Reddy, Member Scretary and CEO of SDAT, Mr Mylvahanan IPS. Joint CEO SDAT, Mr Sandeep Nanduri, Secretary – Tamil Nadu Youth Welfare and Sports Development, Vishy Anand FIDE Deputy President, Hon’ble Chief Minister of Tamil Nadu C Joseph Vijay,…"
     },
     {
       "title": "Speed Chess Championship: Sindarov beats Firouzja, Nihal stuns Nakamura",
@@ -559,13 +566,6 @@
       "source": "Lichess",
       "date": "2026-12-10T21:05:08.141Z",
       "summary": "GM Javokhir Sindarov is the 19th undisputed world champion after defending a long and tough endgame against GM Gukesh D, who was winning for a brief moment. Lichess will show all the games on our tournament broadcast page, provide daily world championship a…"
-    },
-    {
-      "title": "Lichess Game of the Month: October '26",
-      "link": "https://lichess.org/@/Lichess/blog/lichess-game-of-the-month-october-26/Ljs0pFus",
-      "source": "Lichess",
-      "date": "2026-12-10T16:39:44.753Z",
-      "summary": "Anastasia's mate delivers the crushing final blow By November 12th, several of your best games of October were shared via our forum post . Our team went on to carefully check all submitted games and found that the game of @Alex_Ivanov was outstanding. Congr…"
     }
   ]
 }
