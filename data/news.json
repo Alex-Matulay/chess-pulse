@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T11:57:40.748Z",
+  "updated": "2026-12-29T19:42:38.204Z",
   "sources": [
     "Lichess",
     "ChessBase",
@@ -7,6 +7,27 @@
     "The Week in Chess"
   ],
   "items": [
+    {
+      "title": "Chess rules in practice: Learning from common mistakes – Part 1",
+      "link": "https://en.chessbase.com/post/chess-rules-in-practice-part-1",
+      "source": "ChessBase",
+      "date": "2026-12-29T19:30:00.000Z",
+      "summary": "When breaches of the rules occur during the World Chess Championship match between Javokhir Sindarov and Gukesh Dommaraju, they are perhaps worth a closer look. Gerhard Bertagnolli is one of the best-known chess arbiters. In this first instalment of our new…"
+    },
+    {
+      "title": "Kurchatov School wins the World Schools Team Championship in Istanbul",
+      "link": "https://www.fide.com/kurchatov-school-wins-the-world-schools-team-championship-in-istanbul/",
+      "source": "FIDE",
+      "date": "2026-12-29T19:24:48.000Z",
+      "summary": "Kurchatov School are the winners of the FIDE ISCF World Schools Team Championship 2026. The team defeated Uzbekistan’s Wisdom School 3–1 in the final in Istanbul on 29 December, completing the Grand Final without losing a single match. When the two schools…"
+    },
+    {
+      "title": "FIDE Extraordinary General Assembly 2026: List of decisions",
+      "link": "https://www.fide.com/fide-extraordinary-general-assembly-2026-list-of-decisions/",
+      "source": "FIDE",
+      "date": "2026-12-29T17:09:02.000Z",
+      "summary": "FIDE Extraordinary General Assembly December 27, 2026 Online List of decisions EGA-2026/01 To approve the FIDE Treasurer’s report. EGA-2026/02 To approve the FIDE Budget for the year 2027 and provisional FIDE Budget for the year 2028. EGA-2026/03 To award t…"
+    },
     {
       "title": "World Blitz Championship - Live!",
       "link": "https://en.chessbase.com/post/world-rapid-blitz-2026-live",
@@ -211,13 +232,6 @@
       "summary": "Emanuel Lasker was born on Christmas Eve, 1868. Perhaps this explains his generosity towards Johann Hermann Bauer, whom he presented with two beautifully gift-wrapped bishops at the Amsterdam tournament of 1889. Our Radio ChessBase Christmas Special celebra…"
     },
     {
-      "title": "Timur Turlov and Enes Efendioğlu discuss World Rapid and Blitz Championships and the rise of Turkish chess",
-      "link": "https://www.fide.com/timur-turlov-and-enes-efendioglu-discuss-world-rapid-and-blitz-championships-and-the-rise-of-turkish-chess/",
-      "source": "FIDE",
-      "date": "2026-12-24T20:30:03.000Z",
-      "summary": "With just two days to go before the start of the 2026 FIDE World Rapid and Blitz Championships, FIDE President Timur Turlov met with Turkish Chess Federation President Enes Efendioğlu in Istanbul to discuss preparations for the event, the upcoming FIDE ISCF…"
-    },
-    {
       "title": "Brandon Jacobson scores 9/10 to obtain clear victory in Sitges",
       "link": "https://en.chessbase.com/post/sunway-sitges-2026-final-report",
       "source": "ChessBase",
@@ -230,13 +244,6 @@
       "source": "Lichess",
       "date": "2026-12-24T16:50:46.840Z",
       "summary": "Istanbul, Türkiye, will host the best chess players in the world for the annual FIDE World Rapid and Blitz from 26th to 30th December. Lichess Coverage As usual, the games will be broadcast live daily on Lichess , with key updates across our social media ch…"
-    },
-    {
-      "title": "North American Junior Championship 2026: Tani Adewumi and Sophie Li claim titles",
-      "link": "https://www.fide.com/2026-north-american-junior-championship/",
-      "source": "FIDE",
-      "date": "2026-12-24T14:51:35.000Z",
-      "summary": "The Charlotte Chess Center recently wrapped up the 2026 North American Junior Championship. IM Tani Adewumi won the Open event, earning his third and final GM norm while crossing the 2500 Elo rating mark in the process – he is now America’s newest GM-elect!…"
     },
     {
       "title": "Tari wins Szmetan-Giardelli Masters, Oro and Granda tie for second place",
@@ -559,13 +566,6 @@
       "source": "ChessBase",
       "date": "2026-12-12T16:08:05.000Z",
       "summary": "The day after the match, the fan zone was packed! Arne Kaehler got a short interview with Gukesh, after he signed copies for fans. Peter Leko had time for an in-depth look at one of his favourite game of the match. When an exhausted Sindarov couldn't stay f…"
-    },
-    {
-      "title": "Roman Vidonyak – Interview with a world champion's coach",
-      "link": "https://en.chessbase.com/post/roman-vidonyak-interview-post-wch-2026",
-      "source": "ChessBase",
-      "date": "2026-12-12T14:35:00.000Z",
-      "summary": "Javokhir Sindarov is the 19th world champion in chess history, and he owes much of his success to renowned coach Roman Vidonyak. The two have enjoyed a close working relationship built on trust for quite some time, and the effectiveness of their partnership…"
     }
   ]
 }
