@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T20:34:48.093Z",
+  "updated": "2026-12-29T03:26:35.511Z",
   "sources": [
     "Lichess",
     "ChessBase",
@@ -7,6 +7,34 @@
     "The Week in Chess"
   ],
   "items": [
+    {
+      "title": "GM Pranav V and GM Lei Tingjie Are the 2026 FIDE World Rapid Chess Champions",
+      "link": "https://lichess.org/@/Lichess/blog/gm-pranav-v-and-gm-lei-tingjie-are-the-2026-fide-world-rapid-chess-champions/Ogo8BeGS",
+      "source": "Lichess",
+      "date": "2026-12-29T01:33:57.302Z",
+      "summary": "The young Indian GM Pranav V clinched the outright first place in the Open section with an undefeated 10/13, while GMs Magnus Carlsen and Alexey Sarana took 2nd and 3rd place, respectively. In the Women’s section, Chinese GM Lei Tingjie also claimed clear 1…"
+    },
+    {
+      "title": "World Schools Team Championship: Kurchatov and Wisdom to play for the world title",
+      "link": "https://en.chessbase.com/post/world-schools-team-championship-2026-finalists",
+      "source": "ChessBase",
+      "date": "2026-12-28T22:40:00.000Z",
+      "summary": "Wisdom School of Uzbekistan and Kurchatov School of Russia will contest the final of the FIDE ISCF World Schools Team Championship in Istanbul. Wisdom defeated Gymnasium No. 50 of Minsk 3–1 in a blitz tiebreak, while top seeds Kurchatov overcame Harvest Par…"
+    },
+    {
+      "title": "ChessBase in Istanbul (1+2): Cats, temples, chess players",
+      "link": "https://en.chessbase.com/post/world-rapid-blitz-2026-vlog-2",
+      "source": "ChessBase",
+      "date": "2026-12-28T21:35:00.000Z",
+      "summary": "ChessBase has sent a team to Istanbul. Naturally, we did not want to miss the World Rapid and Blitz Championships. Join Arne Kaehler for a look behind the scenes and hear what the players have to say. There will be plenty more impressions to share today, on…"
+    },
+    {
+      "title": "FIDE World Rapid Championship 2026 Day 3: Pranav V and Lei Tingjie, new FIDE World Rapid champions",
+      "link": "https://www.fide.com/fide-world-rapid-championship-2026-day-3-pranav-v-and-lei-tingjie-new-fide-world-rapid-champions/",
+      "source": "FIDE",
+      "date": "2026-12-28T20:29:40.000Z",
+      "summary": "A new generation of Indian chess has its World Rapid champion. Magnus Carlsen and Alexey Sarana complete the Open podium while Kateryna Lagno and Mariya Muzychuk also finish strong in the Women’s Nine years after Viswanathan Anand became the first Indian pl…"
+    },
     {
       "title": "WSTC Grand Final: Kurchatov and Wisdom to play for the world title",
       "link": "https://www.fide.com/wstc-grand-final-kurchatov-and-wisdom-to-play-for-the-world-title/",
@@ -20,6 +48,13 @@
       "source": "ChessBase",
       "date": "2026-12-28T11:50:00.000Z",
       "summary": "The World Rapid and Blitz Championships are taking place from 26 to 30 December in Istanbul, Türkiye. The first three days are devoted to rapid chess, with Magnus Carlsen and Aleksandra Goryachkina defending their titles in the open and women's sections res…"
+    },
+    {
+      "title": "ChessBase in Istanbul - My best move!",
+      "link": "https://en.chessbase.com/post/world-rapid-blitz-2026-my-best-move",
+      "source": "ChessBase",
+      "date": "2026-12-28T08:55:00.000Z",
+      "summary": "At the World Rapid and Blitz Championships in Istanbul, our ChessBase reporter Arne Kaehler asks the players to take us through a key moment from one of their games. What was the idea behind a particular move, what did they see at the board, and why did it…"
     },
     {
       "title": "World Rapid Open: 15-year-old Ahmad among six co-leaders",
@@ -41,13 +76,6 @@
       "source": "ChessBase",
       "date": "2026-12-28T06:00:00.000Z",
       "summary": "Kateryna Lagno celebrated her 37th birthday by winning four games in a row to take the sole lead at the Women's World Rapid Championship in Istanbul. Lagno defeated erstwhile leader Nana Dzagnidze in round eight and now stands half a point ahead of four pur…"
-    },
-    {
-      "title": "ChessBase in Istanbul - My best move!",
-      "link": "https://en.chessbase.com/post/world-rapid-blitz-2026-my-best-move",
-      "source": "ChessBase",
-      "date": "2026-12-27T23:55:00.000Z",
-      "summary": "At the World Rapid and Blitz Championships in Istanbul, our ChessBase reporter Arne Kaehler asks the players to take us through a key moment from one of their games. What was the idea behind a particular move, what did they see at the board, and why did it…"
     },
     {
       "title": "FIDE World Rapid Championship 2026 Day 2: 15-year-old IM Khagan Ahmad leads the Open, Lagno dominates the Women",
@@ -216,13 +244,6 @@
       "source": "The Week in Chess",
       "date": "2026-12-23T12:54:00.000Z",
       "summary": "The 13th Sunway Sitges Chess Festival took place in Sitges, Spain, 12th to 22nd December 2026. Brandon Jacobson won with 9/10, a point clear of the field. The top seed won eight games and drew two, beating Jules Moussard, David Gavrilescu and Dimitris Alexa…"
-    },
-    {
-      "title": "15th India National Schools Chess Championship breaks participation record",
-      "link": "https://www.fide.com/15th-india-national-schools-chess-championships-break-participation-record/",
-      "source": "FIDE",
-      "date": "2026-12-23T11:41:00.000Z",
-      "summary": "From December 16 to 20, 2026, the 15th National Schools Chess Championship was hosted in Ahmedabad, Gujarat. Jointly organized by the Gujarat State Chess Association (GSCA) and the All India Chess Federation (AICF), the event achieved an all-time participat…"
     },
     {
       "title": "Speed Chess Championship: Sindarov beats Firouzja, Nihal stuns Nakamura",
@@ -545,27 +566,6 @@
       "source": "ChessBase",
       "date": "2026-12-11T00:10:52.000Z",
       "summary": "The thirteenth game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with a Sicilian Alapin. Daniel King shows the key moments of Game 13 in his video analysis."
-    },
-    {
-      "title": "Javokhir Sindarov becomes the 19th undisputed world chess champion!",
-      "link": "https://en.chessbase.com/post/world-championship-2026-13",
-      "source": "ChessBase",
-      "date": "2026-12-11T00:05:00.000Z",
-      "summary": "Javokhir Sindarov became the 19th undisputed world chess champion after holding a 69-move draw against Gukesh Dommaraju in game thirteen of their match in Geneva. The 21-year-old Uzbek grandmaster secured the title with a game to spare, winning the match by…"
-    },
-    {
-      "title": "Sindarov is the new World Chess Champion but only after surviving a real fight in game 13 - 13",
-      "link": "https://theweekinchess.com/twic-news-feed/sindarov-is-the-new-world-chess-champion-but-only-after-surviving-a-real-fight-in-game-13",
-      "source": "The Week in Chess",
-      "date": "2026-12-10T23:32:00.000Z",
-      "summary": "Javokhir Sindarov survived a major scare in what turned out to be the final game of his World Championship match against Gukesh. Sindarov chose the quiet 2.c3 against Gukesh's Sicilian and only a few moves out of opening theory already hated his position, s…"
-    },
-    {
-      "title": "WCC 2026 Round 13: GM Javokhir Sindarov Is the 19th Undisputed World Champion",
-      "link": "https://lichess.org/@/Lichess/blog/wcc-2026-round-13-gm-javokhir-sindarov-is-the-19th-undisputed-world-champion/6L0CDv1W",
-      "source": "Lichess",
-      "date": "2026-12-10T21:05:08.141Z",
-      "summary": "GM Javokhir Sindarov is the 19th undisputed world champion after defending a long and tough endgame against GM Gukesh D, who was winning for a brief moment. Lichess will show all the games on our tournament broadcast page, provide daily world championship a…"
     }
   ]
 }
