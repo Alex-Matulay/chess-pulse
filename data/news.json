@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T03:26:35.511Z",
+  "updated": "2026-12-29T11:57:40.748Z",
   "sources": [
     "Lichess",
     "ChessBase",
@@ -8,11 +8,39 @@
   ],
   "items": [
     {
+      "title": "World Blitz Championship - Live!",
+      "link": "https://en.chessbase.com/post/world-rapid-blitz-2026-live",
+      "source": "ChessBase",
+      "date": "2026-12-29T11:50:00.000Z",
+      "summary": "The World Blitz Championships are taking place on 29-30 December in Istanbul, Türkiye. The open section features a 19-round Swiss followed by a four-player knockout, while the women's section features a 15-round Swiss followed by a four-player knockout. Tue…"
+    },
+    {
+      "title": "ChessBase Christmas Puzzles 3",
+      "link": "https://en.chessbase.com/post/chessbase-christmas-puzzles-6",
+      "source": "ChessBase",
+      "date": "2026-12-29T11:45:00.000Z",
+      "summary": "Our Christmas Puzzle Week continues, with a selection of studies taken from the British CHESS Magazine. You can solve them on the diagrams, with an engine defending – and refuting any incorrect lines you might enter. You can also analyse at length without t…"
+    },
+    {
+      "title": "Pranav Venkatesh crowned world rapid champion at 20",
+      "link": "https://en.chessbase.com/post/world-rapid-blitz-2026-open-3",
+      "source": "ChessBase",
+      "date": "2026-12-29T11:05:00.000Z",
+      "summary": "Pranav Venkatesh became the first Indian player since Viswanathan Anand to win the World Rapid Championship. The 20-year-old grandmaster scored three consecutive victories to finish outright first on 10/13 points in Istanbul, beating compatriot Praggnanandh…"
+    },
+    {
+      "title": "Lei Tingjie beats Kateryna Lagno to win Women's World Rapid Championship",
+      "link": "https://en.chessbase.com/post/world-rapid-blitz-2026-women-3",
+      "source": "ChessBase",
+      "date": "2026-12-29T06:15:00.000Z",
+      "summary": "Lei Tingjie won all three of her games on Monday to claim outright victory at the Women's World Rapid Championship in Istanbul. The Chinese grandmaster entered the final day a full point behind Kateryna Lagno, whom she defeated in an 86-move encounter in th…"
+    },
+    {
       "title": "GM Pranav V and GM Lei Tingjie Are the 2026 FIDE World Rapid Chess Champions",
       "link": "https://lichess.org/@/Lichess/blog/gm-pranav-v-and-gm-lei-tingjie-are-the-2026-fide-world-rapid-chess-champions/Ogo8BeGS",
       "source": "Lichess",
       "date": "2026-12-29T01:33:57.302Z",
-      "summary": "The young Indian GM Pranav V clinched the outright first place in the Open section with an undefeated 10/13, while GMs Magnus Carlsen and Alexey Sarana took 2nd and 3rd place, respectively. In the Women’s section, Chinese GM Lei Tingjie also claimed clear 1…"
+      "summary": "The young Indian GM Pranav V clinched outright 1st place in the Open section with an undefeated 10/13, while GMs Magnus Carlsen and Alexey Sarana took 2nd and 3rd place, respectively. In the Women’s section, Chinese GM Lei Tingjie also claimed clear 1st aft…"
     },
     {
       "title": "World Schools Team Championship: Kurchatov and Wisdom to play for the world title",
@@ -41,13 +69,6 @@
       "source": "FIDE",
       "date": "2026-12-28T19:29:14.000Z",
       "summary": "A place in the final of the FIDE ISCF World Schools Team Championship 2026 came down to four games of blitz. Coaches and spectators gathered around the boards, and on the top board, FM Abdumajid Botiraliev delivered a checkmate with just 16 seconds remainin…"
-    },
-    {
-      "title": "World Rapid Championship - Live!",
-      "link": "https://en.chessbase.com/post/world-rapid-blitz-2026-live",
-      "source": "ChessBase",
-      "date": "2026-12-28T11:50:00.000Z",
-      "summary": "The World Rapid and Blitz Championships are taking place from 26 to 30 December in Istanbul, Türkiye. The first three days are devoted to rapid chess, with Magnus Carlsen and Aleksandra Goryachkina defending their titles in the open and women's sections res…"
     },
     {
       "title": "ChessBase in Istanbul - My best move!",
@@ -545,27 +566,6 @@
       "source": "ChessBase",
       "date": "2026-12-12T14:35:00.000Z",
       "summary": "Javokhir Sindarov is the 19th world champion in chess history, and he owes much of his success to renowned coach Roman Vidonyak. The two have enjoyed a close working relationship built on trust for quite some time, and the effectiveness of their partnership…"
-    },
-    {
-      "title": "What's on the Telly? (1)",
-      "link": "https://en.chessbase.com/post/what-s-on-the-telly-1",
-      "source": "ChessBase",
-      "date": "2026-12-11T16:45:00.000Z",
-      "summary": "Exactly a hundred years ago Scottish inventor John Logie Baird became the first man in history to give a successful public demonstration of television. The first BBC TV chess content that came to the attention of John Henderson was a 1972 documentary, \"This…"
-    },
-    {
-      "title": "ChessBase in Geneva - The Moment Sindarov Became World Champion (3)",
-      "link": "https://en.chessbase.com/post/chessbase-in-geneva-the-moment-sindarov-became-world-champion-3",
-      "source": "ChessBase",
-      "date": "2026-12-11T10:30:00.000Z",
-      "summary": "On the off day, with no game on the schedule, the ChessBase crew went out to see Geneva's most beautiful spots. We took a little boat ride on the lake and spent some time in the charming old city. A day later, it was back to chess, and time to focus on the…"
-    },
-    {
-      "title": "Daniel King analyses the final game of the 2026 World Championship in Geneva",
-      "link": "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-11",
-      "source": "ChessBase",
-      "date": "2026-12-11T00:10:52.000Z",
-      "summary": "The thirteenth game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with a Sicilian Alapin. Daniel King shows the key moments of Game 13 in his video analysis."
     }
   ]
 }
