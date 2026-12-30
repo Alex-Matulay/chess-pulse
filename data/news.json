@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T16:49:07.559Z",
+  "updated": "2026-12-30T22:39:06.178Z",
   "sources": [
     "Chess.com",
     "Lichess",
@@ -9,18 +9,46 @@
   ],
   "items": [
     {
-      "title": "World Blitz Championship - Live!",
-      "link": "https://en.chessbase.com/post/world-rapid-blitz-2026-live",
+      "title": "FIDE World Blitz Championship 2026: Magnus Carlsen makes it ten as Bodhana Sivanandan reaches the Women’s World Blitz final at just 11",
+      "link": "https://www.fide.com/fide-world-blitz-championship-2026-magnus-carlsen-makes-it-ten-as-bodhana-sivanandan-reaches-the-womens-world-blitz-final-at-just-11/",
+      "source": "FIDE",
+      "date": "2026-12-30T22:05:15.000Z",
+      "summary": "Magnus Carlsen claimed his tenth World Blitz Championship title in Istanbul, defeating Türkiye’s rising star Ediz Gurel in the final. In the Women’s section, China’s Zhu Jiner took gold, but the tournament also belonged to 11-year-old Bodhana Sivanandan, wh…"
+    },
+    {
+      "title": "Kurchatov School wins the World Schools Team Championship in Istanbul",
+      "link": "https://en.chessbase.com/post/world-schools-team-championship-2026-winners",
       "source": "ChessBase",
-      "date": "2026-12-30T11:50:00.000Z",
-      "summary": "The World Blitz Championships are taking place on 29-30 December in Istanbul, Türkiye. The open section features a 19-round Swiss followed by a four-player knockout, while the women's section features a 15-round Swiss followed by a four-player knockout. Tue…"
+      "date": "2026-12-30T21:40:00.000Z",
+      "summary": "Russia's Kurchatov School won the 2026 FIDE ISCF World Schools Team Championship in Istanbul, defeating Uzbekistan's Wisdom School 3–1 in the final to complete the event unbeaten. Gymnasium No. 50 of Minsk secured bronze after overcoming Harvest Park Middle…"
+    },
+    {
+      "title": "FIDE World Rapid and Blitz Championships 2026 - Games and results",
+      "link": "https://theweekinchess.com/chessnews/events/fide-world-rapid-and-blitz-championships-2026",
+      "source": "The Week in Chess",
+      "date": "2026-12-30T19:07:00.000Z",
+      "summary": "The FIDE World Rapid and Blitz Championships 2026 took place in Istanbul, Turkey, from 26th to 30th December 2026. The Rapid was held from 26th to 28th December: 13 rounds in the Open and 11 in the Women's, with a time control of 15 minutes plus 10 seconds…"
+    },
+    {
+      "title": "Carlsen Wins 10th World Blitz, 22nd World Title; Zhu Wins Women's Final Vs. 11-Year-Old",
+      "link": "https://www.chess.com/news/view/carlsen-zhu-win-2026-fide-world-blitz-chess-championships",
+      "source": "Chess.com",
+      "date": "2026-12-30T18:09:00.000Z",
+      "summary": "GM Magnus Carlsen won the 2026 FIDE World Blitz Championship on Wednesday to earn &euro;70,000 and his 22nd world title. If counting his shared title in 2024, it's the fifth year in a row that he's won the event. Carlsen defeated Turkish GM Ediz G..."
     },
     {
       "title": "Kasparov and Topalov headline KCF",
       "link": "https://en.chessbase.com/post/kasparov-and-topalov-headline-kcf",
       "source": "ChessBase",
-      "date": "2026-12-30T11:45:00.000Z",
+      "date": "2026-12-30T11:55:00.000Z",
       "summary": "Two of the most dynamic players in chess history are on the January programme at KCF Academy. Garry Kasparov opens the series on 10 January, Veselin Topalov follows a week later, and International Master Roman Vidonyak, head coach of reigning World Champion…"
+    },
+    {
+      "title": "World Blitz Championship - Live!",
+      "link": "https://en.chessbase.com/post/world-rapid-blitz-2026-live",
+      "source": "ChessBase",
+      "date": "2026-12-30T11:50:00.000Z",
+      "summary": "The World Blitz Championships are taking place on 29-30 December in Istanbul, Türkiye. The open section features a 19-round Swiss followed by a four-player knockout, while the women's section features a 15-round Swiss followed by a four-player knockout. Tue…"
     },
     {
       "title": "Women's World Blitz: Song scores 9/10, Sivanandan sole second",
@@ -70,13 +98,6 @@
       "source": "ChessBase",
       "date": "2026-12-29T19:30:00.000Z",
       "summary": "When breaches of the rules occur during the World Chess Championship match between Javokhir Sindarov and Gukesh Dommaraju, they are perhaps worth a closer look. Gerhard Bertagnolli is one of the best-known chess arbiters. In this first instalment of our new…"
-    },
-    {
-      "title": "Kurchatov School wins the World Schools Team Championship in Istanbul",
-      "link": "https://www.fide.com/kurchatov-school-wins-the-world-schools-team-championship-in-istanbul/",
-      "source": "FIDE",
-      "date": "2026-12-29T19:24:48.000Z",
-      "summary": "Kurchatov School are the winners of the FIDE ISCF World Schools Team Championship 2026. The team defeated Uzbekistan’s Wisdom School 3–1 in the final in Istanbul on 29 December, completing the Grand Final without losing a single match. When the two schools…"
     },
     {
       "title": "Niemann Leads World Blitz, Song Leads Women With 7-Game Streak",
@@ -261,13 +282,6 @@
       "summary": "GM Hikaru Nakamura brought down the curtain on an extraordinary year in Bullet Brawl arena, claiming his 30th title of 2026 on Saturday. The world number-two finished the year with 30 wins from 33 starts. Nakamura amassed 62 wins from 67 games fo..."
     },
     {
-      "title": "FIDE World Rapid Championship 2026 Day 1: Sarana leads Open, 4-way tie in Women",
-      "link": "https://www.fide.com/fide-world-rapid-championship-2026-day-1-sarana-leads-open-4-way-tie-in-women/",
-      "source": "FIDE",
-      "date": "2026-12-26T22:06:39.000Z",
-      "summary": "Alexey Sarana and Song Yuxin, selected players of the day The 2026 FIDE World Rapid Championships got underway in Istanbul today, bringing together an outstanding field of the world’s leading chess players for what promises to be an exciting battle over the…"
-    },
-    {
       "title": "Learning strategy from Boris Spassky",
       "link": "https://en.chessbase.com/post/learning-strategy-from-boris-spassky",
       "source": "ChessBase",
@@ -364,13 +378,6 @@
       "source": "ChessBase",
       "date": "2026-12-23T14:35:00.000Z",
       "summary": "Chennai will host the opening leg of the inaugural Total Chess World Championship Tour in March 2027, following a three-year agreement with the Government of Tamil Nadu and its Sports Development Authority. The FIDE-sanctioned Tour, conceived by Norway Ches…"
-    },
-    {
-      "title": "FIDE World Rapid and Blitz Championships 2026 - Games and results",
-      "link": "https://theweekinchess.com/chessnews/events/fide-world-rapid-and-blitz-championships-2026",
-      "source": "The Week in Chess",
-      "date": "2026-12-23T13:39:00.000Z",
-      "summary": "The FIDE World Rapid and Blitz Championships 2026 take place in Istanbul, Turkey, 26th to 30th December 2026. The Rapid is 26th to 28th December: 13 rounds in the Open and 11 in the Women's, with a time control of 15 minutes plus 10 seconds a move. The Blit…"
     },
     {
       "title": "13th Sunway Sitges 2026 - Games and results",
@@ -560,13 +567,6 @@
       "source": "Chess.com",
       "date": "2026-12-18T21:30:35.000Z",
       "summary": "GM Hikaru Nakamura started the December 17 3 0 Thursday tournaments with a win, his fifth of the month and 13th overall. 16-year-old IM Aleksandr Usov took his first 3 0 Thursday title in the second tournament, followed by 18-year-old GM Xiao Tong..."
-    },
-    {
-      "title": "Yakubboev, Mohammadi Qualify For Freestyle World Championship",
-      "link": "https://www.chess.com/news/view/yakubboev-mohammadi-win-freestyle-friday-championship",
-      "source": "Chess.com",
-      "date": "2026-12-18T20:40:00.000Z",
-      "summary": "GM Nodirbek Yakubboev and WIM Melika Mohammadi qualified for the 2027 Freestyle World Championships on December 18, winning the Finals of the knockout section of the 2026 Freestyle Friday Championship (FFC). In the Semifinals, Yakubboev defeated ..."
     }
   ]
 }
