@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T19:42:38.204Z",
+  "updated": "2026-12-30T01:08:33.419Z",
   "sources": [
     "Lichess",
     "ChessBase",
@@ -7,6 +7,20 @@
     "The Week in Chess"
   ],
   "items": [
+    {
+      "title": "ChessBase in Istanbul (3) – The first champions emerge",
+      "link": "https://en.chessbase.com/post/world-rapid-blitz-2026-vlog-3",
+      "source": "ChessBase",
+      "date": "2026-12-29T23:00:00.000Z",
+      "summary": "ChessBase was, of course, on the spot as Lei Tingjie and Pranav Venkatesh claimed their world titles. Hear the newly crowned champions' first reactions here. The action in Istanbul continues with the World Blitz Championship on Tuesday and Wednesday - and A…"
+    },
+    {
+      "title": "FIDE World Blitz Championship 2026 Day 1: Hans Niemann and Song Yuxin, surprise leaders",
+      "link": "https://www.fide.com/fide-world-blitz-championship-2026-day-1-hans-niemann-and-song-yuxin-surprise-leaders/",
+      "source": "FIDE",
+      "date": "2026-12-29T21:01:14.000Z",
+      "summary": "The first day of the 2026 World Blitz Championship delivered everything blitz chess promises: spectacular attacking games, unexpected upsets and a few dramatic moments. Even classical World Champion made an appearance to meet and greet the fans in the venue…"
+    },
     {
       "title": "Chess rules in practice: Learning from common mistakes – Part 1",
       "link": "https://en.chessbase.com/post/chess-rules-in-practice-part-1",
@@ -53,7 +67,7 @@
       "title": "Lei Tingjie beats Kateryna Lagno to win Women's World Rapid Championship",
       "link": "https://en.chessbase.com/post/world-rapid-blitz-2026-women-3",
       "source": "ChessBase",
-      "date": "2026-12-29T06:15:00.000Z",
+      "date": "2026-12-29T10:05:00.000Z",
       "summary": "Lei Tingjie won all three of her games on Monday to claim outright victory at the Women's World Rapid Championship in Istanbul. The Chinese grandmaster entered the final day a full point behind Kateryna Lagno, whom she defeated in an 86-move encounter in th…"
     },
     {
@@ -195,13 +209,6 @@
       "source": "ChessBase",
       "date": "2026-12-25T20:15:00.000Z",
       "summary": "Chess fans can once again look forward to a packed tournament calendar in 2027. The action gets under way on 7 January with the Tata Steel Chess India tournament in Kolkata. Highlights include the World Cups, featuring a new format, and the Grand Swiss tour…"
-    },
-    {
-      "title": "FIDE and Freedom Holding Corp. sign memorandum outlining €14 million in support for chess in 2027",
-      "link": "https://www.fide.com/fide-and-freedom-holding-corp-sign-memorandum-outlining-e14-million-in-support-for-chess-in-2027/",
-      "source": "FIDE",
-      "date": "2026-12-25T13:55:50.000Z",
-      "summary": "The International Chess Federation (FIDE) and Freedom Holding Corp. have signed a Memorandum of Understanding outlining a partnership that envisages at least €14 million in funding for international chess in 2027, covering major world championship events, d…"
     },
     {
       "title": "ChessBase Christmas Puzzles 1",
@@ -559,13 +566,6 @@
       "source": "ChessBase",
       "date": "2026-12-12T20:00:00.000Z",
       "summary": "On 10 December, Javokhir Sindarov held game 13 to reach 7½ points out of 14 and became the 19th undisputed world chess champion. Gukesh Dommaraju, who won the title in Singapore in 2024, finished on 5½. The next afternoon Gukesh came back to the Fondation M…"
-    },
-    {
-      "title": "ChessBase in Geneva - Interviews with Gukesh, Leko, Madaminov and Turlov (4)",
-      "link": "https://en.chessbase.com/post/chessbase-in-geneva-interviews-with-gukesh-leko-madaminov-and-turlov-4",
-      "source": "ChessBase",
-      "date": "2026-12-12T16:08:05.000Z",
-      "summary": "The day after the match, the fan zone was packed! Arne Kaehler got a short interview with Gukesh, after he signed copies for fans. Peter Leko had time for an in-depth look at one of his favourite game of the match. When an exhausted Sindarov couldn't stay f…"
     }
   ]
 }
