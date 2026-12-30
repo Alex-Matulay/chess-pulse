@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T01:08:33.419Z",
+  "updated": "2026-12-30T08:56:15.037Z",
   "sources": [
     "Lichess",
     "ChessBase",
@@ -7,6 +7,20 @@
     "The Week in Chess"
   ],
   "items": [
+    {
+      "title": "FIDE Extraordinary General Assembly 2026: List of decisions",
+      "link": "https://www.fide.com/fide-extraordinary-general-assembly-2026-list-of-decisions-2/",
+      "source": "FIDE",
+      "date": "2026-12-30T08:06:37.000Z",
+      "summary": "FIDE Extraordinary General Assembly December 27, 2026 Online List of decisions EGA-2026/01 To approve the FIDE Treasurer’s report. EGA-2026/02 To approve the FIDE Budget for the year 2027 and provisional FIDE Budget for the year 2028. EGA-2026/03 To award t…"
+    },
+    {
+      "title": "World Blitz Open: Niemann leads ahead of Gurel and Xiong",
+      "link": "https://en.chessbase.com/post/world-rapid-blitz-2026-open-4",
+      "source": "ChessBase",
+      "date": "2026-12-30T06:25:00.000Z",
+      "summary": "Hans Niemann emerged as the sole leader after 13 rounds of play at the World Blitz Championship in Istanbul. The US grandmaster scored 10½ points, half a point more than Ediz Gurel and Jeffery Xiong. Top seeds Magnus Carlsen and Arjun Erigaisi share fourth…"
+    },
     {
       "title": "ChessBase in Istanbul (3) – The first champions emerge",
       "link": "https://en.chessbase.com/post/world-rapid-blitz-2026-vlog-3",
@@ -34,13 +48,6 @@
       "source": "FIDE",
       "date": "2026-12-29T19:24:48.000Z",
       "summary": "Kurchatov School are the winners of the FIDE ISCF World Schools Team Championship 2026. The team defeated Uzbekistan’s Wisdom School 3–1 in the final in Istanbul on 29 December, completing the Grand Final without losing a single match. When the two schools…"
-    },
-    {
-      "title": "FIDE Extraordinary General Assembly 2026: List of decisions",
-      "link": "https://www.fide.com/fide-extraordinary-general-assembly-2026-list-of-decisions/",
-      "source": "FIDE",
-      "date": "2026-12-29T17:09:02.000Z",
-      "summary": "FIDE Extraordinary General Assembly December 27, 2026 Online List of decisions EGA-2026/01 To approve the FIDE Treasurer’s report. EGA-2026/02 To approve the FIDE Budget for the year 2027 and provisional FIDE Budget for the year 2028. EGA-2026/03 To award t…"
     },
     {
       "title": "World Blitz Championship - Live!",
@@ -188,13 +195,6 @@
       "source": "FIDE",
       "date": "2026-12-26T22:06:39.000Z",
       "summary": "Alexey Sarana and Song Yuxin, selected players of the day The 2026 FIDE World Rapid Championships got underway in Istanbul today, bringing together an outstanding field of the world’s leading chess players for what promises to be an exciting battle over the…"
-    },
-    {
-      "title": "Sixteen schools meet in Istanbul: World Schools Team Championship 2026 Grand Final begins",
-      "link": "https://www.fide.com/sixteen-schools-meet-in-istanbul-world-schools-team-championship-2026-grand-final-begins/",
-      "source": "FIDE",
-      "date": "2026-12-26T18:17:31.000Z",
-      "summary": "Over the past few days, young chess players from 15 countries have made their way to Istanbul. Today, they finally sat down to compete for the world title. The Grand Final of the FIDE ISCF World Schools Team Championship 2026 got underway at the WOW Convent…"
     },
     {
       "title": "Learning strategy from Boris Spassky",
