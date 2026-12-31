@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T11:52:42.083Z",
+  "updated": "2026-12-31T19:26:48.868Z",
   "sources": [
     "Lichess",
     "ChessBase",
@@ -7,6 +7,27 @@
     "The Week in Chess"
   ],
   "items": [
+    {
+      "title": "British schoolgirl, 11, wins Silver at World Blitz Championship",
+      "link": "https://en.chessbase.com/post/british-schoolgirl-11-wins-silver-at-world-blitz-championship",
+      "source": "ChessBase",
+      "date": "2026-12-31T17:00:00.000Z",
+      "summary": "The chess world has been left stunned after a schoolgirl from Harrow became the youngest player ever to win a medal at a senior individual world chess championship. England’s Bodhana Sivanandan took silver at the FIDE Women’s World Blitz Championship 2026 i…"
+    },
+    {
+      "title": "Women's World Blitz: Zhu Jiner wins after beating 11-year-old Bodhana Sivanandan in the final",
+      "link": "https://en.chessbase.com/post/world-rapid-blitz-2026-women-5",
+      "source": "ChessBase",
+      "date": "2026-12-31T16:00:00.000Z",
+      "summary": "At the age of 11, Bodhana Sivanandan participate in Women's World Blitz Championship for the first time in her career and immediately found herself among the frontrunners! In the first phase of the tournament, the English youngster finished second behind Zh…"
+    },
+    {
+      "title": "GM Magnus Carlsen and GM Zhu Jiner are the 2026 FIDE World Blitz Chess Champions",
+      "link": "https://lichess.org/@/Lichess/blog/gm-magnus-carlsen-and-gm-zhu-jiner-are-the-2026-fide-world-blitz-chess-champions/MyVHVPoV",
+      "source": "Lichess",
+      "date": "2026-12-31T12:12:20.197Z",
+      "summary": "GM Magnus Carlsen is the 2026 FIDE World Blitz champion after defeating GM Ediz Gürel in the final of the knockouts, while GM Zhu Jiner won the 2026 FIDE Women's World Blitz Championship after getting the best of IM Bodhana Sivanandan in the finals. Lichess…"
+    },
     {
       "title": "ChessBase Christmas Puzzles 4",
       "link": "https://en.chessbase.com/post/chessbase-christmas-puzzles-5",
@@ -545,27 +566,6 @@
       "source": "Lichess",
       "date": "2026-12-14T19:11:43.886Z",
       "summary": "2026 is coming to a close and we’ve created a personalized recap of your chess year. It’s time to take a look back at your games from this year and see what you’ve been up to! How many moves did you make? Which time control did you play the most? What was y…"
-    },
-    {
-      "title": "Kasparov, 63, on the greatest players in chess history",
-      "link": "https://en.chessbase.com/post/kasparov-63-on-the-greatest-players-in-chess-history",
-      "source": "ChessBase",
-      "date": "2026-12-14T12:30:00.000Z",
-      "summary": "It is certainly illuminating when you ask one of the greatest chess players in history to tell you who were the best, and what makes them so special. Garry Kasparov, who turned 63 this year, reveals who he thinks were the five greatest of all time. Watch th…"
-    },
-    {
-      "title": "Faustino Oro scores impressive 9½/11 to win Argentine Championship",
-      "link": "https://en.chessbase.com/post/argentine-championship-2026-report",
-      "source": "ChessBase",
-      "date": "2026-12-14T09:00:00.000Z",
-      "summary": "The Argentine Championship, known as the \"Campeonato Argentino Superior\", took place from 2 to 11 December. The tournament marked the start of a busy month of chess for Faustino Oro. Having won the national championship in the first half of December, he wil…"
-    },
-    {
-      "title": "ChessBase in Geneva - A new world champion during L'Escalade (5)",
-      "link": "https://en.chessbase.com/post/chessbase-in-geneva-a-new-world-champion-during-l-escalade-5",
-      "source": "ChessBase",
-      "date": "2026-12-13T20:15:00.000Z",
-      "summary": "On our last day in Geneva the whole city was celebrating L'Escalade, the anniversary of Geneva's famous defence against the surprise attack by the Duke of Savoy in 1602. We headed in for the big evening: a live string ensemble, a light show, the crowning of…"
     }
   ]
 }
