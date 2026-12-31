@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T03:21:58.529Z",
+  "updated": "2026-12-31T11:52:42.083Z",
   "sources": [
     "Lichess",
     "ChessBase",
@@ -7,6 +7,20 @@
     "The Week in Chess"
   ],
   "items": [
+    {
+      "title": "ChessBase Christmas Puzzles 4",
+      "link": "https://en.chessbase.com/post/chessbase-christmas-puzzles-5",
+      "source": "ChessBase",
+      "date": "2026-12-31T12:00:00.000Z",
+      "summary": "Alois Wotawa was a chess composer with a passion for artistic and intellectual beauty, revelling in unexpected tactical ideas and ingenious combinations. In our little selection you can try to figure some out – and see how a world champion solves one of the…"
+    },
+    {
+      "title": "Magnus Carlsen wins tenth World Blitz Championship title, his fifth in a row",
+      "link": "https://en.chessbase.com/post/world-rapid-blitz-2026-open-5",
+      "source": "ChessBase",
+      "date": "2026-12-31T06:30:00.000Z",
+      "summary": "Magnus Carlsen claimed his tenth world blitz title, and his fifth in a row, after defeating local favourite Ediz Gurel 2½–½ in the final in Istanbul. The 18-year-old Turkish grandmaster had knocked out convincing Swiss winner Hans Niemann in the semifinals,…"
+    },
     {
       "title": "FIDE World Blitz Championship 2026: Magnus Carlsen makes it ten as Bodhana Sivanandan reaches the Women’s World Blitz final at just 11",
       "link": "https://www.fide.com/fide-world-blitz-championship-2026-magnus-carlsen-makes-it-ten-as-bodhana-sivanandan-reaches-the-womens-world-blitz-final-at-just-11/",
@@ -552,20 +566,6 @@
       "source": "ChessBase",
       "date": "2026-12-13T20:15:00.000Z",
       "summary": "On our last day in Geneva the whole city was celebrating L'Escalade, the anniversary of Geneva's famous defence against the surprise attack by the Duke of Savoy in 1602. We headed in for the big evening: a live string ensemble, a light show, the crowning of…"
-    },
-    {
-      "title": "A new chapter in chess history",
-      "link": "https://en.chessbase.com/post/a-new-chapter-in-chess-history",
-      "source": "ChessBase",
-      "date": "2026-12-13T17:35:36.000Z",
-      "summary": "It has never been easy to categorise chess as an activity. A game, a sport, an art form, a science… chess is a fascinating blend of all these elements! At the end of the match there was a big closing ceremony at CERN's Globe of Science and Innovation (CERN…"
-    },
-    {
-      "title": "Upcoming tournaments and events",
-      "link": "https://en.chessbase.com/post/upcoming-tournaments-and-events-6",
-      "source": "ChessBase",
-      "date": "2026-12-13T13:00:00.000Z",
-      "summary": "Looking for an interesting over-the-board chess tournament to play, attend, or simply watch? There are plenty being staged all over the world, and we bring you ten remarkable chess events across five continents, taking place in December 2026 and January 202…"
     }
   ]
 }
