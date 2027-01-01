@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T19:26:48.868Z",
+  "updated": "2027-01-01T01:08:40.780Z",
   "sources": [
     "Lichess",
     "ChessBase",
@@ -7,6 +7,13 @@
     "The Week in Chess"
   ],
   "items": [
+    {
+      "title": "Astana to host the 2030 FIDE Chess Olympiad",
+      "link": "https://en.chessbase.com/post/astana-host-2030-fide-chess-olympiad",
+      "source": "ChessBase",
+      "date": "2026-12-31T23:50:00.000Z",
+      "summary": "Astana has been selected to host the 2030 Chess Olympiad, alongside the Chess Olympiad for People with Disabilities and the FIDE Congress. Kazakhstan's bid received 113 votes in favour and 48 against at the Extraordinary FIDE General Assembly on 27 December…"
+    },
     {
       "title": "British schoolgirl, 11, wins Silver at World Blitz Championship",
       "link": "https://en.chessbase.com/post/british-schoolgirl-11-wins-silver-at-world-blitz-championship",
@@ -29,18 +36,18 @@
       "summary": "GM Magnus Carlsen is the 2026 FIDE World Blitz champion after defeating GM Ediz Gürel in the final of the knockouts, while GM Zhu Jiner won the 2026 FIDE Women's World Blitz Championship after getting the best of IM Bodhana Sivanandan in the finals. Lichess…"
     },
     {
+      "title": "Magnus Carlsen wins tenth World Blitz Championship title, his fifth in a row",
+      "link": "https://en.chessbase.com/post/world-rapid-blitz-2026-open-5",
+      "source": "ChessBase",
+      "date": "2026-12-31T12:10:00.000Z",
+      "summary": "Magnus Carlsen claimed his tenth world blitz title, and his fifth in a row, after defeating local favourite Ediz Gurel 2½–½ in the final in Istanbul. The 18-year-old Turkish grandmaster had knocked out convincing Swiss winner Hans Niemann in the semifinals,…"
+    },
+    {
       "title": "ChessBase Christmas Puzzles 4",
       "link": "https://en.chessbase.com/post/chessbase-christmas-puzzles-5",
       "source": "ChessBase",
       "date": "2026-12-31T12:00:00.000Z",
       "summary": "Alois Wotawa was a chess composer with a passion for artistic and intellectual beauty, revelling in unexpected tactical ideas and ingenious combinations. In our little selection you can try to figure some out – and see how a world champion solves one of the…"
-    },
-    {
-      "title": "Magnus Carlsen wins tenth World Blitz Championship title, his fifth in a row",
-      "link": "https://en.chessbase.com/post/world-rapid-blitz-2026-open-5",
-      "source": "ChessBase",
-      "date": "2026-12-31T06:30:00.000Z",
-      "summary": "Magnus Carlsen claimed his tenth world blitz title, and his fifth in a row, after defeating local favourite Ediz Gurel 2½–½ in the final in Istanbul. The 18-year-old Turkish grandmaster had knocked out convincing Swiss winner Hans Niemann in the semifinals,…"
     },
     {
       "title": "FIDE World Blitz Championship 2026: Magnus Carlsen makes it ten as Bodhana Sivanandan reaches the Women’s World Blitz final at just 11",
@@ -188,13 +195,6 @@
       "source": "ChessBase",
       "date": "2026-12-28T08:40:00.000Z",
       "summary": "Six players share the lead on 7/9 going into the final day of the World Rapid Championship in Istanbul. Magnus Carlsen, Arjun Erigaisi, Praggnanandhaa Rameshbabu and Fabiano Caruana are joined by French youngster Marc'Andria Maurizzi and 15-year-old Azerbai…"
-    },
-    {
-      "title": "Astana to host the 2030 FIDE Chess Olympiad",
-      "link": "https://www.fide.com/astana-to-host-the-2030-fide-chess-olympiad/",
-      "source": "FIDE",
-      "date": "2026-12-28T08:20:05.000Z",
-      "summary": "Astana, Kazakhstan, has been awarded the right to host the 2030 FIDE Chess Olympiad, the FIDE Chess Olympiad for People with Disabilities, and the FIDE Congress. The decision was made on 27 December 2026 during the Extraordinary FIDE General Assembly, held…"
     },
     {
       "title": "Women's World Rapid: A perfect birthday for Kateryna Lagno",
