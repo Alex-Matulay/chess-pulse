@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T17:54:13.601Z",
+  "updated": "2027-01-01T23:11:20.167Z",
   "sources": [
     "Lichess",
     "ChessBase",
@@ -7,6 +7,20 @@
     "The Week in Chess"
   ],
   "items": [
+    {
+      "title": "R.B. Ramesh on coaching the Turkish team: \"It is not about what I want to achieve, it is what I can give\"",
+      "link": "https://en.chessbase.com/post/ramesh-interview-turkish-team",
+      "source": "ChessBase",
+      "date": "2027-01-01T20:00:00.000Z",
+      "summary": "From 1 January 2027, GM R.B. Ramesh is the head coach of the Turkish national team. The coach who has worked with Praggnanandhaa, Vaishali, Aravindh, Karthikeyan and so many others has signed a two-year contract with the Turkish Chess Federation. How did it…"
+    },
+    {
+      "title": "FIDE January 2027 rating list published",
+      "link": "https://www.fide.com/fide-january-2027-rating-list-published/",
+      "source": "FIDE",
+      "date": "2027-01-01T18:55:27.000Z",
+      "summary": "The first FIDE rating lists of 2027, powered by Salesforce, were mainly shaped by the XTX Markets London Chess Classic, several Swiss tournaments across Europe, and, last but not least, the FIDE World Rapid and Blitz Championships.⁫⁪ The only noticeable cha…"
+    },
     {
       "title": "Christmas Puzzles Solutions",
       "link": "https://en.chessbase.com/post/christmas-puzzles-solutions-7",
@@ -223,13 +237,6 @@
       "source": "ChessBase",
       "date": "2026-12-28T06:00:00.000Z",
       "summary": "Kateryna Lagno celebrated her 37th birthday by winning four games in a row to take the sole lead at the Women's World Rapid Championship in Istanbul. Lagno defeated erstwhile leader Nana Dzagnidze in round eight and now stands half a point ahead of four pur…"
-    },
-    {
-      "title": "FIDE World Rapid Championship 2026 Day 2: 15-year-old IM Khagan Ahmad leads the Open, Lagno dominates the Women",
-      "link": "https://www.fide.com/fide-world-rapid-championship-2026-day-2-15-year-old-im-khagan-ahmad-leads-the-open-lagno-dominates-the-women/",
-      "source": "FIDE",
-      "date": "2026-12-27T19:34:46.000Z",
-      "summary": "Marc’Andria Maurizzi and Kateryna Lagno selected players of the day The second day of the 2026 FIDE World Rapid Championship in Istanbul delivered plenty of drama, with the leading positions changing hands and several unexpected challengers making their pre…"
     },
     {
       "title": "Sparkassen Chess Trophy with 440 participants",
@@ -559,13 +566,6 @@
       "source": "ChessBase",
       "date": "2026-12-15T06:54:21.000Z",
       "summary": "In volume 15 of his series, GM Ivan Sokolov, who has played Black in the Italian for over 40 years, explains the opening through its key middlegame structures. The Italian has become one of the main battlegrounds of top-level chess, where structure and timi…"
-    },
-    {
-      "title": "Lazavik, Kollars and Navara claim European titles in Portugal",
-      "link": "https://en.chessbase.com/post/european-rapid-blitz-chess960-championships-2026",
-      "source": "ChessBase",
-      "date": "2026-12-14T23:55:00.000Z",
-      "summary": "Denis Lazavik, Dmitrij Kollars and David Navara claimed gold medals at the European Rapid, Blitz and Fischer Random Chess Championships, held in Portimão, Portugal. Lazavik finished a half-point ahead of the field in the rapid, while Kollars and Navara took…"
     }
   ]
 }
