@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T09:13:11.321Z",
+  "updated": "2027-01-01T17:54:13.601Z",
   "sources": [
     "Lichess",
     "ChessBase",
@@ -7,6 +7,20 @@
     "The Week in Chess"
   ],
   "items": [
+    {
+      "title": "Christmas Puzzles Solutions",
+      "link": "https://en.chessbase.com/post/christmas-puzzles-solutions-7",
+      "source": "ChessBase",
+      "date": "2027-01-01T15:27:39.000Z",
+      "summary": "As promised here are the solutions to all thirteen rather unusual puzzles we presented to you over the Christmas week. How many were you able to solve? Today we provide full analysis and engine support, so you can check lines which are not in the notation.…"
+    },
+    {
+      "title": "11-year-old Nathaniel Manyeki and Elizabeth Cassidy crowned 2026 Kenya National Chess Champions",
+      "link": "https://www.fide.com/11-year-old-nathaniel-manyeki-and-elizabeth-cassidy-crowned-2026-kenya-national-chess-champions/",
+      "source": "FIDE",
+      "date": "2027-01-01T13:05:12.000Z",
+      "summary": "Two young prodigies make history, win brand-new cars and secure guaranteed places at the 2027 African Games in Cairo, Egypt. Kenyan chess has witnessed another defining moment. Eleven-year-old Candidate Master (CM) Nathaniel Manyeki and 15-year-old Woman FI…"
+    },
     {
       "title": "ChessBase in Istanbul (5) – The final day!",
       "link": "https://en.chessbase.com/post/world-rapid-blitz-2026-vlog-5",
@@ -223,13 +237,6 @@
       "source": "ChessBase",
       "date": "2026-12-27T18:10:00.000Z",
       "summary": "Excitement is building ahead of the 54th International Dortmund Chess Days: from 8 to 15 August 2027, the Sparkassen Chess Trophy will once again welcome chess players from Germany and abroad to Dortmund. The two major open tournaments will feature a signif…"
-    },
-    {
-      "title": "WSTC Grand Final: Eight teams qualify for the quarterfinals",
-      "link": "https://www.fide.com/wstc-grand-final-eight-teams-qualify-for-the-quarterfinals/",
-      "source": "FIDE",
-      "date": "2026-12-27T18:00:53.000Z",
-      "summary": "The group stage of the FIDE ISCF World Schools Team Championship 2026 Grand Final has come to an end, with eight of the 16 schools still in contention for the title. All four teams from the Asian continental stage have qualified for the quarterfinals at the…"
     },
     {
       "title": "ChessBase Christmas Puzzles 2",
@@ -559,13 +566,6 @@
       "source": "ChessBase",
       "date": "2026-12-14T23:55:00.000Z",
       "summary": "Denis Lazavik, Dmitrij Kollars and David Navara claimed gold medals at the European Rapid, Blitz and Fischer Random Chess Championships, held in Portimão, Portugal. Lazavik finished a half-point ahead of the field in the rapid, while Kollars and Navara took…"
-    },
-    {
-      "title": "Who is the best chess player in the world?",
-      "link": "https://en.chessbase.com/post/who-is-the-best-chess-player-in-the-world",
-      "source": "ChessBase",
-      "date": "2026-12-14T19:20:00.000Z",
-      "summary": "In a recent interview, new world chess champion Javokhir Sindarov explained that his next goal was to become the best chess player in the world. Sindarov was referring to the FIDE world rankings, in which three players still rank ahead of him. But perhaps S…"
     }
   ]
 }
