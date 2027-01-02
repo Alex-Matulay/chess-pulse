@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T04:39:05.251Z",
+  "updated": "2027-01-02T11:55:29.431Z",
   "sources": [
     "Lichess",
     "ChessBase",
@@ -7,6 +7,13 @@
     "The Week in Chess"
   ],
   "items": [
+    {
+      "title": "Fischer on the five greatest players",
+      "link": "https://en.chessbase.com/post/fischer-on-the-five-greatest-players",
+      "source": "ChessBase",
+      "date": "2027-01-02T09:00:00.000Z",
+      "summary": "Bobby Fischer ranks the five grandmasters who tested him most. In this 21-minute, first-person video, recorded in 2005, he describes the reason for his choice of the strongest players, and how they challenged his strength. Before you watch it, pause a minut…"
+    },
     {
       "title": "R.B. Ramesh on coaching the Turkish team: \"It is not about what I want to achieve, it is what I can give\"",
       "link": "https://en.chessbase.com/post/ramesh-interview-turkish-team",
@@ -559,13 +566,6 @@
       "source": "ChessBase",
       "date": "2026-12-15T11:00:00.000Z",
       "summary": "Four world titles, more than €1 million in prize money and many of the world's best players: the FIDE World Rapid & Blitz Championships in Istanbul from 26 to 30 December promise an exciting finale to the chess year. Magnus Carlsen will be looking to defend…"
-    },
-    {
-      "title": "Ivan Sokolov: Understanding Middlegame Strategies Vol.15 Italian Structures and Plans",
-      "link": "https://en.chessbase.com/post/ivan-sokolov-understanding-middlegame-strategies-vol-15-italian-structures-and-plans",
-      "source": "ChessBase",
-      "date": "2026-12-15T06:54:21.000Z",
-      "summary": "In volume 15 of his series, GM Ivan Sokolov, who has played Black in the Italian for over 40 years, explains the opening through its key middlegame structures. The Italian has become one of the main battlegrounds of top-level chess, where structure and timi…"
     }
   ]
 }
