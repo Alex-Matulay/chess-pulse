@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T11:55:29.431Z",
+  "updated": "2027-01-02T17:51:27.667Z",
   "sources": [
     "Lichess",
     "ChessBase",
@@ -7,6 +7,13 @@
     "The Week in Chess"
   ],
   "items": [
+    {
+      "title": "FIDE ratings - January 2027",
+      "link": "https://en.chessbase.com/post/fide-ratings-january-2027",
+      "source": "ChessBase",
+      "date": "2027-01-02T16:30:00.000Z",
+      "summary": "Magnus Carlsen remains the world's number one in the first FIDE rating list of 2027, just 12 points ahead of Fabiano Caruana and Hikaru Nakamura. London Chess Classic winner Nodirbek Abdusattorov has returned to the top five, while Carissa Yip has regained…"
+    },
     {
       "title": "Fischer on the five greatest players",
       "link": "https://en.chessbase.com/post/fischer-on-the-five-greatest-players",
@@ -559,13 +566,6 @@
       "source": "ChessBase",
       "date": "2026-12-15T12:25:38.000Z",
       "summary": "Since 1972 BBC TV has been broadcasting chess content. Now historical chess content is being regularly being uploaded each week to the free YouTube channel BBC Archive. If you are interested in catching up with the last fifty years of chess history, you cou…"
-    },
-    {
-      "title": "Istanbul prepares for a spectacular end to the chess year",
-      "link": "https://en.chessbase.com/post/istanbul-prepares-for-a-spectacular-end-to-the-chess-year",
-      "source": "ChessBase",
-      "date": "2026-12-15T11:00:00.000Z",
-      "summary": "Four world titles, more than €1 million in prize money and many of the world's best players: the FIDE World Rapid & Blitz Championships in Istanbul from 26 to 30 December promise an exciting finale to the chess year. Magnus Carlsen will be looking to defend…"
     }
   ]
 }
